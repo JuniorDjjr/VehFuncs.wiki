@@ -1,6 +1,7 @@
 # PT-BR - Português
 ### Como adaptar um veículo ao VehFuncs?
-* Extras Recursivos _(sendo escrito)_
+* [Características](https://github.com/JuniorDjjr/VehFuncs/wiki/Características) _(sendo escrito)_
+* [Extras Recursivos](https://github.com/JuniorDjjr/VehFuncs/wiki/Extras-Recursivos)
 
 ***
 
