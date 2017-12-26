@@ -1,4 +1,4 @@
-# How to adapt / Como adaptar
+# Index
 
 ## PT-BR - Português
 ### Como adaptar um veículo ao VehFuncs?
