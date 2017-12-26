@@ -4,7 +4,7 @@ A atual sistema de variação de peças do GTA SA é muito limitado. Esta funç�
 Funciona em um sistema totalmente novo (sem substituir o atual sistema de extras do jogo).
 
 ### Pontos fortes:
-* Quantidade ilimitada de peças extras (originalmente é somente 5);
+* Quantidade ilimitada de peças extras (originalmente é somente 6);
 * Sistema recursivo: Quando um extra ser selecionado, ele selecionará um "filho", e assim por diante, criando um "agrupamento" de "categorias" onde um extra só aparecerá caso o outro aparecer;
 * Você pode definir quantos extras de cada agrupamento serão selecionados;
 * Possibilidade de adicionar extras em absolutamente qualquer lugar do veículo, como portas e para-choques (originalmente é só no "chassis"). Nota: Sistema de damage e rodas ainda não disponível;
