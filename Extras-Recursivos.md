@@ -45,12 +45,10 @@ Leia mais sobre [Características](https://github.com/JuniorDjjr/VehFuncs/wiki/C
 
 ### Seleção de categoria
 Certo, aprendemos a colocar extras em algum lugar do carro, mas como se comunicar entre diferentes partes do carro?  
-Afinal, por exemplo, queremos que caso uma escada aparecer no teto (`chassis`) apareça adesivo nas portas.
+Afinal, por exemplo, queremos que caso uma escada aparecer no teto (`chassis`) apareça adesivo nas portas.  
 [![](http://1.bp.blogspot.com/-wePYNKLD4Wo/WkI8W2Xhh5I/AAAAAAAAQks/mA7bpKxvObMeifwf_hJF_af2quL-iHv8QCK4BGAYYCw/s600/uno-de-firma-escada.jpg)](http://1.bp.blogspot.com/-wePYNKLD4Wo/WkI8W2Xhh5I/AAAAAAAAQks/mA7bpKxvObMeifwf_hJF_af2quL-iHv8QCK4BGAYYCw/s1600/uno-de-firma-escada.jpg)  
 O sistema de extras é bem dinâmico, você pode criar um `f_extra` simplesmente para definir uma "categoria" e/ou "característica" pro carro, sem ao menos colocar uma peça visível.  
-
 [![](http://1.bp.blogspot.com/-GQloYqD-Swg/WiyZTeMxj5I/AAAAAAAAQck/OwbivBAEVS4Din-IqRqUJD7rrlbiumxxwCK4BGAYYCw/s1600/gta-sa-mod-vehfuncs-extras-hierarquia-uno.png)](http://1.bp.blogspot.com/-GQloYqD-Swg/WiyZTeMxj5I/AAAAAAAAQck/OwbivBAEVS4Din-IqRqUJD7rrlbiumxxwCK4BGAYYCw/s1600/gta-sa-mod-vehfuncs-extras-hierarquia-uno.png)  
-
 No exemplo acima temos `f_group` que selecionará `unofirma` ou `unovelho`. Caso `unofirma` ser selecionado, será definido a categoria "unofirma", e também adicionará uma variação de `escada`  
 Ao processar os extras da porta, poderá ser aplicado o `adesivofirma[unofirma]`. Tenha a nota de que há uma chance de 50% do adesivo ser aplicado ou não. Se você quer forçar que o adesivo sempre apareça caso a categoria `unofirma` tenha sido selecionada, no `f_extras_ok` e `f_extras_dam` deixe `f_extras:1_ok` e `f_extras:1_dam`, assim sempre selecionará, como explicado [acima](#sufixo-).  
 
