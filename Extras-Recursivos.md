@@ -39,9 +39,9 @@ No exemplo acima,
 * `Interior` tem 3 extras e está configurado para selecionar 2 extras (`:2`), portanto selecionará 2 dos 3: `revistas` e/ou `garrafas` e/ou `pédecabra`. Caso selecionar `garrafas`, também há chance de selecionar `copo`;
 * E caso não ser selecionado o `gás`? Será selecionado `carga`;
 * Selecionando `carga`, o script aplicará um motorista personalizado de ID 160 ou 161;
-* E temos 2 extras: `móveis` e `entulho`, onde caso for selecionado `entulho`, aplicará entre 7 e 9 níveis de sujeira ("drt", de "dirty" em inglês) (a configuração vai de 0 à 9).
+* E temos 2 extras: `móveis` e `entulho`, onde caso for selecionado `entulho`, aplicará entre 7 e 9 níveis de sujeira ("drt", de "dirty" em inglês) (a configuração vai de 0 à 9).  
 
-Leia mais sobre [Características](https://github.com/JuniorDjjr/VehFuncs/wiki/Características).
+Leia mais sobre [Características](https://github.com/JuniorDjjr/VehFuncs/wiki/Características).  
 
 ### Seleção de categoria
 Certo, aprendemos a colocar extras em algum lugar do carro, mas como se comunicar entre diferentes partes do carro?  
@@ -50,6 +50,6 @@ Afinal, por exemplo, queremos que caso uma escada aparecer no teto (`chassis`) a
 O sistema de extras é bem dinâmico, você pode criar um `f_extra` simplesmente para definir uma "categoria" e/ou "característica" pro carro, sem ao menos colocar uma peça visível.  
 [![](http://1.bp.blogspot.com/-GQloYqD-Swg/WiyZTeMxj5I/AAAAAAAAQck/OwbivBAEVS4Din-IqRqUJD7rrlbiumxxwCK4BGAYYCw/s1600/gta-sa-mod-vehfuncs-extras-hierarquia-uno.png)](http://1.bp.blogspot.com/-GQloYqD-Swg/WiyZTeMxj5I/AAAAAAAAQck/OwbivBAEVS4Din-IqRqUJD7rrlbiumxxwCK4BGAYYCw/s1600/gta-sa-mod-vehfuncs-extras-hierarquia-uno.png)  
 No exemplo acima temos `f_group` que selecionará `unofirma` ou `unovelho`. Caso `unofirma` ser selecionado, será definido a categoria "unofirma", e também adicionará uma variação de `escada`  
-Ao processar os extras da porta, poderá ser aplicado o `adesivofirma[unofirma]`. Tenha a nota de que há uma chance de 50% do adesivo ser aplicado ou não. Se você quer forçar que o adesivo sempre apareça caso a categoria `unofirma` tenha sido selecionada, no `f_extras_ok` e `f_extras_dam` deixe `f_extras:1_ok` e `f_extras:1_dam`, assim sempre selecionará, como explicado [acima](#sufixo-).
+Ao processar os extras da porta, poderá ser aplicado o `adesivofirma[unofirma]`. Tenha a nota de que há uma chance de 50% do adesivo ser aplicado ou não. Se você quer forçar que o adesivo sempre apareça caso a categoria `unofirma` tenha sido selecionada, no `f_extras_ok` e `f_extras_dam` deixe `f_extras:1_ok` e `f_extras:1_dam`, assim sempre selecionará, como explicado [acima](#sufixo-).  
 
 (WIP)
