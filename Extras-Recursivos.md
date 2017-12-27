@@ -25,7 +25,7 @@ Todos os "filhos" do `f_extras` serão considerado "extras". Tenha a nota de que
 
 ### Sufixo ':'
 Por exemplo, caso o node `extra:2` ser selecionado, ele selecionará `2` "filhos". É uma coisa que você dificilmente usará, mas em certos casos é muito importante.  
-Como você já deve ter imaginado, não usar o sufixo, por padrão, selecionará somente 1 "filho". Mas e se o extra tem somente 1 "filho"? Terá 50% de chances dele ser selecionado. Para forçar que o "filho único" sempre seja selecionado (100% de chance), use o sufixo `:1` no "pai", ou seja, `extra:1`, assim o "filho único" sempre será selecionado.
+Como você já deve ter imaginado, não usar o sufixo, por padrão, selecionará somente 1 "filho". Mas e se o extra tem somente 1 "filho"? Terá 50% de chances dele ser selecionado. Para forçar que o "filho único" sempre seja selecionado (100% de chance), use o sufixo `:1` no "pai", ou seja, `extra:1`, assim o "filho único" sempre será selecionado.  
 
 ### Características
 É possível utilizar o sistema de [Características](https://github.com/JuniorDjjr/VehFuncs/wiki/Características) junto com extras, assim possibilitando o veículo ter certas características baseadas em quais extras foram selecionados.  
@@ -47,9 +47,12 @@ Leia mais sobre [Características](https://github.com/JuniorDjjr/VehFuncs/wiki/C
 Certo, aprendemos a colocar extras em algum lugar do carro, mas como se comunicar entre diferentes partes do carro?  
 Afinal, por exemplo, queremos que caso uma escada aparecer no teto (`chassis`) apareça adesivo nas portas.  
 [![](http://1.bp.blogspot.com/-wePYNKLD4Wo/WkI8W2Xhh5I/AAAAAAAAQks/mA7bpKxvObMeifwf_hJF_af2quL-iHv8QCK4BGAYYCw/s600/uno-de-firma-escada.jpg)](http://1.bp.blogspot.com/-wePYNKLD4Wo/WkI8W2Xhh5I/AAAAAAAAQks/mA7bpKxvObMeifwf_hJF_af2quL-iHv8QCK4BGAYYCw/s1600/uno-de-firma-escada.jpg)  
-O sistema de extras é bem dinâmico, você pode criar um `f_extra` simplesmente para definir uma "categoria" e/ou "característica" pro carro, sem ao menos colocar uma peça visível.  
+
 [![](http://1.bp.blogspot.com/-GQloYqD-Swg/WiyZTeMxj5I/AAAAAAAAQck/OwbivBAEVS4Din-IqRqUJD7rrlbiumxxwCK4BGAYYCw/s1600/gta-sa-mod-vehfuncs-extras-hierarquia-uno.png)](http://1.bp.blogspot.com/-GQloYqD-Swg/WiyZTeMxj5I/AAAAAAAAQck/OwbivBAEVS4Din-IqRqUJD7rrlbiumxxwCK4BGAYYCw/s1600/gta-sa-mod-vehfuncs-extras-hierarquia-uno.png)  
-No exemplo acima temos `f_group` que selecionará `unofirma` ou `unovelho`. Caso `unofirma` ser selecionado, será definido a categoria "unofirma", e também adicionará uma variação de `escada`  
-Ao processar os extras da porta, poderá ser aplicado o `adesivofirma[unofirma]`. Tenha a nota de que há uma chance de 50% do adesivo ser aplicado ou não. Se você quer forçar que o adesivo sempre apareça caso a categoria `unofirma` tenha sido selecionada, no `f_extras_ok` e `f_extras_dam` deixe `f_extras:1_ok` e `f_extras:1_dam`, assim sempre selecionará, como explicado [acima](#sufixo-).  
+No exemplo acima temos `f_group` que selecionará `unofirma` ou `unovelho`. Caso `unofirma` ser selecionado, será definido a categoria `[unofirma]`.  
+Ao processar os extras da porta, poderá ser aplicado o `adesivofirma[unofirma]`. Tenha a nota de que no exemplo há uma chance de 50% do adesivo ser aplicado ou não. Se você quer forçar que o adesivo sempre apareça caso a categoria `[unofirma]` tenha sido selecionada, no `f_extras_ok` e `f_extras_dam`, deixe `f_extras:1_ok` e `f_extras:1_dam`, assim sempre selecionará, como explicado [acima](#sufixo-).  
+
+**E o que acontece se termos "irmãos" de mesma categoria?**
+Caso exista 2 nodes "irmãos" marcados com a mesma categoria, o funcionamento de escolha dos extras será exatamente o mesmo entre eles. No entanto, caso você definiu o [sufixo ":"](#sufixo-) como um número maior do que o total de "irmãos", primeiramente será selecionado entre os "irmãos", e em seguida selecionará normalmente os nodes que sobrou e não tenham categoria (bem conveniente, não?).
 
 (WIP)
