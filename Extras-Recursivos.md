@@ -17,7 +17,9 @@ Funciona em um sistema totalmente novo (sem substituir o atual sistema de extras
 ## Básicos
 A sintaxe básica é a seguinte:
 [![](http://2.bp.blogspot.com/-jDHEZgvLSmA/Wix8EG-zKMI/AAAAAAAAQb4/JJ0wdom2kHskD6LJiN3r8wtfzC1SRr9OgCK4BGAYYCw/s1600/gta-sa-mod-vehfuncs-extras.png)](http://2.bp.blogspot.com/-jDHEZgvLSmA/Wix8EG-zKMI/AAAAAAAAQb4/JJ0wdom2kHskD6LJiN3r8wtfzC1SRr9OgCK4BGAYYCw/s1600/gta-sa-mod-vehfuncs-extras.png)
-A imagem acima é auto-explicativa e já ensina todo o básico de como funciona.
+A imagem acima é auto-explicativa e já ensina todo o básico de como funciona.  
+
+Antes de prosseguir quero deixar claro que o sistema é muito flexível e conveniente, você não precisa usar muito a memória, inclusive, os nomes das funções podem ser escritos em qualquer ordem como bem você entender.  
 
 ### Gatilho 'f_extras'
 `f_extras` é um "gatilho", ou seja, um node que representa o ponto inicial; ele sempre será visível, no entanto, não precisa existir nenhum modelo dentro dele, pode ser simplesmente um dummy (ou seja, um node vazio).  
