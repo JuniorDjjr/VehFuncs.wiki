@@ -18,6 +18,7 @@ Funciona em um sistema totalmente novo (sem substituir o atual sistema de extras
 A sintaxe básica é a seguinte:
 [![](http://2.bp.blogspot.com/-jDHEZgvLSmA/Wix8EG-zKMI/AAAAAAAAQb4/JJ0wdom2kHskD6LJiN3r8wtfzC1SRr9OgCK4BGAYYCw/s1600/gta-sa-mod-vehfuncs-extras.png)](http://2.bp.blogspot.com/-jDHEZgvLSmA/Wix8EG-zKMI/AAAAAAAAQb4/JJ0wdom2kHskD6LJiN3r8wtfzC1SRr9OgCK4BGAYYCw/s1600/gta-sa-mod-vehfuncs-extras.png)
 A imagem acima é auto-explicativa e já ensina todo o básico de como funciona.  
+Tenha a nota de que o nome "extra" é só exemplo, pode ser qualquer outra coisa.  
 
 Antes de prosseguir quero deixar claro que o sistema é muito flexível e conveniente, você não precisa usar muito a memória, inclusive, os nomes das funções podem ser escritos em qualquer ordem e como você bem entender. De fato, cada node nem precisa de nome, e nem de algum modelo visível dentro dele.  
 
