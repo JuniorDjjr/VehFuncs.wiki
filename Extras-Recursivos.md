@@ -51,8 +51,8 @@ Certo, aprendemos a colocar extras em algum lugar do carro, mas como se comunica
 Afinal, por exemplo, queremos que caso uma escada aparecer no teto (`chassis`) apareça adesivo nas portas.  
 [![](http://1.bp.blogspot.com/-wePYNKLD4Wo/WkI8W2Xhh5I/AAAAAAAAQks/mA7bpKxvObMeifwf_hJF_af2quL-iHv8QCK4BGAYYCw/s600/uno-de-firma-escada.jpg)](http://1.bp.blogspot.com/-wePYNKLD4Wo/WkI8W2Xhh5I/AAAAAAAAQks/mA7bpKxvObMeifwf_hJF_af2quL-iHv8QCK4BGAYYCw/s1600/uno-de-firma-escada.jpg)  
 
-[![](http://1.bp.blogspot.com/-GQloYqD-Swg/WiyZTeMxj5I/AAAAAAAAQck/OwbivBAEVS4Din-IqRqUJD7rrlbiumxxwCK4BGAYYCw/s1600/gta-sa-mod-vehfuncs-extras-hierarquia-uno.png)](http://1.bp.blogspot.com/-GQloYqD-Swg/WiyZTeMxj5I/AAAAAAAAQck/OwbivBAEVS4Din-IqRqUJD7rrlbiumxxwCK4BGAYYCw/s1600/gta-sa-mod-vehfuncs-extras-hierarquia-uno.png)  
-No exemplo acima temos `f_group` que selecionará `unofirma` ou `unovelho`. Caso `unofirma` ser selecionado, será definido a categoria `[unofirma]`.  
+[![](http://2.bp.blogspot.com/-zMjwcu8YDD8/WkO2ZymtwsI/AAAAAAAAQk8/KDgdLsgsjNALVmTstZRZybbvJ8xFTZZIgCK4BGAYYCw/s1600/gta-sa-mod-vehfuncs-extras-hierarquia-uno.png)](http://2.bp.blogspot.com/-zMjwcu8YDD8/WkO2ZymtwsI/AAAAAAAAQk8/KDgdLsgsjNALVmTstZRZybbvJ8xFTZZIgCK4BGAYYCw/s1600/gta-sa-mod-vehfuncs-extras-hierarquia-uno.png)  
+No exemplo acima temos `f_class` que selecionará `unofirma` ou `unovelho`. Caso `unofirma` ser selecionado, será definido a categoria `[unofirma]`.  
 Ao processar os extras da porta, poderá ser aplicado o `adesivofirma[unofirma]`. Tenha a nota de que no exemplo há uma chance de 50% do adesivo ser aplicado ou não. Se você quer forçar que o adesivo sempre apareça caso a categoria `[unofirma]` tenha sido selecionada, no `f_extras_ok` e `f_extras_dam`, deixe `f_extras:1_ok` e `f_extras:1_dam`, assim sempre selecionará, como explicado [acima](#sufixo-).  
 
 **E o que acontece se termos "irmãos" de mesma categoria?**  
