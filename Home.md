@@ -7,6 +7,7 @@
 **Funcionalidades:**
 * [Características](https://github.com/JuniorDjjr/VehFuncs/wiki/Características)
 * [Extras Recursivos](https://github.com/JuniorDjjr/VehFuncs/wiki/Extras-Recursivos)
+* [Fix: Cores de Materiais](https://github.com/JuniorDjjr/VehFuncs/wiki/Fix:-Cores-de-materiais)
 
 **Painel digital:**
 * [Velocímetro](https://github.com/JuniorDjjr/VehFuncs/wiki/Painel-Digital:-Veloc%C3%ADmetro)
