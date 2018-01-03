@@ -7,7 +7,7 @@ Siga a lista de tutoriais na [Home](https://github.com/JuniorDjjr/VehFuncs/wiki)
 
 ## Glossário
 ### node
-Simplesmente um item da hierarquia dentro do modelo.  
+Simplesmente um item da hierarquia dentro do modelo. Também chamado de _nodo_ ou _nó_.
 
 ### hierarquia (pai, filho, irmão etc)
 A lista de nodes é geralmente categorizada como se fosse uma hierarquia familiar, assim facilitando a comunicação. Veja:  
