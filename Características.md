@@ -27,6 +27,7 @@ Utilizar scripts ou arquivos de configuração para veículos é ruim de várias
 ### pj=ID
 **Descrição:** Paintjob / Remap (pintura).  
 **Parâmetros:** ID da paintjob / remap (a partir de "1").  
-**Exemplo:** Usar `pj=1` num Elegy aplicará o remap do arquivo "elegy1.txd". Originalmente o jogo suporta até 5 paintjobs. Se no futuro existir mods que aumentem este limite, você pode aplicar até 9 (caso isso acontecer, eu posso aumentar para 99).    
+**Exemplo:** Usar `pj=1` num Elegy aplicará o remap do arquivo "elegy1.txd". Originalmente o jogo suporta até 5 paintjobs. Se no futuro existir mods que aumentem este limite, você pode aplicar até 9 (caso isso acontecer, eu posso aumentar para 99).  
+**Nota:** Ao aplicar a paintjob, também será aplicado a cor primária branca (1).
 
 (WIP)
