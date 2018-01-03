@@ -26,7 +26,7 @@ Por padrão é contado em km/h (quilômetros por hora). Coloque `mph` no nome do
 
 ## mu=
 Por padrão o mod conta a velocidade de forma precisa (e a partir da rotação das rodas). Se você deseja configurar a velocidade à gosto, use algum multiplicador no nome do node `f_dspeedo`.  
-**Exemplo:** `f_dspeedo_mu=2.0` mostrará o dobro (2.0X) da velocidade real; `f_dspeedo_mu=0.5` mostrará a metade (0.5X) da velocidade real; `f_dspeedo_mph_mu=1.1 mostrará 1.1X da velocidade real, e a partir de uma contagem de mph (milhas por hora).  
+**Exemplo:** `f_dspeedo_mu=2.0` mostrará o dobro (2.0X) da velocidade real; `f_dspeedo_mu=0.5` mostrará a metade (0.5X) da velocidade real; `f_dspeedo_mph_mu=1.1` mostrará um pouco acima da velocidade real, e a partir de uma contagem de mph (milhas por hora).  
 
 ## Detalhes
 Os dígitos são peças comuns. Normalmente são criadas utilizando material de luz personalizada com Improved Vehicle Features (de preferência o material `light_allday_material` (cor 0011FF)), no entanto, caso realmente necessário, você também pode modelar os números e utilizar o material do farol do carro para acender junto com o farol.  
