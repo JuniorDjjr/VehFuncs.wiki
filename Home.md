@@ -2,6 +2,8 @@
 
 ## PT-BR - Português
 ### Como adaptar um veículo ao VehFuncs?
+* [Introdução](https://github.com/JuniorDjjr/VehFuncs/wiki/Introdução) _— comece aqui_  
+
 **Funcionalidades:**
 * [Características](https://github.com/JuniorDjjr/VehFuncs/wiki/Características)
 * [Extras Recursivos](https://github.com/JuniorDjjr/VehFuncs/wiki/Extras-Recursivos)
