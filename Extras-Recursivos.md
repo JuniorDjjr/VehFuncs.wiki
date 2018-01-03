@@ -44,7 +44,7 @@ No exemplo acima,
 * Selecionando `carga`, o script aplicará um motorista personalizado de ID 160 ou 161;
 * E temos 2 extras: `móveis` e `entulho`, onde caso for selecionado `entulho`, aplicará entre 7 e 9 níveis de sujeira ("drt", de "dirty" em inglês) (a configuração vai de 0 à 9).  
 
-Se você achou confuso, tudo bem, no fim da página há um exemplo mais fácil, mas também importante que você entenda o básico deste.  
+Se você achou confuso, tudo bem, no fim da página há um exemplo mais fácil, mas é também importante que você entenda o básico deste.  
 
 Leia mais sobre [Características](https://github.com/JuniorDjjr/VehFuncs/wiki/Características).  
 
