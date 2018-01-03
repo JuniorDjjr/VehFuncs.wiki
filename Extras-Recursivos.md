@@ -30,7 +30,7 @@ Todos os _filhos_ do `f_extras` serão considerado "extras". Tenha a nota de que
 
 ### Sufixo ':'
 Por exemplo, caso o node `extra:2` ser selecionado, ele selecionará `2` _filhos_. É uma coisa que nem sempre você usará, mas em certos casos é muito importante.  
-Como você já deve ter imaginado, não usar o sufixo, por padrão, selecionará somente 1 _filho_. Mas e se o _pai_ tem somente 1 _filho_? Terá 50% de chances do _filho_ ser selecionado. Para forçar que o _filho único_ sempre seja selecionado (100% de chance), use o sufixo `:1` no _pai_, ou seja, `extra:1`, assim o _filho único_ sempre será selecionado.  
+Como você já deve ter imaginado, não usar o sufixo, por padrão, selecionará somente 1 _filho_ (como se você tivesse usado `:1`). Mas e se o _pai_ tem somente 1 _filho_? Terá 50% de chances do _filho_ ser selecionado. Para forçar que o _filho único_ sempre seja selecionado (100% de chance), use o sufixo `:1` no _pai_, ou seja, `extra:1`, assim o _filho único_ sempre será selecionado.  
 Você também pode usar `:0` para criar uma chance de selecionar nenhum _filho_. Por exemplo, há 3 filhos e você quer que selecione um deles, mas também deseja que tenha uma chance de selecionar nenhum deles, basta usar `:0` no pai.  
 
 ### Características
