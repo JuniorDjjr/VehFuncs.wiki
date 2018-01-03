@@ -9,7 +9,7 @@ Antes de prosseguir não deixe de ler a [Introdução](https://github.com/Junior
 * Quantidade ilimitada de peças extras (originalmente é somente 6);
 * Sistema recursivo: Quando um extra ser selecionado, ele selecionará um _filho_, e assim por diante, criando um "agrupamento" onde um extra só aparecerá caso o outro aparecer;
 * Você pode definir quantos extras de cada agrupamento serão selecionados;
-* Possibilidade de adicionar extras em absolutamente qualquer lugar do veículo, como portas e para-choques (originalmente é só no "chassis"). Nota: Sistema de damage e rodas ainda não disponível;
+* Possibilidade de adicionar extras em absolutamente qualquer lugar do veículo, como portas e para-choques (originalmente é só no "chassis"). **Nota: Sistema de damage e rodas ainda não disponível**;
 * Possibilidade de adicionar extras também em trens (originalmente é possível em todos os tipos de veículos, exceto trens);
 * Pode ser usado em conjunto com o sistema de [Características](https://github.com/JuniorDjjr/VehFuncs/wiki/Caracter%C3%ADsticas) para criar variar características de um veículo.
 
