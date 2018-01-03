@@ -29,8 +29,9 @@ Antes de prosseguir quero deixar claro que o sistema é muito flexível e conven
 Todos os _filhos_ do `f_extras` serão considerado "extras". Tenha a nota de que eles podem ter absolutamente qualquer nome, não precisam se chamar "extras" como na imagem acima.  
 
 ### Sufixo ':'
-Por exemplo, caso o node `extra:2` ser selecionado, ele selecionará `2` _filhos_. É uma coisa que você dificilmente usará, mas em certos casos é muito importante.  
-Como você já deve ter imaginado, não usar o sufixo, por padrão, selecionará somente 1 _filho_. Mas e se o extra tem somente 1 _filho_? Terá 50% de chances dele ser selecionado. Para forçar que o "filho único" sempre seja selecionado (100% de chance), use o sufixo `:1` no _pai_, ou seja, `extra:1`, assim o "filho único" sempre será selecionado.  
+Por exemplo, caso o node `extra:2` ser selecionado, ele selecionará `2` _filhos_. É uma coisa que nem sempre você usará, mas em certos casos é muito importante.  
+Como você já deve ter imaginado, não usar o sufixo, por padrão, selecionará somente 1 _filho_. Mas e se o _pai_ tem somente 1 _filho_? Terá 50% de chances do _filho_ ser selecionado. Para forçar que o _filho único_ sempre seja selecionado (100% de chance), use o sufixo `:1` no _pai_, ou seja, `extra:1`, assim o _filho único_ sempre será selecionado.  
+Você também pode usar `:0` para criar uma chance de selecionar nenhum _filho_. Por exemplo, há 3 filhos e você quer que selecione um deles, mas também deseja que tenha uma chance de selecionar nenhum deles, basta usar `:0` no pai.  
 
 ### Características
 É possível utilizar o sistema de [Características](https://github.com/JuniorDjjr/VehFuncs/wiki/Características) junto com extras, assim possibilitando o veículo ter certas características baseadas em quais extras foram selecionados.  
