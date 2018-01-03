@@ -44,6 +44,8 @@ No exemplo acima,
 * Selecionando `carga`, o script aplicará um motorista personalizado de ID 160 ou 161;
 * E temos 2 extras: `móveis` e `entulho`, onde caso for selecionado `entulho`, aplicará entre 7 e 9 níveis de sujeira ("drt", de "dirty" em inglês) (a configuração vai de 0 à 9).  
 
+Se você achou confuso, tudo bem, no fim da página há um exemplo mais fácil, mas também importante que você entenda o básico deste.  
+
 Leia mais sobre [Características](https://github.com/JuniorDjjr/VehFuncs/wiki/Características).  
 
 ### Seleção de categoria
@@ -55,9 +57,14 @@ Afinal, por exemplo, queremos que caso uma escada aparecer no teto (`chassis`) a
 No exemplo acima temos `f_class` que selecionará `unofirma` ou `unovelho`. Caso `unofirma` ser selecionado, será definido a categoria `[unofirma]`.  
 Ao processar os extras da porta, poderá ser aplicado o `adesivofirma[unofirma]`. Tenha a nota de que no exemplo há uma chance de 50% do adesivo ser aplicado ou não. Se você quer forçar que o adesivo sempre apareça caso a categoria `[unofirma]` tenha sido selecionada, no `f_extras_ok` e `f_extras_dam`, deixe `f_extras:1_ok` e `f_extras:1_dam`, assim sempre selecionará, como explicado [acima](#sufixo-).  
 
+Você também pode colocar características logo no nome da class, assim as características serão aplicadas logo caso a tal class ser escolhida.  
+
 **Nota:** Só é suportado uma categoria por node.
 
 **E o que acontece se termos "irmãos" de mesma categoria?**  
 Caso exista 2 nodes "irmãos" marcados com a mesma categoria, o funcionamento de escolha dos extras será exatamente o mesmo entre eles. No entanto, caso você definiu o [sufixo ":"](#sufixo-) como um número maior do que o total de "irmãos", primeiramente será selecionado entre os "irmãos", e em seguida selecionará normalmente os nodes que sobrou e não tenham categoria (bem conveniente, não?).
+
+**Veja um último exemplo semelhante ao que vimos antes. Dentro do ZModeler:**  
+[![](http://2.bp.blogspot.com/-xjz78PHXWek/Wk0lPCKS-kI/AAAAAAAAQrY/GpEpKv5Pot8ProefgBmQsMnNC5pRNQ1kQCK4BGAYYCw/s1600/vehfuncs-zmodeler-extras.png)](http://2.bp.blogspot.com/-xjz78PHXWek/Wk0lPCKS-kI/AAAAAAAAQrY/GpEpKv5Pot8ProefgBmQsMnNC5pRNQ1kQCK4BGAYYCw/s1600/vehfuncs-zmodeler-extras.png)  
 
 (WIP)
