@@ -8,7 +8,7 @@ Assim, além do extra, também será aplicado um motorista (ID 50, originalmente
 Você pode ver este exemplo completo na página de [Extras Recursivos](https://github.com/JuniorDjjr/VehFuncs/wiki/Extras-Recursivos).  
 
 ## Como usar
-Basta aplicar o nome da função em qualquer node dentro do .dff do veículo. Não há mistério.  
+Basta aplicar o nome da função em qualquer node dentro do .dff do veículo. Não há mistério, no entanto, lembre-se que o jogo suporta nodes com até somente 23 letras.  
 Por exemplo `chassis_drv=50`, o VehFuncs procurará por `drv=`, encontrará, e trocará o ID do motorista pelo ID `50`.  
 Você pode colocar em qualquer lugar, exceto dentro de para-choques, portas etc. Pode também criar um dummy novo para isso se preferir.  
 
@@ -17,15 +17,15 @@ VehFuncs funciona processando todos os nodes do veículo em busca de funções. 
 Utilizar scripts ou arquivos de configuração para veículos é ruim de várias formas, tanto para o desempenho do mod quanto para o trabalho do modelador. É muito mais interessante o modelador aplicar as características do veículo logo durante a criação dele e lançar o veículo sem nenhum arquivo adicional.
 
 ## Funções
-### drv
+### drv=ID
 **Descrição:** Driver (motorista).  
 **Parâmetros:** ID do modelo.  
 **Exemplo:** `drv=50`, `drv=190`.  
 **Em breve:** Será possível definir mais de uma possibilidade de motorista, por exemplo `drv=50,190` para selecionar ID 50 ou 190, ou então `drv=50-55` para selecionar entre 50 e 55.  
 
-### pj
+### pj=ID
 **Descrição:** Paintjob / Remap (pintura).  
 **Parâmetros:** ID da paintjob / remap (a partir de "1").  
-**Exemplo:** Usar `pj=1` num Elegy aplicará o remap do arquivo "elegy1.txd". Originalmente o jogo suporta até 5 paintjobs. Se no futuro existir mods que aumentem este limite, você pode aplicar até 9 (caso isso acontecer, posso aumentar para 99).    
+**Exemplo:** Usar `pj=1` num Elegy aplicará o remap do arquivo "elegy1.txd". Originalmente o jogo suporta até 5 paintjobs. Se no futuro existir mods que aumentem este limite, você pode aplicar até 9 (caso isso acontecer, eu posso aumentar para 99).    
 
 (WIP)
