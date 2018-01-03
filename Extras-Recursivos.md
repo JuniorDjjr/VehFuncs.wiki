@@ -1,11 +1,13 @@
 # Novo sistema de extras (variações)
 ## Utilidade
 A atual sistema de variação de peças de veículos do GTA SA é muito limitado. Esta função visa eliminar estes limites.  
-Funciona em um sistema totalmente novo (sem substituir o atual sistema de extras do jogo), proporcionando muitas vantagens.
+Funciona em um sistema totalmente novo (sem substituir o atual sistema de extras do jogo), proporcionando muitas vantagens.  
+
+Antes de prosseguir não deixe de ler a [Introdução](https://github.com/JuniorDjjr/VehFuncs/wiki/Introdução).  
 
 ### Pontos fortes:
 * Quantidade ilimitada de peças extras (originalmente é somente 6);
-* Sistema recursivo: Quando um extra ser selecionado, ele selecionará um "filho", e assim por diante, criando um "agrupamento" de "categorias" onde um extra só aparecerá caso o outro aparecer;
+* Sistema recursivo: Quando um extra ser selecionado, ele selecionará um _filho_, e assim por diante, criando um "agrupamento" de "categorias" onde um extra só aparecerá caso o outro aparecer;
 * Você pode definir quantos extras de cada agrupamento serão selecionados;
 * Possibilidade de adicionar extras em absolutamente qualquer lugar do veículo, como portas e para-choques (originalmente é só no "chassis"). Nota: Sistema de damage e rodas ainda não disponível;
 * Possibilidade de adicionar extras também em trens (originalmente é possível em todos os tipos de veículos, exceto trens);
@@ -24,11 +26,11 @@ Antes de prosseguir quero deixar claro que o sistema é muito flexível e conven
 
 ### Gatilho 'f_extras'
 `f_extras` é um "gatilho", ou seja, um node que representa o ponto inicial; ele sempre será visível, no entanto, não precisa existir nenhum modelo dentro dele, pode ser simplesmente um dummy (ou seja, um node vazio).  
-Todos os "filhos" do `f_extras` serão considerado "extras". Tenha a nota de que eles podem ter absolutamente qualquer nome, não precisam se chamar "extras" como na imagem acima.  
+Todos os _filhos_ do `f_extras` serão considerado "extras". Tenha a nota de que eles podem ter absolutamente qualquer nome, não precisam se chamar "extras" como na imagem acima.  
 
 ### Sufixo ':'
-Por exemplo, caso o node `extra:2` ser selecionado, ele selecionará `2` "filhos". É uma coisa que você dificilmente usará, mas em certos casos é muito importante.  
-Como você já deve ter imaginado, não usar o sufixo, por padrão, selecionará somente 1 "filho". Mas e se o extra tem somente 1 "filho"? Terá 50% de chances dele ser selecionado. Para forçar que o "filho único" sempre seja selecionado (100% de chance), use o sufixo `:1` no "pai", ou seja, `extra:1`, assim o "filho único" sempre será selecionado.  
+Por exemplo, caso o node `extra:2` ser selecionado, ele selecionará `2` _filhos_. É uma coisa que você dificilmente usará, mas em certos casos é muito importante.  
+Como você já deve ter imaginado, não usar o sufixo, por padrão, selecionará somente 1 _filho_. Mas e se o extra tem somente 1 _filho_? Terá 50% de chances dele ser selecionado. Para forçar que o "filho único" sempre seja selecionado (100% de chance), use o sufixo `:1` no _pai_, ou seja, `extra:1`, assim o "filho único" sempre será selecionado.  
 
 ### Características
 É possível utilizar o sistema de [Características](https://github.com/JuniorDjjr/VehFuncs/wiki/Características) junto com extras, assim possibilitando o veículo ter certas características baseadas em quais extras foram selecionados.  
@@ -36,7 +38,7 @@ Como você já deve ter imaginado, não usar o sufixo, por padrão, selecionará
 No exemplo acima,  
 * O mod selecionará aleatoriamente o extra `gás` ou `carga`;
 * Caso selecionar o `gás`, também aplicará um ID personalizado ao motorista (190) configurado no `drv=190` ("drv" de "driver") e a paintjob 1 configurado no `pj=1` (de "paintjob"), que seria uma pintura de caminhão de gás;
-* E o que é aquele `:2`? É quantos extras "filhos" serão selecionados;
+* E o que é aquele `:2`? É quantos extras _filhos_ serão selecionados;
 * Neste caso, os filhos do extra `gás` são `botijões` e `interior`, selecionará os 2;
 * `botijões` tem 2 extras que contém variações de botijões, será selecionado e aparecerá 1 deles;
 * `Interior` tem 3 extras e está configurado para selecionar 2 extras (`:2`), portanto selecionará 2 dos 3: `revistas` e/ou `garrafas` e/ou `pédecabra`. Caso selecionar `garrafas`, também há chance de selecionar `copo`;
@@ -61,8 +63,8 @@ Você também pode colocar características logo no nome da class, assim as cara
 
 **Nota:** Só é suportado uma categoria por node.
 
-**E o que acontece se termos "irmãos" de mesma categoria?**  
-Caso exista 2 nodes "irmãos" marcados com a mesma categoria, o funcionamento de escolha dos extras será exatamente o mesmo entre eles. No entanto, caso você definiu o [sufixo ":"](#sufixo-) como um número maior do que o total de "irmãos", primeiramente será selecionado entre os "irmãos", e em seguida selecionará normalmente os nodes que sobrou e não tenham categoria (bem conveniente, não?).
+**E o que acontece se termos _irmãos_ de mesma categoria?**  
+Caso exista 2 nodes _irmãos_ marcados com a mesma categoria, o funcionamento de escolha dos extras será exatamente o mesmo entre eles. No entanto, caso você definiu o [sufixo ":"](#sufixo-) como um número maior do que o total de _irmãos_, primeiramente será selecionado entre os _irmãos_, e em seguida selecionará normalmente os nodes que sobrou e não tenham categoria (bem conveniente, não?).
 
 **Veja um último exemplo semelhante ao que vimos antes. Dentro do ZModeler:**  
 [![](http://2.bp.blogspot.com/-xjz78PHXWek/Wk0lPCKS-kI/AAAAAAAAQrY/GpEpKv5Pot8ProefgBmQsMnNC5pRNQ1kQCK4BGAYYCw/s1600/vehfuncs-zmodeler-extras.png)](http://2.bp.blogspot.com/-xjz78PHXWek/Wk0lPCKS-kI/AAAAAAAAQrY/GpEpKv5Pot8ProefgBmQsMnNC5pRNQ1kQCK4BGAYYCw/s1600/vehfuncs-zmodeler-extras.png)  
