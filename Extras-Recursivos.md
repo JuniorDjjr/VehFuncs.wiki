@@ -1,9 +1,9 @@
 # Novo sistema de extras (variações)
 ## Utilidade
+**_Antes de prosseguir não deixe de ler a [Introdução](https://github.com/JuniorDjjr/VehFuncs/wiki/Introdução)._**  
+
 A atual sistema de variação de peças de veículos do GTA SA é muito limitado. Esta função visa eliminar estes limites.  
 Funciona em um sistema totalmente novo (sem substituir o atual sistema de extras do jogo), proporcionando muitas vantagens.  
-
-Antes de prosseguir não deixe de ler a [Introdução](https://github.com/JuniorDjjr/VehFuncs/wiki/Introdução).  
 
 ### Pontos fortes:
 * Quantidade ilimitada de peças extras (originalmente é somente 6);
