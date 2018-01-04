@@ -8,6 +8,7 @@
 * [Características](https://github.com/JuniorDjjr/VehFuncs/wiki/Características)
 * [Extras Recursivos](https://github.com/JuniorDjjr/VehFuncs/wiki/Extras-Recursivos)
 * [Fix: Cores de Materiais](https://github.com/JuniorDjjr/VehFuncs/wiki/Fix:-Cores-de-materiais)
+* [Fix: Veículos Adaptados ao IVF](https://github.com/JuniorDjjr/VehFuncs/wiki/Fix:-Ve%C3%ADculos-adaptados-ao-IVF)
 
 **Painel digital:**
 * [Velocímetro](https://github.com/JuniorDjjr/VehFuncs/wiki/Painel-Digital:-Veloc%C3%ADmetro)
@@ -16,4 +17,5 @@
 
 ## EN - English
 ### How to adapt a vehicle to VehFuncs?
-_(english soon)_
+_(english soon)_  
+
