@@ -30,4 +30,9 @@ Utilizar scripts ou arquivos de configuração para veículos é ruim de várias
 **Exemplo:** Usar `pj=1` num Elegy aplicará o remap do arquivo "elegy1.txd". Originalmente o jogo suporta até 5 paintjobs. Se no futuro existir mods que aumentem este limite, você pode aplicar até 9 (caso isso acontecer, eu posso aumentar para 99).  
 **Nota:** Ao aplicar a paintjob, também será aplicado a cor primária branca (1).
 
+### drt=MIN-MAX
+**Descrição:** Dirty (nível de sujeira).  
+**Parâmetros:** Use números entre `0` e `9`, onde `0` é sem sujeira, e `9` é sujeira máxima. Geralmente é configurado separado com um traço, como `MÍNIMO-MÁXIMO` para assim aplicar de maneira aleatória, no entanto, você também pode usar `drt=NÚMERO`.  
+**Exemplo:** `drt=0-3` aplica algum valor entre 0 e 3 de sujeira, ou seja, o veículo será limpo ou com pouca sujeira; `drt=6-9` aplica entre 6 e 9, ou seja, bem sujo; `drt=5` aplicará a metade de sujeira.  
+
 (WIP)
