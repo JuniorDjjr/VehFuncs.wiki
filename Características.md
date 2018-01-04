@@ -1,5 +1,7 @@
 # Aplicar características dentro do .dff
 ## Utilidade
+**_Antes de prosseguir não deixe de ler a [Introdução](https://github.com/JuniorDjjr/VehFuncs/wiki/Introdução)._**  
+
 Há casos em que o modelador deseja certas características ao veículo, como por exemplo algum motorista personalizado, controlar o nível de sujeira etc. Utilizando desta função em conjunto com o novo sistema de extras, tudo fica mais interessante:  
 Vamos supor que você criou um caminhão, e quer que uma variação extra dele seja de gás, mas também deseja que, caso este extra seja selecionado, também aplique uma paintjob e um motorista personalizado.  
 [![](http://2.bp.blogspot.com/-JjHpumytMcs/WkvtxejjAZI/AAAAAAAAQqA/AuHk3rS2oHMWcjXBmXs9DqAXan3JYtU0ACK4BGAYYCw/s600/gta-sa-vehfuncs-gas.jpg)](http://2.bp.blogspot.com/-JjHpumytMcs/WkvtxejjAZI/AAAAAAAAQqA/AuHk3rS2oHMWcjXBmXs9DqAXan3JYtU0ACK4BGAYYCw/s600/gta-sa-vehfuncs-gas.jpg)  
