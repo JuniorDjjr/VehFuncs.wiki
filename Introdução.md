@@ -10,7 +10,7 @@ Siga a lista de tutoriais na [Home](https://github.com/JuniorDjjr/VehFuncs/wiki)
 Simplesmente um item da hierarquia dentro do modelo. Também chamado de _nodo_ ou _nó_.
 
 ### hierarquia (pai, filho, irmão etc)
-A lista de nodes é geralmente categorizada como se fosse uma hierarquia familiar, assim facilitando a comunicação. Veja:  
+A lista de nodes é geralmente categorizada como se fosse uma hierarquia familiar, assim facilitando a nossa comunicação. Veja:  
 ![](http://4.bp.blogspot.com/-WBwoyG3rYAY/Wk0hBp1aBRI/AAAAAAAAQrI/1jPfa3A20TIv1n5OSY65sR_z7APmpV4dgCK4BGAYYCw/s1600/hierarquia-zmodeler-nodes.png)  
 
 ### dummy
