@@ -71,4 +71,9 @@ Caso exista 2 nodes _irmãos_ marcados com a mesma categoria, o funcionamento de
 **Veja um último exemplo semelhante ao que vimos antes. Dentro do ZModeler:**  
 [![](http://2.bp.blogspot.com/-xjz78PHXWek/Wk0lPCKS-kI/AAAAAAAAQrY/GpEpKv5Pot8ProefgBmQsMnNC5pRNQ1kQCK4BGAYYCw/s1600/vehfuncs-zmodeler-extras.png)](http://2.bp.blogspot.com/-xjz78PHXWek/Wk0lPCKS-kI/AAAAAAAAQrY/GpEpKv5Pot8ProefgBmQsMnNC5pRNQ1kQCK4BGAYYCw/s1600/vehfuncs-zmodeler-extras.png)  
 
+## Exemplos
+### Trator + Carreta
+Utiliza o sistema de extras. Na carreta é um ótimo exemplo de `:1+`.
+[Download](http://www.mixmods.com.br/2018/01/trator-valtra-685-carreta-sa-style.html)  
+
 (WIP)
