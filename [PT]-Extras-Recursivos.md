@@ -1,6 +1,6 @@
 # Novo sistema de extras (variações)
 ## Utilidade
-**_Antes de prosseguir não deixe de ler a [Introdução](https://github.com/JuniorDjjr/VehFuncs/wiki/Introdução)._**  
+**_Antes de prosseguir não deixe de ler a [Introdução](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BPT%5D-Introdução)._**  
 
 A atual sistema de variação de peças de veículos do GTA SA é muito limitado. Esta função visa eliminar estes limites.  
 Funciona em um sistema totalmente novo (sem substituir o atual sistema de extras do jogo), proporcionando muitas vantagens.  
@@ -11,7 +11,7 @@ Funciona em um sistema totalmente novo (sem substituir o atual sistema de extras
 * Você pode definir quantos extras de cada agrupamento serão selecionados;
 * **Em breve:** Possibilidade de adicionar extras em absolutamente qualquer lugar do veículo, como portas e para-choques (originalmente é só no "chassis") inclusive com damage funcional;
 * Possibilidade de adicionar extras também em trens (originalmente é possível em todos os tipos de veículos, exceto trens);
-* Pode ser usado em conjunto com o sistema de [Características](https://github.com/JuniorDjjr/VehFuncs/wiki/Caracter%C3%ADsticas) para criar variar características de um veículo.
+* Pode ser usado em conjunto com o sistema de [Características](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BPT%5D-Caracter%C3%ADsticas) para criar variar características de um veículo.
 
 ### Pontos ruins:
 * Caso o jogador que baixar o seu mod de veículo não ter VehFuncs instalado, todos os extras ficarão visíveis por padrão.
@@ -35,7 +35,7 @@ Como dito, você pode usar `:0` para criar uma chance de selecionar nenhum _filh
 Mas provavelmente o que você mais usará é o `:0+` ou `:1+`. Para entender, o `+` no fim quer dizer literalmente _"aleatorize até a quantidade máxima"_, ou seja, se você usar `:0+`, selecionará nenhum, ou um, ou alguns, ou todos os _filhos_! Assim como `:1+` selecionará pelo pelo menos um, ou alguns, ou todos. Em resumo, o número após o `:` quer dizer _"selecione no mínimo isto"_ e o `+` quer dizer _"...aleatoriamente até o máximo possível"_.  
 
 ### Características
-É possível utilizar o sistema de [Características](https://github.com/JuniorDjjr/VehFuncs/wiki/Características) junto com extras, assim possibilitando o veículo ter certas características baseadas em quais extras foram selecionados.  
+É possível utilizar o sistema de [Características](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BPT%5D-Características) junto com extras, assim possibilitando o veículo ter certas características baseadas em quais extras foram selecionados.  
 [![](http://1.bp.blogspot.com/-EMhUknOrZO4/WiyRP0tP9KI/AAAAAAAAQcU/G8PCmazUKCkCU3QIDXFpcgjG6wxGFM_nACK4BGAYYCw/s1600/gta-sa-mod-vehfuncs-extras-hierarchy.png)](http://1.bp.blogspot.com/-EMhUknOrZO4/WiyRP0tP9KI/AAAAAAAAQcU/G8PCmazUKCkCU3QIDXFpcgjG6wxGFM_nACK4BGAYYCw/s1600/gta-sa-mod-vehfuncs-extras-hierarchy.png)  
 No exemplo acima,  
 * O mod selecionará aleatoriamente o extra `gás` ou `carga`;
@@ -50,7 +50,7 @@ No exemplo acima,
 
 Se você achou confuso, tudo bem, no fim da página há um exemplo mais fácil, mas é também importante que você entenda o básico deste.  
 
-Leia mais sobre [Características](https://github.com/JuniorDjjr/VehFuncs/wiki/Características).  
+Leia mais sobre [Características](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BPT%5D-Características).  
 
 ### Seleção de categoria
 Certo, aprendemos a colocar extras em algum lugar do carro, mas como se comunicar entre diferentes partes do carro?  
