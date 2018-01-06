@@ -12,7 +12,7 @@ Simply an item of the hierarchy within the template.
 ### hierarchy (parent, child, brother etc)
 The list of nodes is generally categorized as a family hierarchy, thus facilitating our communication.
 See:  
-![](http://4.bp.blogspot.com/-WBwoyG3rYAY/Wk0hBp1aBRI/AAAAAAAAQrI/1jPfa3A20TIv1n5OSY65sR_z7APmpV4dgCK4BGAYYCw/s1600/hierarquia-zmodeler-nodes.png)  
+![](http://4.bp.blogspot.com/-sy4K173f1UA/Wk0yxJ4wa8I/AAAAAAAAQr0/ndTLKZpBN3ghswAqbhdJoPjwAoG14lJcQCK4BGAYYCw/s1600/hierarquia-zmodeler-nodes-en.png)  
 
 ### dummy
 An empty node. Dummy is a pseudo, a simulated, a false node used to indicate a position / rotation or other information. In ZModeler generally a dummy is created by a copy of an existing dummy, thus facilitating in positioning and rotation.
