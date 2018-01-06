@@ -29,9 +29,10 @@ Antes de prosseguir quero deixar claro que o sistema é muito flexível e conven
 Todos os _filhos_ do `f_extras` serão considerado "extras". Tenha a nota de que eles podem ter absolutamente qualquer nome, não precisam se chamar "extras" como na imagem acima.  
 
 ### Sufixo ':'
-Leia isso como _"selecione pelo menos X filhos"_, por exemplo `:2` selecionará 2 _filhos_; `:1` selecionará 1 _filho_ (o que é o padrão); `:0` pode ser que selecione 1, ou nenhum. É uma coisa que nem sempre você usará, mas em certos casos é muito importante.  
-Como dito, se você não usar o `:` por padrão selecionará 1 _filho_, mas se o _pai_ tem somente 1 _filho_? Então terá 50% de chances do _filho_ ser selecionado. Para forçar que o _filho único_ sempre seja selecionado (100% de chance), use o sufixo `:1` no _pai_, ou seja, `extra:1`, assim o _filho único_ sempre será selecionado.  
+Leia isso como _"selecione X filhos"_, por exemplo `:2` selecionará 2 _filhos_; `:1` selecionará 1 _filho_ (o que é o padrão); `:0` pode ser que selecione 1, ou nenhum.  
+Como dito, se você não usar o `:` por padrão selecionará 1 _filho_, mas se o _pai_ tem somente 1 _filho_? Então terá 50% de chances do _filho_ ser selecionado. Para forçar que o _filho único_ sempre seja selecionado (100% de chance), use o sufixo `:1` no _pai_.
 Como dito, você pode usar `:0` para criar uma chance de selecionar nenhum _filho_. Por exemplo, há 3 _filhos_ e você quer que selecione um deles, mas também deseja que tenha uma chance de selecionar nenhum deles, basta usar `:0` no _pai_.  
+Mas provavelmente o que você mais usará é o `:0+` ou `:1+`. Para entender, o `+` no fim quer dizer literalmente _"aleatorize até a quantidade máxima"_, ou seja, se você usar `:0+`, selecionará nenhum, ou um, ou alguns, ou todos os _filhos_! Assim como `:1+` selecionará pelo pelo menos um, ou alguns, ou todos. Você também pode usar `:2+` etc. É muito útil caso você tenha extras que não importa se apareça somente um ou todos juntos.  
 
 ### Características
 É possível utilizar o sistema de [Características](https://github.com/JuniorDjjr/VehFuncs/wiki/Características) junto com extras, assim possibilitando o veículo ter certas características baseadas em quais extras foram selecionados.  
