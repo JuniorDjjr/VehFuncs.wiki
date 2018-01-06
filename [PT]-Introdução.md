@@ -17,6 +17,6 @@ A lista de nodes é geralmente categorizada como se fosse uma hierarquia familia
 Um node vazio. Dummy é um pseudo, um simulado, um node falso usado para indicar uma posição / rotação ou outra informação. No ZModeler geralmente um dummy é criado por uma cópia de um dummy já existente, assim facilitando no posicionamento e rotação.  
 
 ## Informações importantes
-Várias funções são aplicadas direto no nome do node (por exemplo [Características](https://github.com/JuniorDjjr/VehFuncs/wiki/Características)), **tenha em mente de que o GTA SA suporta nodes com nomes de até somente 23 letras!** Cuidado ao deixar os nodes com nomes muito longos, causará crash.  
+Várias funções são aplicadas direto no nome do node (por exemplo [Características](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BPT%5D-Características)), **tenha em mente de que o GTA SA suporta nodes com nomes de até somente 23 letras!** Cuidado ao deixar os nodes com nomes muito longos, causará crash.  
 
 (WIP)
