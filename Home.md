@@ -17,5 +17,9 @@
 
 ## EN - English
 ### How to adapt a vehicle to VehFuncs?
-_(english soon)_  
+* [Introduction](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Introduction) _— start here_  
+
+**Functionalities:**
+* [Characteristics](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Characteristics)
+_(english being written)_  
 
