@@ -22,20 +22,20 @@ Using scripts or configuration files for vehicles is bad in many ways, both for 
 
 ## Functions
 ### drv=ID
-**Descrição:** Driver (motorista).  
-**Parâmetros:** ID do modelo.  
-**Exemplo:** `drv=50`, `drv=190`.  
-**Em breve:** Será possível definir mais de uma possibilidade de motorista, por exemplo `drv=50,190` para selecionar ID 50 ou 190, ou então `drv=50-55` para selecionar entre 50 e 55.  
+**Description:** Driver.  
+**Parameters:** Model ID.  
+**Example:** `drv=50`, `drv=190`.  
+**Soon:** It will be possible to define more than one driver possibility, for example `drv=50,190` to select ID 50 or 190, or so `drv=50-55` to select between 50 and 55.  
 
 ### pj=ID
-**Descrição:** Paintjob / Remap (pintura).  
-**Parâmetros:** ID da paintjob / remap (a partir de "1").  
-**Exemplo:** Usar `pj=1` num Elegy aplicará o remap do arquivo "elegy1.txd". Originalmente o jogo suporta até 5 paintjobs. Se no futuro existir mods que aumentem este limite, você pode aplicar até 9 (caso isso acontecer, eu posso aumentar para 99).  
-**Nota:** Ao aplicar a paintjob, também será aplicado a cor primária branca (1).
+**Description:** Paintjob / Remap.  
+**Parameters:** Paintjob /remap ID (from "1").  
+**Example:** Use `pj=1` in an Elegy will apply the remap of the file "elegy1.txd". Originally the game supports 5 paintjobs. If in the future there are mods that increase this limit, you can apply up to 9 (if this happens, I can increase it to 99).  
+**Note:** When applying a paintjob, it will also apply white (1) in primary color.
 
 ### drt=MIN-MAX
-**Descrição:** Dirty (nível de sujeira).  
-**Parâmetros:** Use números entre `0` e `9`, onde `0` é sem sujeira, e `9` é sujeira máxima. Geralmente é configurado separado com um traço, como `MÍNIMO-MÁXIMO` para assim aplicar de maneira aleatória, no entanto, você também pode usar `drt=NÚMERO`.  
-**Exemplo:** `drt=0-3` aplica algum valor entre 0 e 3 de sujeira, ou seja, o veículo será limpo ou com pouca sujeira; `drt=6-9` aplica entre 6 e 9, ou seja, bem sujo; `drt=5` aplicará a metade de sujeira.  
+**Description:** Dirt (dirt level).  
+**Parameters:** Use numbers between  `0` and `9`, where`0` is without dirt, and `9` is maximum dirt. Generally is configurated with a hyphen, as `MINIMUM-MAXIMUM` to randomly apply, but, you can also use `drt=NUMBER`.  
+**Example:** `drt=0-3` apply some value between 0 and 3 of dirt, so, the vehicle will be clean or a bit dirty; `drt=6-9` applies between 6 and 9, so, very dirty; `drt=5` apply half of the dirt.  
 
 (WIP)
