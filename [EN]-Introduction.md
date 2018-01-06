@@ -18,6 +18,6 @@ See:
 An empty node. Dummy is a pseudo, a simulated, a false node used to indicate a position / rotation or other information. In ZModeler generally a dummy is created by a copy of an existing dummy, thus facilitating in positioning and rotation.
 
 ## Important informations
-Various functions are applied directly to the node name (e.g. [Caracteristics](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Caracteristics)), **keep in mind that GTA SA supports nodes with names of up to only 23 letters!** Beware leaving nodes with very long names will cause crash.  
+Various functions are applied directly to the node name (e.g. [Characteristics](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Characteristics)), **keep in mind that GTA SA supports nodes with names of up to only 23 letters!** Beware leaving nodes with very long names will cause crash.  
 
 (WIP)
