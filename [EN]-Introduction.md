@@ -1,0 +1,23 @@
+## What?
+VehFuncs is a mod for GTA San Andreas with the aim of adding more functionality to the game vehicles, thus enabling the modeler to do things that were not possible before.  
+
+## How to adapt
+You can use any software that create vehicles to GTA SA, as 3DS Max and ZModeler.
+Follow the tutorials list at [Home](https://github.com/JuniorDjjr/VehFuncs/wiki).  
+
+## Glossary
+### node
+Simply an item of the hierarchy within the template.  
+
+### hierarchy (parent, child, brother etc)
+The list of nodes is generally categorized as a family hierarchy, thus facilitating our communication.
+See:  
+![](http://4.bp.blogspot.com/-WBwoyG3rYAY/Wk0hBp1aBRI/AAAAAAAAQrI/1jPfa3A20TIv1n5OSY65sR_z7APmpV4dgCK4BGAYYCw/s1600/hierarquia-zmodeler-nodes.png)  
+
+### dummy
+An empty node. Dummy is a pseudo, a simulated, a false node used to indicate a position / rotation or other information. In ZModeler generally a dummy is created by a copy of an existing dummy, thus facilitating in positioning and rotation.
+
+## Important informations
+Various functions are applied directly to the node name (e.g. [Caracteristics](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BPT%5D-Caracteristics)), **keep in mind that GTA SA supports nodes with names of up to only 23 letters!** Beware leaving nodes with very long names will cause crash.  
+
+(WIP)
