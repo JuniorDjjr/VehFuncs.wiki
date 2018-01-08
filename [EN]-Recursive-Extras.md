@@ -1,0 +1,79 @@
+# New extra (variations) system
+## Utility
+**_Before proceeding, be sure to read the [Introduction](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Introduction)._**  
+
+The current variation part system of GTA SA is very limited. This function aims to eliminate these limits.  
+It works on a whole new system (without replacing the current game extras system), providing many advantages.  
+
+### Strong points:
+* Unlimited amount of extra parts (originally is only 6);
+* Recursive system: When an extra is selected, it will select a _child_, and so on, creating a "grouping" where an extra will only appear if the other appears;
+* You can define how many extras from each grouping will be selected;
+* **Soon:** Possibility to add extras anywhere in the vehicle, such as doors and bumpers (originally only in the "chassis") with functional damage;
+* Possibility to add extras also on trains (originally is possible in all vehicles types except trains);
+* Can be used in conjunction with the [Characteristics](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Characteristics) para criar variar características de um veículo.
+
+### Weak points:
+* If the player who download your vehicle mod doesn't have VehFuncs installed, all extras will be visible by default.
+
+## Basics
+The basic syntax is as follows:
+[![](http://2.bp.blogspot.com/-Y0XBhDsFX0U/Wi6ziiCLQxI/AAAAAAAAQdA/u3wk3nigQjUlsL_Nhd6NDlbIuW2pEiEYACK4BGAYYCw/s1600/gta-sa-mod-vehfuncs-extras-en.png)](http://2.bp.blogspot.com/-Y0XBhDsFX0U/Wi6ziiCLQxI/AAAAAAAAQdA/u3wk3nigQjUlsL_Nhd6NDlbIuW2pEiEYACK4BGAYYCw/s1600/gta-sa-mod-vehfuncs-extras-en.png)
+The above image is self-explanatory and already teaches you the basics of how it works.  
+Note that the name "extra" is just an example, it can be anything else.  
+
+Before proceeding I want to make it clear that the system is very flexible and convenient, you do not need to use too much memory, even, the names of the functions can be written in any order and as you please. In fact, each node doesn't even need a name, nor some visible model inside it.  
+
+### Trigger 'f_extras'
+`f_extras` is a "trigger", that is, a node that represents the starting point; it will always be visible, however, there doesn't have to be any model inside it, it can simply be a dummy (an empty node).  
+All _childs_ of `f_extras` will be considered "extras". Note that they can have absolutely any name, don't need to be called "extras" as in the image above.  
+
+### Suffix ':'
+Read this as _"select X childs"_, for example `:2` will select 2 _childs_; `:1` will select 1 _child_ (what is the default); `:0` may select 1, or none.  
+As said, if you use `:` by default will select 1 _child_, but if the _parent_ has only 1 _child_? So will have 50% of chances to the _child_ be selected. To force that the _single child_ always be selected (100% of chance), use the suffix `:1` on _parent_.
+As said, you can use `:0` to create a chance to select no _child_. For example, there's 3 _childs_ and you want to select one of them, but you also want a chance to select none of them, just use `:0` on _parent_.
+But probably what you will most use is the `:0+` or `:1+`. To understand, the `+` at the end is literally _"randomize up to maximum quantity"_, so, if you use `:0+`, it will select no one, or one, or some, or all _childs_! As so `:1+` will select at least one, or some, or all. In short, the number after `:` mean _"select at least this"_ and the `+` mean _"...randomly up to the maximum possible"_.
+
+### Characteristics
+It is possible to use the [Characteristics](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Characteristics) along with extras, thus enabling the vehicle to have certain features based on which extras were selected.  
+[![](http://2.bp.blogspot.com/-liSK9QOf8iQ/Wi6zqPpVnSI/AAAAAAAAQdI/0m2EgMe_O_gaisvHkQvQp4bBfwCRp7VpwCK4BGAYYCw/s1600/gta-sa-mod-vehfuncs-extras-hierarchy-en.png)](http://2.bp.blogspot.com/-liSK9QOf8iQ/Wi6zqPpVnSI/AAAAAAAAQdI/0m2EgMe_O_gaisvHkQvQp4bBfwCRp7VpwCK4BGAYYCw/s1600/gta-sa-mod-vehfuncs-extras-hierarchy-en.png)  
+In the above example,  
+* The mod will select randomly the extras `gas` or `cargo`;
+* If select `gas`, will also apply a custom ID driver (190) configured at `drv=190` ("drv" from "driver") and the paintjob 1 configured at `pj=1` (from "paintjob"), which would be a gas truck painting;
+* And what is that `:2`? How many _child_ extras will be selected;
+* In this case, the childs of `gas` extra is `cylinders` and `interior`, will select both;
+* `cylinders` have 2 extras which contains variations of cylinders, will be selected and 1 of them will appear;
+* `Interior` has 3 extras and is set to select 2 extras (`:2`), so you will select 2 of 3: `magazines` and/or `bottles` and/or `crowbar`. If select `bottles`, there is also a chance to select `cup`;
+* And if `gas` was not selected? Will be selected `cargo`;
+* Selecting `carga`, the script will apply a custom driver of ID 160 or 161;
+* And we have 2 extras: `furniture` and `rubble`, where if `rubble` is selected, will apply between 7 and 9 dirt level ("drt" from "dirty") (the setting goes from 0 to 9).  
+
+If you find it confusing, that's fine, at the bottom of the page there's an easier example, but it's also important that you understand the basics of this.  
+
+Read more about [Characteristics](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Characteristics).  
+
+### Class selection
+Right, we learned to put extras somewhere in the car, but how to communicate between different parts of the car?  
+After all, for example, we want a decal to appear on the doors if a ladder appears on the roof (`chassis`).  
+[![](http://1.bp.blogspot.com/-wePYNKLD4Wo/WkI8W2Xhh5I/AAAAAAAAQks/mA7bpKxvObMeifwf_hJF_af2quL-iHv8QCK4BGAYYCw/s600/uno-de-firma-escada.jpg)](http://1.bp.blogspot.com/-wePYNKLD4Wo/WkI8W2Xhh5I/AAAAAAAAQks/mA7bpKxvObMeifwf_hJF_af2quL-iHv8QCK4BGAYYCw/s1600/uno-de-firma-escada.jpg)  
+
+[![](http://3.bp.blogspot.com/-TURZY6zKQNM/WkO2hCWV-VI/AAAAAAAAQlE/V-kOmlXdWessQG-dDE8YiB6fKoOcXBv9wCK4BGAYYCw/s1600/gta-sa-mod-vehfuncs-extras-hierarquia-uno-en.png)](http://3.bp.blogspot.com/-TURZY6zKQNM/WkO2hCWV-VI/AAAAAAAAQlE/V-kOmlXdWessQG-dDE8YiB6fKoOcXBv9wCK4BGAYYCw/s1600/gta-sa-mod-vehfuncs-extras-hierarquia-uno-en.png)  
+In the example above we have `f_class` that will select `unocompany` ou `unoold`. If `unocompany` is selected, the category will be defined `[unocompany]`.  
+When you process door extras, you can apply the `companydecal[unocompany]`. Note that in the example there is a 50% chance that the decal will be applied or not. If you want to force the decal to always appear if the `[unocompany]` has been selected, in `f_extras_ok` and `f_extras_dam`, let `f_extras:1_ok` and `f_extras:1_dam`, so will always select, as explained [above](#sufixo-).  
+
+You can also place characteristics in the class name, so the characteristics will be applied soon if this class is chosen.  
+
+**Note:** Only one category per node is supported.  
+
+**And what happens if we _brothers_ from the same class?**  
+If there are 2 nodes _brothers_ marked with the same category, the operation of choosing the extras will be exactly the same between them. However, if you have set the [suffix":"](#suffix-) as a number greater than the total of _brothers_, will first be selected among the _brothers_ from the same class, and then select the nodes that are left over that there's no category (very convenient, no?).
+
+**See a last example similar to what we saw before. Inside ZModeler:**  
+[![](http://2.bp.blogspot.com/-4hAmx5WChiQ/Wk0nMUEZ3yI/AAAAAAAAQrk/khiixHzmCTI_6_zobYpX7MLM7fuE6H6IwCK4BGAYYCw/s1600/vehfuncs-zmodeler-extras-en.png)](http://2.bp.blogspot.com/-4hAmx5WChiQ/Wk0nMUEZ3yI/AAAAAAAAQrk/khiixHzmCTI_6_zobYpX7MLM7fuE6H6IwCK4BGAYYCw/s1600/vehfuncs-zmodeler-extras-en.png)  
+
+## Examples
+### Tractor + Cart
+Uses the extras system. In the cart is a great example of `:1+`.  
+[Download](http://www.mixmods.com.br/2018/01/trator-valtra-685-carreta-sa-style.html)  
+
+(WIP)
