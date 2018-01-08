@@ -7,8 +7,8 @@
 **Funcionalidades:**
 * [Características](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BPT%5D-Caracter%C3%ADsticas)
 * [Extras Recursivos](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BPT%5D-Extras-Recursivos)
-* [Fix: Cores de Materiais](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BPT%5D-Fix:-Cores-de-materiais)
-* [Fix: Veículos Adaptados ao IVF](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BPT%5D-Fix:-Ve%C3%ADculos-adaptados-ao-IVF)
+* [Fix: Cores de materiais](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BPT%5D-Fix:-Cores-de-materiais)
+* [Fix: Veículos adaptados ao IVF](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BPT%5D-Fix:-Ve%C3%ADculos-adaptados-ao-IVF)
 
 **Painel digital:**
 * [Velocímetro](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BPT%5D-Painel-Digital:-Veloc%C3%ADmetro)
