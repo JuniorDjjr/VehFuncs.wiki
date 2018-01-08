@@ -26,4 +26,4 @@
 * [Fix: Vehicles adapted to IVF](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Fix:-Vehicles-adapted-to-IVF)  
 
 **Digital dashboard:**
-* [Speedometer](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BPT%5D-Digital-Dashboard:-Speedometer)  
+* [Speedometer](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Digital-Dashboard:-Speedometer)  
