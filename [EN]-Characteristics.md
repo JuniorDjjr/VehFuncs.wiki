@@ -7,7 +7,7 @@ Let's say you created a truck, and want an extra variation of it for gas truck, 
 [![](http://2.bp.blogspot.com/-JjHpumytMcs/WkvtxejjAZI/AAAAAAAAQqA/AuHk3rS2oHMWcjXBmXs9DqAXan3JYtU0ACK4BGAYYCw/s600/gta-sa-vehfuncs-gas.jpg)](http://2.bp.blogspot.com/-JjHpumytMcs/WkvtxejjAZI/AAAAAAAAQqA/AuHk3rS2oHMWcjXBmXs9DqAXan3JYtU0ACK4BGAYYCw/s600/gta-sa-vehfuncs-gas.jpg)  
 So, besides the extra, will also be applied a driver (ID 50, originally a mechanic) and a paintjob (1) to have a gas truck painting.  
 
-You can see this complete example on [Recursive Extras](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BPT%5D-Extras-Recursivos).  
+You can see this complete example on [Recursive Extras](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Recursive-Extras).  
 
 ## How to use
 Just apply a function name in any node inside vehicle's .dff. There's no mystery, but, remember that **the game only supports nodes with up to only 23 characters**.  
@@ -18,7 +18,7 @@ You can put it in any place, **except inside bumpers, doors etc**. You can also 
 
 ## Why in .dff? Why not separate file?
 VehFuncs work processing all vehicle nodes searching for functions. Apply the characteristics direct on the part name is great for mod performance, plus the power to use this along with the extras system, as stated above, leaving the mod much more dynamic.  
-Using scripts or configuration files for vehicles is bad in many ways, both for mod performance and for modeller work. It is much more interesting for the modeler to apply the characteristics of the vehicle soon during the creation of it and to launch the vehicle without any additional file.
+Using scripts or configuration files for vehicles is bad in many ways, both for mod performance and for modeler work. It is much more interesting for the modeler to apply the characteristics of the vehicle soon during the creation of it and to launch the vehicle without any additional file.
 
 ## Functions
 ### drv=ID
