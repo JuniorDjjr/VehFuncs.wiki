@@ -66,7 +66,7 @@ Você também pode colocar características logo no nome da class, assim as cara
 **Nota:** Só é suportado uma categoria por node.
 
 **E o que acontece se termos _irmãos_ de mesma categoria?**  
-Caso exista 2 nodes _irmãos_ marcados com a mesma categoria, o funcionamento de escolha dos extras será exatamente o mesmo entre eles. No entanto, caso você definiu o [sufixo ":"](#sufixo-) como um número maior do que o total de _irmãos_, primeiramente será selecionado entre os _irmãos_, e em seguida selecionará normalmente os nodes que sobrou e não tenham categoria (bem conveniente, não?).
+Caso exista 2 nodes _irmãos_ marcados com a mesma categoria, o funcionamento de escolha dos extras será exatamente o mesmo entre eles. No entanto, caso você definiu o [sufixo ":"](#sufixo-) como um número maior do que o total de _irmãos_, primeiramente será selecionado entre os _irmãos_ da mesma categoria, e em seguida selecionará normalmente os nodes que sobrou que não tenham categoria (bem conveniente, não?).
 
 **Veja um último exemplo semelhante ao que vimos antes. Dentro do ZModeler:**  
 [![](http://2.bp.blogspot.com/-xjz78PHXWek/Wk0lPCKS-kI/AAAAAAAAQrY/GpEpKv5Pot8ProefgBmQsMnNC5pRNQ1kQCK4BGAYYCw/s1600/vehfuncs-zmodeler-extras.png)](http://2.bp.blogspot.com/-xjz78PHXWek/Wk0lPCKS-kI/AAAAAAAAQrY/GpEpKv5Pot8ProefgBmQsMnNC5pRNQ1kQCK4BGAYYCw/s1600/vehfuncs-zmodeler-extras.png)  
