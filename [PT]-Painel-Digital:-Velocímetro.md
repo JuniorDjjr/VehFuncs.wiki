@@ -7,7 +7,7 @@
 
 [Clique para assistir um vídeo](https://www.youtube.com/watch?v=flH3MLXlEP4)
 
-Você define 10 peças, uma para cada número. O mod trabalhará para que os números apareçam de acordo com a velocidade do veículo. Você também define o local que apareçará cada um dos 3 dígitos.  
+Você define 10 peças, uma para cada número. O mod trabalhará para que os números apareçam de acordo com a velocidade do veículo. Você também define o local que apareçerá cada um dos 3 dígitos.  
 
 É muito simples, não há mistério.  
 [![](http://2.bp.blogspot.com/-424fOlE7Ua0/Wkzd9XN6PgI/AAAAAAAAQqk/rjqyNfP7gnEvwC1Zm1iseYlFE9f5PNo6ACK4BGAYYCw/s1600/gta-sa-vehfuncs-digital-speedo-f_dspeedo.png)](http://2.bp.blogspot.com/-424fOlE7Ua0/Wkzd9XN6PgI/AAAAAAAAQqk/rjqyNfP7gnEvwC1Zm1iseYlFE9f5PNo6ACK4BGAYYCw/s1600/gta-sa-vehfuncs-digital-speedo-f_dspeedo.png)  
