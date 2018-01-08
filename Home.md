@@ -22,5 +22,6 @@
 **Functionalities:**
 * [Characteristics](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Characteristics)  
 * [Recursive Extras](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Recursive-Extras)  
+* [Fix: Material colors](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Fix:-Material-colors)  
 _(english being written)_  
 
