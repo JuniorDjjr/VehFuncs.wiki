@@ -1,7 +1,7 @@
 # Velocímetro digital
 ![](http://2.bp.blogspot.com/-wQ9uGL1hmNQ/Wkze-3S4wuI/AAAAAAAAQqw/C6KnlDzCreYaVi0zKWW2nBRrwJ8PgE8PgCK4BGAYYCw/s1600/gta-sa-vehfuncs-digital-speedo-f_dspeedo.jpg)
 ## Como funciona?
-**_Antes de prosseguir não deixe de ler a [Introdução](https://github.com/JuniorDjjr/VehFuncs/wiki/Introdução)._**  
+**_Antes de prosseguir não deixe de ler a [Introdução](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BPT%5D-Introdução)._**  
 
 É um contador de velocidade digital no painel do veículo, seja carro, moto, avião etc.  
 
