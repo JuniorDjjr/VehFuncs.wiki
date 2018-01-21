@@ -4,7 +4,7 @@
 ## Como funciona?
 **_Antes de prosseguir não deixe de ler a [Introdução](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BPT%5D-Introdução)._**  
 
-É o exato mesmo sistema original do jogo, mas agora disponível para qualquer carro, e até mesmo motos, barcos etc.  
+É o exato mesmo sistema original do jogo, mas agora disponível para qualquer veículo. (moto ainda não, ainda? Resto não testado).  
 Basta ter um node com nome `f_hitch` que indicará a posição do engate.  
 Pode ser um _dummy_ ou uma peça com modelo, não importa, as únicas coisas que importam é o nome do node e posição do pivot.  
 
