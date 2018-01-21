@@ -7,6 +7,9 @@
 **Funcionalidades:**
 * [Características](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BPT%5D-Caracter%C3%ADsticas)
 * [Extras Recursivos](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BPT%5D-Extras-Recursivos)
+* [Engate Funcional](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BPT%5D-Engate-Funcional)
+
+**Correções e melhorias:**
 * [Fix: Cores de materiais](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BPT%5D-Fix:-Cores-de-materiais)
 * [Fix: Veículos adaptados ao IVF](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BPT%5D-Fix:-Ve%C3%ADculos-adaptados-ao-IVF)
 
@@ -22,6 +25,9 @@
 **Functionalities:**
 * [Characteristics](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Characteristics)  
 * [Recursive Extras](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Recursive-Extras)  
+* [Functional Hitch](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Functional-Hitch)
+
+**Fixes and improvements:**
 * [Fix: Material colors](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Fix:-Material-colors)  
 * [Fix: Vehicles adapted to IVF](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Fix:-Vehicles-adapted-to-IVF)  
 
