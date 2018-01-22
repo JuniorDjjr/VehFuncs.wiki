@@ -73,7 +73,5 @@ Caso exista 2 nodes _irmãos_ marcados com a mesma categoria, o funcionamento de
 
 ## Exemplos
 ### Trator + Carreta
-Utiliza o sistema de extras. Na carreta é um ótimo exemplo de `:1+`.
+Utiliza o sistema de extras. Na carreta é um ótimo exemplo de `:1+`.  
 [Download](http://www.mixmods.com.br/2018/01/trator-valtra-685-carreta-sa-style.html)  
-
-(WIP)
