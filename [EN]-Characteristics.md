@@ -38,4 +38,7 @@ Using scripts or configuration files for vehicles is bad in many ways, both for 
 **Parameters:** Use numbers between  `0` and `9`, where`0` is without dirt, and `9` is maximum dirt. Generally is configurated with a hyphen, as `MINIMUM-MAXIMUM` to randomly apply, but, you can also use `drt=NUMBER`.  
 **Example:** `drt=0-3` apply some value between 0 and 3 of dirt, so, the vehicle will be clean or a bit dirty; `drt=6-9` applies between 6 and 9, so, very dirty; `drt=5` apply half of the dirt.  
 
-(WIP)
+### dexh=0|1
+**Description:** Double exhaust (for double smoke, same as handling.cfg flag).  
+**Parameters:** Use `1` to enable and `0` to disable the double exhaust smoke. If not set, will be used the default handling flag.  
+**Example:** `dexh=1` on double exhaust [extra](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Recursive-Extras).  
