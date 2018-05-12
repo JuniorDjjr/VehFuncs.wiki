@@ -24,7 +24,7 @@ Note that the name "extra" is just an example, it can be anything else.
 
 Before proceeding I want to make it clear that the system is very flexible and convenient, you do not need to use too much memory, even, the names of the functions can be written in any order and as you please. In fact, each node doesn't even need a name, nor some visible model inside it.  
 
-If you want to do wheel variations, read about [Variable Wheels](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Variable-Wheels).  
+If you want to do wheel variations, you need to read also about [Variable Wheels](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Variable-Wheels).  
 ![](https://i.imgur.com/LErA2tt.jpg)
 
 ### Trigger 'f_extras'
