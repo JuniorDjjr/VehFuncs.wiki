@@ -37,6 +37,10 @@ Como dito, se você não usar o `:` por padrão selecionará 1 _filho_, mas se o
 Como dito, você pode usar `:0` para criar uma chance de selecionar nenhum _filho_. Por exemplo, há 3 _filhos_ e você quer que selecione um deles, mas também deseja que tenha uma chance de selecionar nenhum deles, basta usar `:0` no _pai_.  
 Mas provavelmente o que você mais usará é o `:0+` ou `:1+`. Para entender, o `+` no fim quer dizer literalmente _"aleatorize até a quantidade máxima"_, ou seja, se você usar `:0+`, selecionará nenhum, ou um, ou alguns, ou todos os _filhos_! Assim como `:1+` selecionará pelo menos um, ou alguns, ou todos. Em resumo, o número após o `:` quer dizer _"selecione no mínimo isto"_ e o `+` quer dizer _"...aleatoriamente até o máximo possível"_.  
 
+### Danos (damage)
+É possível usar os extras dentro de peças danificáveis, como `bump_front_dummy`, basta adicionar normalmente dentro dele e incluir `_ok` ou `_dam` no fim do nome da peça extra conforme necessário.  
+É importante lembrar que ainda é necessário haver as peças de damage originais. Ou seja, neste exemplo, ainda é necessário que o seu carro tenha algum `bump_front_ok` e `bump_front_dam` senão o damage será completamente desativado, mas não coloque-os dentro do `f_extras` pois não funcionará corretamente. [Veja aqui um exemplo correto de uso](http://1.bp.blogspot.com/-m7WmoYfBRHI/Wvd1QVXW8kI/AAAAAAAAR0E/P7ksCAYCuLsMOVx5aukNVLQEL6rYhFb4gCK4BGAYYCw/s1600/crossfox-fox-zmodeler-extras.jpg).  
+
 ### Características
 É possível utilizar o sistema de [Características](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BPT%5D-Características) junto com extras, assim possibilitando o veículo ter certas características baseadas em quais extras foram selecionados.  
 [![](http://1.bp.blogspot.com/-EMhUknOrZO4/WiyRP0tP9KI/AAAAAAAAQcU/G8PCmazUKCkCU3QIDXFpcgjG6wxGFM_nACK4BGAYYCw/s1600/gta-sa-mod-vehfuncs-extras-hierarchy.png)](http://1.bp.blogspot.com/-EMhUknOrZO4/WiyRP0tP9KI/AAAAAAAAQcU/G8PCmazUKCkCU3QIDXFpcgjG6wxGFM_nACK4BGAYYCw/s1600/gta-sa-mod-vehfuncs-extras-hierarchy.png)  
