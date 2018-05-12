@@ -69,7 +69,7 @@ It's possible to create different versions/models of the car inside the same .df
 
 You can also place characteristics in the class name, so the characteristics will be applied soon if this class is chosen.  
 
-**Note:** Only one category per node is supported.  
+**Note:** Only one category per node is supported. Also remember that the mod process the nodes from top to bottom, so the class selection should stay on top.  
 
 **And what happens if we have _brothers_ from the same class?**  
 If there are 2 nodes _brothers_ marked with the same class, the operation of choosing the extras will be exactly the same between them. However, if you have set the [suffix":"](#suffix-) as a number greater than the total of _brothers_, will first be selected among the _brothers_ from the same class, and then select the nodes that are left over that there's no category (very convenient, no?).
