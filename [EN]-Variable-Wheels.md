@@ -20,4 +20,3 @@ Generally in trucks you have 6 wheels, so, you can add two numbers for the addit
 ### Important note:
 The `f_wheel` can be positioned on literally any place of the dff, all the mod will do is copy the contents of the `f_wheel` to the dummies `wheel_**_dummy`, so the position of `f_wheel` doesn't matter, but usually the pivot of content (child) should be in the center of the `f_wheel` (use `Reset to Parent` with `Offset` on ZModeler).  
 Any mesh on `f_wheel` will be deleted, only the childs will be copied.  
-**Currently not compatible with bikes.** Will be in next version. As well isn't compatible with trains.
