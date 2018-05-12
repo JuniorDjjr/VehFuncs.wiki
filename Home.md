@@ -7,6 +7,7 @@
 **Funcionalidades:**
 * [Características](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BPT%5D-Caracter%C3%ADsticas)
 * [Extras Recursivos](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BPT%5D-Extras-Recursivos)
+* [Rodas Variáveis](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BPT%5D-Rodas-Variáveis)
 * [Engate Funcional](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BPT%5D-Engate-Funcional)
 
 **Correções e melhorias:**
@@ -23,8 +24,9 @@
 * [Introduction](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Introduction) _— start here_  
 
 **Functionalities:**
-* [Characteristics](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Characteristics)  
-* [Recursive Extras](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Recursive-Extras)  
+* [Characteristics](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Characteristics)
+* [Recursive Extras](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Recursive-Extras)
+* [Variable Wheels](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BPT%5D-Rodas-Variáveis)  
 * [Functional Hitch](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Functional-Hitch)
 
 **Fixes and improvements:**
