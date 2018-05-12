@@ -17,4 +17,3 @@ Geralmente em caminhões você tem 6 rodas, portanto, adicione dois números par
 ### Importante notar:
 O `f_wheel` pode estar posicionado em literalmente qualquer local do dff, tudo o que o mod fará é copiar o conteúdo do `f_wheel` para os dummies `wheel_**_dummy`, portanto a posição do `f_wheel` não importa, mas normalmente o pivot do conteúdo (filho) deve ficar no centro do `f_wheel` (use `Reset to Parent` com `Offset` no ZModeler).  
 Qualquer mesh/malha no `f_wheel` será excluída, somente os filhos serão copiados.  
-**Atualmente não compatível com motos.** Será na próxima versão. Assim como também não é compatível com trens.
