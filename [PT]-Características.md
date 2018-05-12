@@ -37,4 +37,7 @@ Utilizar scripts ou arquivos de configuração para veículos é ruim de várias
 **Parâmetros:** Use números entre `0` e `9`, onde `0` é sem sujeira, e `9` é sujeira máxima. Geralmente é configurado separado com um traço, como `MÍNIMO-MÁXIMO` para assim aplicar de maneira aleatória, no entanto, você também pode usar `drt=NÚMERO`.  
 **Exemplo:** `drt=0-3` aplica algum valor entre 0 e 3 de sujeira, ou seja, o veículo será limpo ou com pouca sujeira; `drt=6-9` aplica entre 6 e 9, ou seja, bem sujo; `drt=5` aplicará a metade de sujeira.  
 
-(WIP)
+### dexh=0|1
+**Descrição:** Escapamento duplo (para fumaça dupla, é mesmo da flag do handling.cfg).  
+**Parâmetros:** Use `1` para ativar e `0` para desativar a fumaça dupla no escapamento. Se não configurado, será usado a flag padrão do handling.  
+**Exemplo:** `dexh=1` num [extra](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BPT%5D-Extras-Recursivos) de escapamento duplo.  
