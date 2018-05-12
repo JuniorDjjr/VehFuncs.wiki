@@ -9,6 +9,7 @@
 * [Extras Recursivos](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BPT%5D-Extras-Recursivos)
 * [Rodas Variáveis](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BPT%5D-Rodas-Variáveis)
 * [Engate Funcional](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BPT%5D-Engate-Funcional)
+* [Peças Rotatórias](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BPT%5D-Peças-Rotatórias)
 
 **Correções e melhorias:**
 * [Fix: Cores de materiais](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BPT%5D-Fix:-Cores-de-materiais)
@@ -28,6 +29,7 @@
 * [Recursive Extras](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Recursive-Extras)
 * [Variable Wheels](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Variable-Wheels)  
 * [Functional Hitch](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Functional-Hitch)
+* [Spinning Parts](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Spinning-Parts)
 
 **Fixes and improvements:**
 * [Fix: Material colors](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Fix:-Material-colors)  
