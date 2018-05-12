@@ -24,7 +24,8 @@ Tenha a nota de que o nome "extra" é só exemplo, pode ser qualquer outra coisa
 
 Antes de prosseguir quero deixar claro que o sistema é muito flexível e conveniente, você não precisa usar muito a memória, inclusive, os nomes das funções podem ser escritos em qualquer ordem e como você bem entender. De fato, cada node nem precisa de nome, e nem de algum modelo visível dentro dele.  
 
-Se você quer fazer variações de roda, veja sobre [Rodas Variáveis](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BPT%5D-Rodas-Variáveis).  
+Se você quer fazer variações de roda, você precisa também ler sobre [Rodas Variáveis](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BPT%5D-Rodas-Variáveis).  
+![](https://i.imgur.com/LErA2tt.jpg)
 
 ### Gatilho 'f_extras'
 `f_extras` é um "gatilho", ou seja, um node que representa o ponto inicial; ele sempre será visível, no entanto, não precisa existir nenhum modelo dentro dele, pode ser simplesmente um dummy (ou seja, um node vazio).  
