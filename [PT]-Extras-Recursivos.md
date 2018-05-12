@@ -69,7 +69,7 @@ Ao processar os extras da porta, poderá ser aplicado o `adesivofirma[unofirma]`
 
 Você também pode colocar características logo no nome da class, assim as características serão aplicadas logo caso a tal class ser escolhida.  
 
-**Nota:** Só é suportado uma categoria por node.
+**Nota:** Só é suportado uma categoria por node. Também lembre-se que os nodes são processados de cima para baixo, portanto a seleção de categoria deve ficar em cima.  
 
 **E o que acontece se termos _irmãos_ de mesma categoria?**  
 Caso exista 2 nodes _irmãos_ marcados com a mesma categoria, o funcionamento de escolha dos extras será exatamente o mesmo entre eles. No entanto, caso você definiu o [sufixo ":"](#sufixo-) como um número maior do que o total de _irmãos_, primeiramente será selecionado entre os _irmãos_ da mesma categoria, e em seguida selecionará normalmente os nodes que sobrou que não tenham categoria (bem conveniente, não?).
