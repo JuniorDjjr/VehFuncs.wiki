@@ -32,10 +32,14 @@ If you want to do wheel variations, you need to read also about [Variable Wheels
 All _childs_ of `f_extras` will be considered "extras". Note that they can have absolutely any name, don't need to be called "extras" as in the image above.  
 
 ### Suffix ':'
-Read this as _"select X childs"_, for example `:2` will select 2 _childs_; `:1` will select 1 _child_ (what is the default); `:0` may select 1, or none.  
+Read this as _"select X childs"_, for example `:2` will select 2 _childs_; `:1` will select 1 _child_ (the default); `:0` may select 1, or none.  
 As said, if you use `:` by default will select 1 _child_, but if the _parent_ has only 1 _child_? So will have 50% of chances to the _child_ be selected. To force that the _single child_ always be selected (100% of chance), use the suffix `:1` on _parent_.
 As said, you can use `:0` to create a chance to select no _child_. For example, there's 3 _childs_ and you want to select one of them, but you also want a chance to select none of them, just use `:0` on _parent_.
-But probably what you will most use is the `:0+` or `:1+`. To understand, the `+` at the end is literally _"randomize up to maximum quantity"_, so, if you use `:0+`, it will select no one, or one, or some, or all _childs_! As so `:1+` will select at least one, or some, or all. In short, the number after `:` mean _"select at least this"_ and the `+` mean _"...randomly up to the maximum possible"_.
+But probably what you will most use is the `:0+` or `:1+`. To understand, the `+` at the end is literally _"randomize up to maximum quantity"_, so, if you use `:0+`, it will select no one, or one, or some, or all _childs_! As so `:1+` will select at least one, or some, or all. In short, the number after `:` mean _"select at least this"_ and the `+` mean _"...randomly up to the maximum possible"_.  
+
+### Damage
+You can use extras inside damageable parts, as `bump_front_dummy`, just add normally inside it and include `_ok` or `_dam` at end of the extra part name as needed.   
+It's important to remember that it's still necessary to have the original damage parts. That is, in this example, it's still necessary for your car to have some `bump_front_ok` and `bump_front_dam` otherwise the damage will be completely disabled, but don't put them inside the `f_extras` because it will not work correctly. [Here is a correct example of use](http://1.bp.blogspot.com/-m7WmoYfBRHI/Wvd1QVXW8kI/AAAAAAAAR0E/P7ksCAYCuLsMOVx5aukNVLQEL6rYhFb4gCK4BGAYYCw/s1600/crossfox-fox-zmodeler-extras.jpg).  
 
 ### Characteristics
 It is possible to use the [Characteristics](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Characteristics) along with extras, thus enabling the vehicle to have certain features based on which extras were selected.  
