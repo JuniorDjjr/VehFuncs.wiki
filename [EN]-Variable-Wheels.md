@@ -1,6 +1,6 @@
 # Wheel control variation
 ## Utility
-_**Before proceeding, be sure to read the [Introduction](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Introdu%C3%A7%C3%A3o).**_
+_**Before proceeding, be sure to read the [Introduction](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Introduction).**_
 
 Originally it is impossible to make the game wheels vary. VehFuncs solves this.  
 You also have the possibility to use different wheels on each side, in an easier way.  
