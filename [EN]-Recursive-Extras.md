@@ -81,5 +81,3 @@ If there are 2 nodes _brothers_ marked with the same class, the operation of cho
 ### Tractor + Cart
 Uses the extras system. In the cart is a great example of `:1+`.  
 [Download](http://www.mixmods.com.br/2018/01/trator-valtra-685-carreta-sa-style.html)  
-
-(WIP)
