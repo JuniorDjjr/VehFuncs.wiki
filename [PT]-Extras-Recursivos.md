@@ -65,7 +65,7 @@ No exemplo acima temos `f_class` que selecionará `unofirma` ou `unovelho`. Caso
 Ao processar os extras da porta, poderá ser aplicado o `adesivofirma[unofirma]`. Tenha a nota de que no exemplo há uma chance de 50% do adesivo ser aplicado ou não. Se você quer forçar que o adesivo sempre apareça caso a categoria `[unofirma]` tenha sido selecionada, no `f_extras_ok` e `f_extras_dam`, deixe `f_extras:1_ok` e `f_extras:1_dam`, assim sempre selecionará, como explicado [acima](#sufixo-).  
 
 É possível criar diferentes versões/modelos do carro dentro do mesmo .dff, como no exemplo:  
-![](http://1.bp.blogspot.com/-CYfwc9_u2MY/WvawO_WRryI/AAAAAAAARzk/Gp167CqYBbUKa8wiyKcRAwRar9EnAirBACK4BGAYYCw/s1600/crossfox-fox-zmodeler-extras.jpg)
+![](http://1.bp.blogspot.com/-m7WmoYfBRHI/Wvd1QVXW8kI/AAAAAAAAR0E/P7ksCAYCuLsMOVx5aukNVLQEL6rYhFb4gCK4BGAYYCw/s1600/crossfox-fox-zmodeler-extras.jpg)
 
 Você também pode colocar características logo no nome da class, assim as características serão aplicadas logo caso a tal class ser escolhida.  
 
