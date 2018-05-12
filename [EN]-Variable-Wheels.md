@@ -7,7 +7,8 @@ You also have the possibility to use different wheels on each side, in an easier
 
 ## How to use
 The operation is similar to what the game does with the `wheel` inside `wheel_rf_dummy`, that is, copying the wheel model to the other dummies. But with VehFuncs you have the option to put a `f_extras` as wheel, so the wheel can vary using the [Recursive Extras](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Recursive-Extras).    
-![](https://i.imgur.com/LErA2tt.jpg)
+![](https://i.imgur.com/LErA2tt.jpg)  
+
 `f_wheel_****` is a dummy that indicates a wheel to be copied. In `****` you tell which are the destination wheels, clockwise.  
 That is, `f_wheel_1111` will copy the contents (childs) to all four wheels; `f_wheel_0110` copy only to the back.  
 
