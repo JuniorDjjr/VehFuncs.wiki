@@ -7,9 +7,9 @@ Funciona em um sistema totalmente novo (sem substituir o atual sistema de extras
 
 ### Pontos fortes:
 * Quantidade ilimitada de peças extras (originalmente é somente 6);
+* Extras em literalmente qualquer parte do veículo, podendo variar portas, para-choques, rodas etc, incluindo danos funcionais;
 * Sistema recursivo: Quando um extra ser selecionado, ele selecionará um _filho_, e assim por diante, criando um "agrupamento" onde um extra só aparecerá caso o outro aparecer;
 * Você pode definir quantos extras de cada agrupamento serão selecionados;
-* **Em breve:** Possibilidade de adicionar extras em absolutamente qualquer lugar do veículo, como portas e para-choques (originalmente é só no "chassis") inclusive com damage funcional;
 * Possibilidade de adicionar extras também em trens (originalmente é possível em todos os tipos de veículos, exceto trens);
 * Pode ser usado em conjunto com o sistema de [Características](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BPT%5D-Caracter%C3%ADsticas) para criar variar características de um veículo.
 
@@ -23,6 +23,8 @@ A imagem acima é auto-explicativa e já ensina todo o básico de como funciona.
 Tenha a nota de que o nome "extra" é só exemplo, pode ser qualquer outra coisa.  
 
 Antes de prosseguir quero deixar claro que o sistema é muito flexível e conveniente, você não precisa usar muito a memória, inclusive, os nomes das funções podem ser escritos em qualquer ordem e como você bem entender. De fato, cada node nem precisa de nome, e nem de algum modelo visível dentro dele.  
+
+Se você quer fazer variações de roda, veja sobre [Rodas Variáveis](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BPT%5D-Rodas-Variáveis).  
 
 ### Gatilho 'f_extras'
 `f_extras` é um "gatilho", ou seja, um node que representa o ponto inicial; ele sempre será visível, no entanto, não precisa existir nenhum modelo dentro dele, pode ser simplesmente um dummy (ou seja, um node vazio).  
@@ -60,6 +62,9 @@ Afinal, por exemplo, queremos que caso uma escada aparecer no teto (`chassis`) a
 [![](http://2.bp.blogspot.com/-zMjwcu8YDD8/WkO2ZymtwsI/AAAAAAAAQk8/KDgdLsgsjNALVmTstZRZybbvJ8xFTZZIgCK4BGAYYCw/s1600/gta-sa-mod-vehfuncs-extras-hierarquia-uno.png)](http://2.bp.blogspot.com/-zMjwcu8YDD8/WkO2ZymtwsI/AAAAAAAAQk8/KDgdLsgsjNALVmTstZRZybbvJ8xFTZZIgCK4BGAYYCw/s1600/gta-sa-mod-vehfuncs-extras-hierarquia-uno.png)  
 No exemplo acima temos `f_class` que selecionará `unofirma` ou `unovelho`. Caso `unofirma` ser selecionado, será definido a categoria `[unofirma]`.  
 Ao processar os extras da porta, poderá ser aplicado o `adesivofirma[unofirma]`. Tenha a nota de que no exemplo há uma chance de 50% do adesivo ser aplicado ou não. Se você quer forçar que o adesivo sempre apareça caso a categoria `[unofirma]` tenha sido selecionada, no `f_extras_ok` e `f_extras_dam`, deixe `f_extras:1_ok` e `f_extras:1_dam`, assim sempre selecionará, como explicado [acima](#sufixo-).  
+
+É possível criar diferentes versões/modelos do carro dentro do mesmo .dff, como no exemplo:  
+![](http://1.bp.blogspot.com/-CYfwc9_u2MY/WvawO_WRryI/AAAAAAAARzk/Gp167CqYBbUKa8wiyKcRAwRar9EnAirBACK4BGAYYCw/s1600/crossfox-fox-zmodeler-extras.jpg)
 
 Você também pode colocar características logo no nome da class, assim as características serão aplicadas logo caso a tal class ser escolhida.  
 
