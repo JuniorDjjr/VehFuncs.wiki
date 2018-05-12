@@ -65,7 +65,7 @@ In the example above we have `f_class` that will select `unocompany` ou `unoold`
 When you process door extras, you can apply the `companydecal[unocompany]`. Note that in the example there is a 50% chance that the decal will be applied or not. If you want to force the decal to always appear if the `[unocompany]` has been selected, in `f_extras_ok` and `f_extras_dam`, let `f_extras:1_ok` and `f_extras:1_dam`, so will always select, as explained [above](#sufixo-).  
 
 It's possible to create different versions/models of the car inside the same .dff, like this example:  
-![](http://1.bp.blogspot.com/-CYfwc9_u2MY/WvawO_WRryI/AAAAAAAARzk/Gp167CqYBbUKa8wiyKcRAwRar9EnAirBACK4BGAYYCw/s1600/crossfox-fox-zmodeler-extras.jpg)
+![](http://1.bp.blogspot.com/-m7WmoYfBRHI/Wvd1QVXW8kI/AAAAAAAAR0E/P7ksCAYCuLsMOVx5aukNVLQEL6rYhFb4gCK4BGAYYCw/s1600/crossfox-fox-zmodeler-extras.jpg)
 
 You can also place characteristics in the class name, so the characteristics will be applied soon if this class is chosen.  
 
