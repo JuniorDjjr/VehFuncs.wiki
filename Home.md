@@ -26,7 +26,7 @@
 **Functionalities:**
 * [Characteristics](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Characteristics)
 * [Recursive Extras](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Recursive-Extras)
-* [Variable Wheels](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BPT%5D-Rodas-Variáveis)  
+* [Variable Wheels](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Variable-Wheels)  
 * [Functional Hitch](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Functional-Hitch)
 
 **Fixes and improvements:**
