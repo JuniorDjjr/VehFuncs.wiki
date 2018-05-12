@@ -7,9 +7,9 @@ It works on a whole new system (without replacing the current game extras system
 
 ### Strong points:
 * Unlimited amount of extra parts (originally is only 6);
+* Extras on literally any part of the vehicle, can vary doors, bumpers, wheels etc, including working damage;
 * Recursive system: When an extra is selected, it will select a _child_, and so on, creating a "grouping" where an extra will only appear if the other appears;
 * You can define how many extras from each grouping will be selected;
-* **Soon:** Possibility to add extras anywhere in the vehicle, such as doors and bumpers (originally only in the "chassis") with functional damage;
 * Possibility to add extras also on trains (originally is possible in all vehicles types except trains);
 * Can be used in conjunction with the [Characteristics](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Characteristics) para criar variar características de um veículo.
 
@@ -23,6 +23,8 @@ The above image is self-explanatory and already teaches you the basics of how it
 Note that the name "extra" is just an example, it can be anything else.  
 
 Before proceeding I want to make it clear that the system is very flexible and convenient, you do not need to use too much memory, even, the names of the functions can be written in any order and as you please. In fact, each node doesn't even need a name, nor some visible model inside it.  
+
+If you want to do wheel variations, read about [Variable Wheels](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Variable-Wheels).  
 
 ### Trigger 'f_extras'
 `f_extras` is a "trigger", that is, a node that represents the starting point; it will always be visible, however, there doesn't have to be any model inside it, it can simply be a dummy (an empty node).  
@@ -61,12 +63,15 @@ After all, for example, we want a decal to appear on the doors if a ladder appea
 In the example above we have `f_class` that will select `unocompany` ou `unoold`. If `unocompany` is selected, the category will be defined `[unocompany]`.  
 When you process door extras, you can apply the `companydecal[unocompany]`. Note that in the example there is a 50% chance that the decal will be applied or not. If you want to force the decal to always appear if the `[unocompany]` has been selected, in `f_extras_ok` and `f_extras_dam`, let `f_extras:1_ok` and `f_extras:1_dam`, so will always select, as explained [above](#sufixo-).  
 
+It's possible to create different versions/models of the car inside the same .dff, like this example:  
+![](http://1.bp.blogspot.com/-CYfwc9_u2MY/WvawO_WRryI/AAAAAAAARzk/Gp167CqYBbUKa8wiyKcRAwRar9EnAirBACK4BGAYYCw/s1600/crossfox-fox-zmodeler-extras.jpg)
+
 You can also place characteristics in the class name, so the characteristics will be applied soon if this class is chosen.  
 
 **Note:** Only one category per node is supported.  
 
-**And what happens if we _brothers_ from the same class?**  
-If there are 2 nodes _brothers_ marked with the same category, the operation of choosing the extras will be exactly the same between them. However, if you have set the [suffix":"](#suffix-) as a number greater than the total of _brothers_, will first be selected among the _brothers_ from the same class, and then select the nodes that are left over that there's no category (very convenient, no?).
+**And what happens if we have _brothers_ from the same class?**  
+If there are 2 nodes _brothers_ marked with the same class, the operation of choosing the extras will be exactly the same between them. However, if you have set the [suffix":"](#suffix-) as a number greater than the total of _brothers_, will first be selected among the _brothers_ from the same class, and then select the nodes that are left over that there's no category (very convenient, no?).
 
 **See a last example similar to what we saw before. Inside ZModeler:**  
 [![](http://2.bp.blogspot.com/-4hAmx5WChiQ/Wk0nMUEZ3yI/AAAAAAAAQrk/khiixHzmCTI_6_zobYpX7MLM7fuE6H6IwCK4BGAYYCw/s1600/vehfuncs-zmodeler-extras-en.png)](http://2.bp.blogspot.com/-4hAmx5WChiQ/Wk0nMUEZ3yI/AAAAAAAAQrk/khiixHzmCTI_6_zobYpX7MLM7fuE6H6IwCK4BGAYYCw/s1600/vehfuncs-zmodeler-extras-en.png)  
