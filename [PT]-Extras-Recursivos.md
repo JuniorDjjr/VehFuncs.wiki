@@ -15,7 +15,7 @@ Funciona em um sistema totalmente novo (sem substituir o atual sistema de extras
 
 ### Pontos ruins:
 * Caso o jogador que baixar o seu mod de veículo não ter VehFuncs instalado, todos os extras ficarão visíveis por padrão.
-* Utilizar extras em para-choques ou rodas, ao instalar uma peça tuning no para-choque ou na roda, deletará o extra.
+* Utilizar extras em para-choques ou rodas, ao instalar uma peça tuning no para-choque ou na roda, deletará aqueles extras.
 
 ## Básicos
 A sintaxe básica é a seguinte:
