@@ -15,6 +15,7 @@ It works on a whole new system (without replacing the current game extras system
 
 ### Weak points:
 * If the player who download your vehicle mod doesn't have VehFuncs installed, all extras will be visible by default.
+* Using extras on bumpers or wheels, when installing a tuning part on bumper or wheel, will delete that extras.
 
 ## Basics
 The basic syntax is as follows:
