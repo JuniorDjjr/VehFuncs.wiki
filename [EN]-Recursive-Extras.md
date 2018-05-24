@@ -66,7 +66,7 @@ After all, for example, we want a decal to appear on the doors if a ladder appea
 
 [![](http://3.bp.blogspot.com/-TURZY6zKQNM/WkO2hCWV-VI/AAAAAAAAQlE/V-kOmlXdWessQG-dDE8YiB6fKoOcXBv9wCK4BGAYYCw/s1600/gta-sa-mod-vehfuncs-extras-hierarquia-uno-en.png)](http://3.bp.blogspot.com/-TURZY6zKQNM/WkO2hCWV-VI/AAAAAAAAQlE/V-kOmlXdWessQG-dDE8YiB6fKoOcXBv9wCK4BGAYYCw/s1600/gta-sa-mod-vehfuncs-extras-hierarquia-uno-en.png)  
 In the example above we have `f_class` that will select `unocompany` ou `unoold`. If `unocompany` is selected, the category will be defined `[unocompany]`.  
-When you process door extras, you can apply the `companydecal[unocompany]`. Note that in the example there is a 50% chance that the decal will be applied or not. If you want to force the decal to always appear if the `[unocompany]` has been selected, in `f_extras_ok` and `f_extras_dam`, let `f_extras:1_ok` and `f_extras:1_dam`, so will always select, as explained [above](#sufixo-).  
+When you process door extras, you can apply the `companydecal[unocompany]`. Note that in the example there is a 50% chance that the decal will be applied or not. If you want to force the decal to always appear if the `[unocompany]` has been selected, in `f_extras_ok` and `f_extras_dam`, let `f_extras:1_ok` and `f_extras:1_dam`, so will always select, as explained [above](#suffix-).  
 
 It's possible to create different versions/models of the car inside the same .dff, like this example:  
 ![](http://2.bp.blogspot.com/-kTJSb54e2jU/Wwa3zbiwGoI/AAAAAAAASC0/j5KgaxCQ66YC6NFAVUFtCV6ZuR71jIATQCK4BGAYYCw/s1600/crossfox-fox-zmodeler-extras.jpg)
