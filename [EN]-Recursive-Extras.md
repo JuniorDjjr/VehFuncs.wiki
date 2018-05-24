@@ -23,10 +23,9 @@ The basic syntax is as follows:
 The above image is self-explanatory and already teaches you the basics of how it works.  
 Note that the name "extra" is just an example, it can be anything else.  
 
-Before proceeding I want to make it clear that the system is very flexible and convenient, you do not need to use too much memory, even, the names of the functions can be written in any order and as you please. In fact, each node doesn't even need a name, nor some visible model inside it.  
+Before proceeding I want to make it clear that the system is very flexible and convenient, you do not need to use too much memory, even, the names of the functions can be written in any order and as you please. In fact, each node doesn't even need some visible model inside it.  
 
-If you want to do wheel variations, you need to read also about [Variable Wheels](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Variable-Wheels).  
-![](https://i.imgur.com/LErA2tt.jpg)
+If you want to do wheel variations, you need to read also about [Variable Wheels](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Variable-Wheels). [See an image](https://i.imgur.com/LErA2tt.jpg)
 
 ### Trigger 'f_extras'
 `f_extras` is a "trigger", that is, a node that represents the starting point; it will always be visible, however, there doesn't have to be any model inside it, it can simply be a dummy (an empty node).  
@@ -40,7 +39,7 @@ But probably what you will most use is the `:0+` or `:1+`. To understand, the `+
 
 ### Damage
 You can use extras inside damageable parts, as `bump_front_dummy`, just add normally inside it and include `_ok` or `_dam` at end of the extra part name as needed.   
-It's important to remember that it's still necessary to have the original damage parts. That is, in this example, it's still necessary for your car to have some `bump_front_ok` and `bump_front_dam` otherwise the damage will be completely disabled, but don't put them inside the `f_extras` because it will not work correctly. [Here is a correct example of use](http://1.bp.blogspot.com/-m7WmoYfBRHI/Wvd1QVXW8kI/AAAAAAAAR0E/P7ksCAYCuLsMOVx5aukNVLQEL6rYhFb4gCK4BGAYYCw/s1600/crossfox-fox-zmodeler-extras.jpg).  
+It's important to remember that it's still necessary to have the original damage parts. That is, in this example, it's still necessary for your car to have some `bump_front_ok` and `bump_front_dam` otherwise the damage will be completely disabled, but don't put them inside the `f_extras` because it will not work correctly. [Here is a correct example of use](http://2.bp.blogspot.com/-kTJSb54e2jU/Wwa3zbiwGoI/AAAAAAAASC0/j5KgaxCQ66YC6NFAVUFtCV6ZuR71jIATQCK4BGAYYCw/s1600/crossfox-fox-zmodeler-extras.jpg).  
 
 ### Characteristics
 It is possible to use the [Characteristics](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Characteristics) along with extras, thus enabling the vehicle to have certain features based on which extras were selected.  
@@ -70,11 +69,14 @@ In the example above we have `f_class` that will select `unocompany` ou `unoold`
 When you process door extras, you can apply the `companydecal[unocompany]`. Note that in the example there is a 50% chance that the decal will be applied or not. If you want to force the decal to always appear if the `[unocompany]` has been selected, in `f_extras_ok` and `f_extras_dam`, let `f_extras:1_ok` and `f_extras:1_dam`, so will always select, as explained [above](#sufixo-).  
 
 It's possible to create different versions/models of the car inside the same .dff, like this example:  
-![](http://1.bp.blogspot.com/-m7WmoYfBRHI/Wvd1QVXW8kI/AAAAAAAAR0E/P7ksCAYCuLsMOVx5aukNVLQEL6rYhFb4gCK4BGAYYCw/s1600/crossfox-fox-zmodeler-extras.jpg)
+![](http://2.bp.blogspot.com/-kTJSb54e2jU/Wwa3zbiwGoI/AAAAAAAASC0/j5KgaxCQ66YC6NFAVUFtCV6ZuR71jIATQCK4BGAYYCw/s1600/crossfox-fox-zmodeler-extras.jpg)
 
 You can also place characteristics in the class name, so the characteristics will be applied soon if this class is chosen.  
 
-**Note:** Only one category per node is supported. Also remember that the mod process the nodes from top to bottom, so the class selection should stay on top.  
+**Important:**  
+* Only one category per node is supported.  
+* The mod process the nodes from top to bottom, so the class selection should stay on top.  
+* It's necessary that the node has some name instead of only class name. For example `[example]` is wrong; `part[example]` is correct, even so `_[example]` and `1[example]` are correct.  
 
 **And what happens if we have _brothers_ from the same class?**  
 If there are 2 nodes _brothers_ marked with the same class, the operation of choosing the extras will be exactly the same between them. However, if you have set the [suffix":"](#suffix-) as a number greater than the total of _brothers_, will first be selected among the _brothers_ from the same class, and then select the nodes that are left over that there's no category (very convenient, no?).
