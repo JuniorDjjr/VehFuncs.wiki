@@ -23,10 +23,9 @@ A sintaxe básica é a seguinte:
 A imagem acima é auto-explicativa e já ensina todo o básico de como funciona.  
 Tenha a nota de que o nome "extra" é só exemplo, pode ser qualquer outra coisa.  
 
-Antes de prosseguir quero deixar claro que o sistema é muito flexível e conveniente, você não precisa usar muito a memória, inclusive, os nomes das funções podem ser escritos em qualquer ordem e como você bem entender. De fato, cada node nem precisa de nome, e nem de algum modelo visível dentro dele.  
+Antes de prosseguir quero deixar claro que o sistema é muito flexível e conveniente, você não precisa usar muito a memória, inclusive, os nomes das funções podem ser escritos em qualquer ordem e como você bem entender. De fato, cada node nem precisa ter algum modelo visível dentro dele.  
 
-Se você quer fazer variações de roda, você precisa também ler sobre [Rodas Variáveis](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BPT%5D-Rodas-Variáveis).  
-![](https://i.imgur.com/LErA2tt.jpg)
+Se você quer fazer variações de roda, você precisa também ler sobre [Rodas Variáveis](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BPT%5D-Rodas-Variáveis). [Veja uma imagem](https://i.imgur.com/LErA2tt.jpg)
 
 ### Gatilho 'f_extras'
 `f_extras` é um "gatilho", ou seja, um node que representa o ponto inicial; ele sempre será visível, no entanto, não precisa existir nenhum modelo dentro dele, pode ser simplesmente um dummy (ou seja, um node vazio).  
@@ -40,7 +39,7 @@ Mas provavelmente o que você mais usará é o `:0+` ou `:1+`. Para entender, o 
 
 ### Danos (damage)
 É possível usar os extras dentro de peças danificáveis, como `bump_front_dummy`, basta adicionar normalmente dentro dele e incluir `_ok` ou `_dam` no fim do nome da peça extra conforme necessário.  
-É importante lembrar que ainda é necessário haver as peças de damage originais. Ou seja, neste exemplo, ainda é necessário que o seu carro tenha algum `bump_front_ok` e `bump_front_dam` senão o damage será completamente desativado, mas não coloque-os dentro do `f_extras` pois não funcionará corretamente. [Veja aqui um exemplo correto de uso](http://1.bp.blogspot.com/-m7WmoYfBRHI/Wvd1QVXW8kI/AAAAAAAAR0E/P7ksCAYCuLsMOVx5aukNVLQEL6rYhFb4gCK4BGAYYCw/s1600/crossfox-fox-zmodeler-extras.jpg).  
+É importante lembrar que ainda é necessário haver as peças de damage originais. Ou seja, neste exemplo, ainda é necessário que o seu carro tenha algum `bump_front_ok` e `bump_front_dam` senão o damage será completamente desativado, mas não coloque-os dentro do `f_extras` pois não funcionará corretamente. [Veja aqui um exemplo correto de uso](http://2.bp.blogspot.com/-kTJSb54e2jU/Wwa3zbiwGoI/AAAAAAAASC0/j5KgaxCQ66YC6NFAVUFtCV6ZuR71jIATQCK4BGAYYCw/s1600/crossfox-fox-zmodeler-extras.jpg).  
 
 ### Características
 É possível utilizar o sistema de [Características](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BPT%5D-Características) junto com extras, assim possibilitando o veículo ter certas características baseadas em quais extras foram selecionados.  
@@ -70,11 +69,14 @@ No exemplo acima temos `f_class` que selecionará `unofirma` ou `unovelho`. Caso
 Ao processar os extras da porta, poderá ser aplicado o `adesivofirma[unofirma]`. Tenha a nota de que no exemplo há uma chance de 50% do adesivo ser aplicado ou não. Se você quer forçar que o adesivo sempre apareça caso a categoria `[unofirma]` tenha sido selecionada, no `f_extras_ok` e `f_extras_dam`, deixe `f_extras:1_ok` e `f_extras:1_dam`, assim sempre selecionará, como explicado [acima](#sufixo-).  
 
 É possível criar diferentes versões/modelos do carro dentro do mesmo .dff, como no exemplo:  
-![](http://1.bp.blogspot.com/-m7WmoYfBRHI/Wvd1QVXW8kI/AAAAAAAAR0E/P7ksCAYCuLsMOVx5aukNVLQEL6rYhFb4gCK4BGAYYCw/s1600/crossfox-fox-zmodeler-extras.jpg)
+![](http://2.bp.blogspot.com/-kTJSb54e2jU/Wwa3zbiwGoI/AAAAAAAASC0/j5KgaxCQ66YC6NFAVUFtCV6ZuR71jIATQCK4BGAYYCw/s1600/crossfox-fox-zmodeler-extras.jpg)
 
-Você também pode colocar características logo no nome da class, assim as características serão aplicadas logo caso a tal class ser escolhida.  
+Você também pode colocar características logo no nome da categoria/class, assim as características serão aplicadas logo caso a tal class ser escolhida.  
 
-**Nota:** Só é suportado uma categoria por node. Também lembre-se que os nodes são processados de cima para baixo, portanto a seleção de categoria deve ficar em cima.  
+**Importante:**  
+* Só é suportado uma categoria por node.  
+* Os nodes são processados de cima para baixo, portanto a seleção de categoria deve ficar em cima.  
+* É necessário que o node tenha algum nome ao invés de somente o nome da categoria. Por exemplo `[exemplo]` é errado; `peca[exemplo]` é certo, até mesmo `_[exemplo]` e `1[exemplo]` estão certos.  
 
 **E o que acontece se termos _irmãos_ de mesma categoria?**  
 Caso exista 2 nodes _irmãos_ marcados com a mesma categoria, o funcionamento de escolha dos extras será exatamente o mesmo entre eles. No entanto, caso você definiu o [sufixo ":"](#sufixo-) como um número maior do que o total de _irmãos_, primeiramente será selecionado entre os _irmãos_ da mesma categoria, e em seguida selecionará normalmente os nodes que sobrou que não tenham categoria (bem conveniente, não?).
