@@ -7,7 +7,7 @@ Funciona em um sistema totalmente novo (sem substituir o atual sistema de extras
 
 ### Pontos fortes:
 * Quantidade ilimitada de peças extras (originalmente é somente 6);
-* Extras em literalmente qualquer parte do veículo, podendo variar portas, para-choques, rodas etc, incluindo danos funcionais;
+* Extras em literalmente qualquer parte do veículo, podendo variar portas, para-choques, rodas etc, incluindo danos funcionais. Isto possibilita a criação de diferentes veículos no mesmo arquivo;
 * Sistema recursivo: Quando um extra ser selecionado, ele selecionará um _filho_, e assim por diante, criando um "agrupamento" onde um extra só aparecerá caso o outro aparecer;
 * Você pode definir quantos extras de cada agrupamento serão selecionados;
 * Possibilidade de adicionar extras também em trens (originalmente é possível em todos os tipos de veículos, exceto trens);
@@ -73,10 +73,15 @@ Ao processar os extras da porta, poderá ser aplicado o `adesivofirma[unofirma]`
 
 Você também pode colocar características logo no nome da categoria/class, assim as características serão aplicadas logo caso a tal class ser escolhida.  
 
+É também possível fazer seleção de várias categorias em vez de somente uma.  
+![](http://2.bp.blogspot.com/-UXF6ms1Bh2Y/WyMO_HFkpfI/AAAAAAAASQI/DcGe5G3Jsvgpych4aZ8aUq3zk1gZeailQCK4BGAYYCw/s1600/vehfuncs-multiclass.png)
+Perceba que você pode usar `:` e `+` no `f_class`.  
+O `_reset` faz o que o nome diz: limpa todas as categorias antigas para selecionar somente as novas.  
+
 **Importante:**  
-* Só é suportado uma categoria por node.  
+* Só é suportado uma categoria por node: `peca[class1][class2]` está **errado**.  
 * Os nodes são processados de cima para baixo, portanto a seleção de categoria deve ficar em cima.  
-* É necessário que o node tenha algum nome ao invés de somente o nome da categoria. Por exemplo `[exemplo]` é errado; `peca[exemplo]` é certo, até mesmo `_[exemplo]` e `1[exemplo]` estão certos.  
+* É necessário que o node tenha algum nome em vez de somente o nome da categoria. Por exemplo `[exemplo]` é errado; `peca[exemplo]` é certo, até mesmo `_[exemplo]` e `1[exemplo]` estão certos.  
 
 **E o que acontece se termos _irmãos_ de mesma categoria?**  
 Caso exista 2 nodes _irmãos_ marcados com a mesma categoria, o funcionamento de escolha dos extras será exatamente o mesmo entre eles. No entanto, caso você definiu o [sufixo ":"](#sufixo-) como um número maior do que o total de _irmãos_, primeiramente será selecionado entre os _irmãos_ da mesma categoria, e em seguida selecionará normalmente os nodes que sobrou que não tenham categoria (bem conveniente, não?).
