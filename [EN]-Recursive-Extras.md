@@ -7,7 +7,7 @@ It works on a whole new system (without replacing the current game extras system
 
 ### Strong points:
 * Unlimited amount of extra parts (originally is only 6);
-* Extras on literally any part of the vehicle, can vary doors, bumpers, wheels etc, including working damage;
+* Extras on literally any part of the vehicle, can vary doors, bumpers, wheels etc, including working damage. This allows the creation of different vehicles in the same file;
 * Recursive system: When an extra is selected, it will select a _child_, and so on, creating a "grouping" where an extra will only appear if the other appears;
 * You can define how many extras from each grouping will be selected;
 * Possibility to add extras also on trains (originally is possible in all vehicles types except trains);
@@ -72,6 +72,11 @@ It's possible to create different versions/models of the car inside the same .df
 ![](http://2.bp.blogspot.com/-kTJSb54e2jU/Wwa3zbiwGoI/AAAAAAAASC0/j5KgaxCQ66YC6NFAVUFtCV6ZuR71jIATQCK4BGAYYCw/s1600/crossfox-fox-zmodeler-extras.jpg)
 
 You can also place characteristics in the class name, so the characteristics will be applied soon if this class is chosen.  
+
+It's also possible to make a selection of several classes instead of just one.  
+![](http://2.bp.blogspot.com/-UXF6ms1Bh2Y/WyMO_HFkpfI/AAAAAAAASQI/DcGe5G3Jsvgpych4aZ8aUq3zk1gZeailQCK4BGAYYCw/s1600/vehfuncs-multiclass.png)  
+Note that you can use `:` and `+` on `f_class`.
+The `_reset` do what the name says: clear all old classes to select only new ones.  
 
 **Important:**  
 * Only one category per node is supported.  
