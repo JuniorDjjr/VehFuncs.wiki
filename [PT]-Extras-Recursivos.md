@@ -74,7 +74,7 @@ Ao processar os extras da porta, poderá ser aplicado o `adesivofirma[unofirma]`
 Você também pode colocar características logo no nome da categoria/class, assim as características serão aplicadas logo caso a tal class ser escolhida.  
 
 É também possível fazer seleção de várias categorias em vez de somente uma.  
-![](http://2.bp.blogspot.com/-UXF6ms1Bh2Y/WyMO_HFkpfI/AAAAAAAASQI/DcGe5G3Jsvgpych4aZ8aUq3zk1gZeailQCK4BGAYYCw/s1600/vehfuncs-multiclass.png)
+![](http://2.bp.blogspot.com/-UXF6ms1Bh2Y/WyMO_HFkpfI/AAAAAAAASQI/DcGe5G3Jsvgpych4aZ8aUq3zk1gZeailQCK4BGAYYCw/s1600/vehfuncs-multiclass.png)  
 Perceba que você pode usar `:` e `+` no `f_class`.  
 O `_reset` faz o que o nome diz: limpa todas as categorias antigas para selecionar somente as novas.  
 
