@@ -1,4 +1,4 @@
-# Parts that vibrates
+# Part that vibrates
 ## Utility
 **Before proceeding, be sure to read the [Introduction](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BPT%5D-Introdu%C3%A7%C3%A3o).**  
 
