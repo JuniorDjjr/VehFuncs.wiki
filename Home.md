@@ -10,6 +10,7 @@
 * [Rodas Variáveis](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BPT%5D-Rodas-Variáveis)
 * [Engate Funcional](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BPT%5D-Engate-Funcional)
 * [Peças Rotatórias](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BPT%5D-Peças-Rotatórias)
+* [Peça vibrando com o motor](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BPT%5D-Peça-vibrando-com-o-motor)
 
 **Correções e melhorias:**
 * [Fix: Cores de materiais](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BPT%5D-Fix:-Cores-de-materiais)
@@ -30,6 +31,7 @@
 * [Variable Wheels](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Variable-Wheels)  
 * [Functional Hitch](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Functional-Hitch)
 * [Spinning Parts](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Spinning-Parts)
+* [Part vibrating with engine](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Part-vibrating-with-engine)
 
 **Fixes and improvements:**
 * [Fix: Material colors](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Fix:-Material-colors)  
