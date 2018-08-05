@@ -9,7 +9,7 @@ Assista um vídeo: https://www.youtube.com/watch?v=9XJ2gU0l6FA
 ## Como usar
 
 Por padrão a peça será rotacionada no eixo `X`, e você pode configurar qual eixo e ângulo da rotação.  
-No momento somente disponível o pedal acelerador: `f_gaspedal`.  
+No momento somente disponível o pedal acelerador: `f_gas`.  
 
 ### Exemplos:  
 `f_gas_ax=90` — rotacionará 90° no eixo X.  
