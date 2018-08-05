@@ -5,7 +5,7 @@
 Útil para simular a vibração de um motor e/ou escapamento.  
 A peça fica vibrando com o motor ligado e sofre alteração ao acelerar. Há também opção para se inclinar, sendo útil para certos tipos de motores.  
 
-Watch a video: https://www.youtube.com/watch?v=9XJ2gU0l6FA  
+Assista um vídeo: https://www.youtube.com/watch?v=9XJ2gU0l6FA  
 
 ## Como usar
 
