@@ -5,6 +5,8 @@
 Useful for simulating the vibration of an engine and/or exhaust.  
 The part vibrates with the engine turned on and changes when accelerating. There is also option to tilt, being useful for certain types of engines.  
 
+Watch a video: https://www.youtube.com/watch?v=9XJ2gU0l6FA  
+
 ## How to use
 Use the name `f_shake`. The vibration will happen by changing the part rotation, this means that if you place the pivot on top of the part, it will vibrate only the bottom. Usually you will use a pivot at the bottom or center of the part.  
 
