@@ -32,4 +32,4 @@ A ordem dos atributos não importa.
 **Lembre-se:** A intensidade de rotação e inclinação tem ligação com o quão longe está o pivot da peça no modelo do veículo, portanto os números podem variar muito, por exemplo se o pivot está no centro da peça a vibração será fraca.  
 E lembre-se também que [o jogo tem limite de 23 caracteres no nome das peças](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BPT%5D-Introdu%C3%A7%C3%A3o), cuidado para não ultrapassar o limite.  
 
-Também é interessante notar que não é necessário a utilização de dummy.  
+Também é interessante notar que não é necessária a utilização de dummy.  
