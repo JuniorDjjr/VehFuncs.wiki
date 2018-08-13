@@ -16,7 +16,6 @@
 **Correções e melhorias:**
 * [Fix: Cores de materiais](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BPT%5D-Fix:-Cores-de-materiais)
 * [Fix: Veículos adaptados ao IVF](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BPT%5D-Fix:-Ve%C3%ADculos-adaptados-ao-IVF)
-* [Fix: Correção de texturas com transparência](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BPT%5D-Correção-de-texturas-com-transparência)
 
 **Painel digital:**
 * [Velocímetro](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BPT%5D-Painel-Digital:-Veloc%C3%ADmetro)
@@ -39,7 +38,6 @@
 **Fixes and improvements:**
 * [Fix: Material colors](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Fix:-Material-colors)  
 * [Fix: Vehicles adapted to IVF](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Fix:-Vehicles-adapted-to-IVF)  
-* [Fix: Fixing textures with transparency](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Fixing-textures-with-transparency)
 
 **Digital dashboard:**
 * [Speedometer](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Digital-Dashboard:-Speedometer)  
