@@ -12,6 +12,7 @@
 * [Peças Rotatórias](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BPT%5D-Peças-Rotatórias)
 * [Peça vibrando com o motor](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BPT%5D-Peça-vibrando-com-o-motor)
 * [Rotacionando com pedais](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BPT%5D-Rotacionando-com-pedais)
+* [Pedaleiras de moto/bicicleta](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BPT%5D-Pedaleiras)
 
 **Correções e melhorias:**
 * [Fix: Cores de materiais](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BPT%5D-Fix:-Cores-de-materiais)
