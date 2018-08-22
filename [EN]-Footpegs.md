@@ -2,7 +2,7 @@
 ## Utility
 **Before proceeding, be sure to read the [Introduction](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Introduction).**  
 
-A small detail for your bike or bike: The front pedal opens if you have a rider, as well as the rear if you have a rump. Usually you will use 4 of these parts on your motorbikes.
+A small detail for your motorcycles or bicycles: The front pedal opens if you have a rider, as well as the rear if you have a rump. Usually you will use 4 of these parts on your motorbikes.
 
 Watch a video: https://youtu.be/ISWwoGEgJ7o
 
