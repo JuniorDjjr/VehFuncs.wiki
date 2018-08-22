@@ -19,5 +19,6 @@ You need to inform some angle of rotation, and may have several angles at the sa
 `f_brake_ax=90` — Idem all above.
 
 Remember that [the game has a limit of 23 characters in the part name](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Introduction), careful not to exceed the limit.  
+Remember that Y in game is Z in ZModeler.  
 
 It's also interesting to note that it isn't necessary to use dummy.  
