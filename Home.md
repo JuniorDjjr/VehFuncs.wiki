@@ -35,6 +35,7 @@
 * [Spinning Parts](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Spinning-Parts)
 * [Part vibrating with engine](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Part-vibrating-with-engine)
 * [Rotating with pedals](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Rotating-with-pedals)
+* [Bike footpegs](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Footpegs)
 
 **Fixes and improvements:**
 * [Fix: Material colors](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Fix:-Material-colors)  
