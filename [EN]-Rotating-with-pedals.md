@@ -11,11 +11,11 @@ Watch a video: https://www.youtube.com/watch?v=9XJ2gU0l6FA
 You need to inform some angle of rotation, and may have several angles at the same time.
 
 ### Examples:  
-**Accelerator:**
+**Accelerator:**  
 `f_gas_ax=90` — will rotate 90° on X axis.  
 `f_gas_ay=-90` — will rotate -90° on Y axis.  
 `f_gas_ax=45_az=10` — will rotate 45° on X axis and 10° on Z axis.  
-**Brake:**
+**Brake:**  
 `f_brake_ax=90` — Idem all above.
 
 Remember that [the game has a limit of 23 characters in the part name](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Introduction), careful not to exceed the limit.  
