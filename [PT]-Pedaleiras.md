@@ -1,4 +1,4 @@
-# Pedaleiras abrindo nas motos e bicicletas
+# Footpegs opening on motorcycles and bicycles
 ## Utilidade
 **Antes de prosseguir não deixe de ler a [Introdução](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BPT%5D-Introdu%C3%A7%C3%A3o).**  
 
@@ -7,7 +7,6 @@ Um pequeno detalhe para a sua moto ou bicicleta: A pedaleira da frente abre caso
 Assista um vídeo: https://youtu.be/ISWwoGEgJ7o
 
 ## Como usar
-
 Use `f_fpeg1` para o piloto e `f_fpeg2` para o garupa.  
 Você precisa informar algum ângulo de rotação, podendo inclusive ter vários ao mesmo tempo.
 
