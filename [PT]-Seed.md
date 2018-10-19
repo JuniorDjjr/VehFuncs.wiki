@@ -132,5 +132,6 @@ Tenha a nota de que você pode chamar a função `Ext_SetCarSeed` para literalme
 
 1. Só chame logo após a criação do veículo (antes de qualquer renderização do carro ou processamento do jogo, como `WAIT`).
 1. Não chame a função várias vezes para o mesmo veículo (por que você faria isto?) pois causará vazamento.
+1. Enviando `0` os extras não serão processados. Pode ser útil para testes e alguns casos.  
 
 Caso dúvidas, você pode perguntar [no Fórum MixMods](https://forum.mixmods.com.br/f51-ajuda/).
