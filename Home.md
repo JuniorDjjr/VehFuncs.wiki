@@ -21,6 +21,9 @@
 **Painel digital:**
 * [Velocímetro](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BPT%5D-Painel-Digital:-Veloc%C3%ADmetro)
 
+**Para programadores:**
+* [Seed](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BPT%5D-Seed)
+
 ***
 
 ## EN - English
@@ -43,3 +46,6 @@
 
 **Digital dashboard:**
 * [Speedometer](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Digital-Dashboard:-Speedometer)  
+
+**For programmers:**
+* [Seed](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Seed)
