@@ -32,7 +32,9 @@ then
     0AA4: pExt_GetCarSeed = get_proc_address "Ext_GetCarSeed" library pVehFuncs    
     0AA4: pExt_SetCarSeed = get_proc_address "Ext_SetCarSeed" library pVehFuncs
     then
+        0AA3: free_library pVehFuncs
     else
+        0AA3: free_library pVehFuncs
         0ACD: show_text_highpriority "~r~Fail to load 'VehFuncs.asi'. Update it." time 5000
         0A93: end_custom_thread
     end
@@ -82,7 +84,9 @@ SCRIPT_START
     IF LOAD_DYNAMIC_LIBRARY VehFuncs.asi (pVehFuncs)
         IF GET_DYNAMIC_LIBRARY_PROCEDURE "Ext_GetCarSeed" pVehFuncs (pExt_GetCarSeed)
         AND GET_DYNAMIC_LIBRARY_PROCEDURE "Ext_SetCarSeed" pVehFuncs (pExt_SetCarSeed)
+            FREE_DYNAMIC_LIBRARY pVehFuncs
         ELSE
+            FREE_DYNAMIC_LIBRARY pVehFuncs
             PRINT_STRING_NOW "~r~Fail to load 'VehFuncs.asi'. Update it." 5000
             TERMINATE_THIS_CUSTOM_SCRIPT
         ENDIF
