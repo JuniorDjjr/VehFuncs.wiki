@@ -23,6 +23,7 @@
 
 **Para programadores:**
 * [Seed](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BPT%5D-Seed)
+* [Velocidade](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BPT%5D-Velocidade)
 
 ***
 
@@ -49,3 +50,4 @@
 
 **For programmers:**
 * [Seed](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Seed)
+* [Speed](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Speed)
