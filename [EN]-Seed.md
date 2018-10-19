@@ -134,4 +134,6 @@ Do note that you can call the `Ext_SetCarSeed` function for literally any vehicl
 1. Don't call the function multiple times for the same vehicle (why would you do this?). Because it will cause a leak.
 1. Sending `0` extras will not be processed. May be useful for tests and some cases.  
 
+**Tip:** Whenever`Ext_GetCarSeed` is called, the seed value (in decimal) is stored on `VehFuncs.log`.  
+
 If in doubt, you can ask for help [in Forum MixMods](https://forum.mixmods.com.br/f51-ajuda/) or [GTA Forums](https://gtaforums.com/topic/904475-vehfuncs/).
