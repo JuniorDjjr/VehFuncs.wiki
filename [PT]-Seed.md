@@ -134,4 +134,6 @@ Tenha a nota de que você pode chamar a função `Ext_SetCarSeed` para literalme
 1. Não chame a função várias vezes para o mesmo veículo (por que você faria isto?) pois causará vazamento.
 1. Enviando `0` os extras não serão processados. Pode ser útil para testes e alguns casos.  
 
+**Dica:** Sempre que `Ext_GetCarSeed` é chamado, o valor da seed é armazenado (em decimal) no `VehFuncs.log`.
+
 Caso dúvidas, você pode perguntar [no Fórum MixMods](https://forum.mixmods.com.br/f51-ajuda/).
