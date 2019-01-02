@@ -40,6 +40,8 @@ But probably what you will most use is the `:0+` or `:1+`. To understand, the `+
 ### Damage
 You can use extras inside damageable parts, as `bump_front_dummy`, just add normally inside it and include `_ok` or `_dam` at end of the extra part name as needed.   
 It's important to remember that it's still necessary to have the original damage parts. That is, in this example, it's still necessary for your car to have some `bump_front_ok` and `bump_front_dam` otherwise the damage will be completely disabled, but don't put them inside the `f_extras` because it will not work correctly. [Here is a correct example of use](http://2.bp.blogspot.com/-kTJSb54e2jU/Wwa3zbiwGoI/AAAAAAAASC0/j5KgaxCQ66YC6NFAVUFtCV6ZuR71jIATQCK4BGAYYCw/s1600/crossfox-fox-zmodeler-extras.jpg).  
+Note that VehFuncs treats the nodes `_ok` and `_dam` as normal extra parts, it doesn't make any connections between them, so you will usually organize them as _brothers_ having a _parent_ `:2`, according to the image above, and below:  
+[![](http://1.bp.blogspot.com/-fDkcax6gd_k/XCzes3TXehI/AAAAAAAAUZk/QRXdnR1kx7EN9Q10PDyB-UzopzryQcJrgCK4BGAYYCw/s1600/0.png)](http://1.bp.blogspot.com/-fDkcax6gd_k/XCzes3TXehI/AAAAAAAAUZk/QRXdnR1kx7EN9Q10PDyB-UzopzryQcJrgCK4BGAYYCw/s1600/0.png)
 
 ### Characteristics
 It is possible to use the [Characteristics](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Characteristics) along with extras, thus enabling the vehicle to have certain features based on which extras were selected.  
