@@ -89,7 +89,7 @@ Se você não informar um valor o mod considerará como `100`.
 **Importante:**  
 * Só é suportado uma categoria por node: `peca[class1][class2]` está **errado**.  
 * Os nodes são processados de cima para baixo, portanto a seleção de categoria deve ficar em cima, de preferência no topo da hierarquia do modelo.  
-* O mod considerará `_` como o final do nome da categoria, ou seja, não use `_` no nome da categoria, use somente uma palavra.  
+* O mod considerará `_` como o final do nome da categoria, ou seja, não use `_` para o nome da categoria, use somente uma palavra. Após o `_` normalmente você usará características.  
 * É necessário que o node tenha algum nome em vez de somente o nome da categoria (aparentemente isto é um bug do ZModeler e não é necessário no 3DS Max). Por exemplo `[exemplo]` é errado; `peca[exemplo]` é certo, até mesmo `_[exemplo]` e `1[exemplo]` estão certos.  
 
 **E o que acontece se termos _irmãos_ de mesma categoria?**  
