@@ -80,6 +80,12 @@ Você também pode colocar características logo no nome da categoria/class, ass
 Perceba que você pode usar `:` e `+` no `f_class`.  
 O `_reset` faz o que o nome diz: limpa todas as categorias antigas para selecionar somente as novas.  
 
+Gostaria de controlar as chances de cada categoria aparecer? Você também pode, basta usar `[#]` no nome da categoria dentro do `f_class`.  
+![](http://4.bp.blogspot.com/-R0IcrkkDYhA/XDRYMhKrKXI/AAAAAAAAUd0/zLRPf95K6OEurj7afj3vKxviPGJX5rgEwCK4BGAYYCw/s1600/vehfuncs_class_percent.png)  
+Neste exemplo, a classe com nome `normal` será a mais comum, enquanto a `construct` terá a metade das chances de aparecer (`[50]`) comparada à `normal` (`[100]`).  
+Perceba que o número vai de 1 à 100, mas utilizar `100` não quer dizer que aparecerá "100% das vezes". É recomendado que você utilize `[100]` na classe mais comum e a partir disto escolha os outros números para as outras menos comuns.  
+Se você não informar um valor o mod considerará como `100`.  
+
 **Importante:**  
 * Só é suportado uma categoria por node: `peca[class1][class2]` está **errado**.  
 * Os nodes são processados de cima para baixo, portanto a seleção de categoria deve ficar em cima.  
