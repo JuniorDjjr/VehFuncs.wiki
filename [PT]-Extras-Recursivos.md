@@ -88,8 +88,9 @@ Se você não informar um valor o mod considerará como `100`.
 
 **Importante:**  
 * Só é suportado uma categoria por node: `peca[class1][class2]` está **errado**.  
-* Os nodes são processados de cima para baixo, portanto a seleção de categoria deve ficar em cima.  
-* É necessário que o node tenha algum nome em vez de somente o nome da categoria. Por exemplo `[exemplo]` é errado; `peca[exemplo]` é certo, até mesmo `_[exemplo]` e `1[exemplo]` estão certos.  
+* Os nodes são processados de cima para baixo, portanto a seleção de categoria deve ficar em cima, de preferência no topo da hierarquia do modelo.  
+* O mod considerará `_` como o final do nome da categoria, ou seja, não use `_` no nome da categoria, use somente uma palavra.  
+* É necessário que o node tenha algum nome em vez de somente o nome da categoria (aparentemente isto é um bug do ZModeler e não é necessário no 3DS Max). Por exemplo `[exemplo]` é errado; `peca[exemplo]` é certo, até mesmo `_[exemplo]` e `1[exemplo]` estão certos.  
 
 **E o que acontece se termos _irmãos_ de mesma categoria?**  
 Caso exista 2 nodes _irmãos_ marcados com a mesma categoria, o funcionamento de escolha dos extras será exatamente o mesmo entre eles. No entanto, caso você definiu o [sufixo ":"](#sufixo-) como um número maior do que o total de _irmãos_, primeiramente será selecionado entre os _irmãos_ da mesma categoria, e em seguida selecionará normalmente os nodes que sobrou que não tenham categoria (bem conveniente, não?).
