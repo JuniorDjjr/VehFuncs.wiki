@@ -88,8 +88,9 @@ If you don't enter a value the mod will consider it as `100`.
 
 **Important:**  
 * Only one category per node is supported.  
-* The mod process the nodes from top to bottom, so the class selection should stay on top.  
-* It's necessary that the node has some name instead of only class name. For example `[example]` is wrong; `part[example]` is correct, even so `_[example]` and `1[example]` are correct.  
+* The mod process the nodes from top to bottom, so the class selection should stay on top, preferably at the top of the model hierarchy.  
+* The mod will consider `_` as the end of the class name, ie don't use `_` for the class name, use only one word. After `_` normally you will use characteristics.  
+* It's necessary that the node has some name instead of only class name (apparently this is a ZModeler bug and it isn't required in 3DS Max). For example `[example]` is wrong; `part[example]` is correct, even so `_[example]` and `1[example]` are correct.  
 
 **And what happens if we have _brothers_ from the same class?**  
 If there are 2 nodes _brothers_ marked with the same class, the operation of choosing the extras will be exactly the same between them. However, if you have set the [suffix":"](#suffix-) as a number greater than the total of _brothers_, will first be selected among the _brothers_ from the same class, and then select the nodes that are left over that there's no category (very convenient, no?).
