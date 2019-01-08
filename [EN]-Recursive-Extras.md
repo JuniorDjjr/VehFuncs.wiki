@@ -80,6 +80,12 @@ It's also possible to make a selection of several classes instead of just one.
 Note that you can use `:` and `+` on `f_class`.
 The `_reset` do what the name says: clear all old classes to select only new ones.  
 
+Would you like to control the chances of each class appearing? You can also use `[#]` in the category name inside `f_class`:  
+![](http://4.bp.blogspot.com/-R0IcrkkDYhA/XDRYMhKrKXI/AAAAAAAAUd0/zLRPf95K6OEurj7afj3vKxviPGJX5rgEwCK4BGAYYCw/s1600/vehfuncs_class_percent.png)  
+In this example, the class with `normal` name will be the most common, while `construct` will have half the chances of appearing (`[50]`) compared to `normal` (`[100]`).  
+Note that the number goes from 1 to 100, but using `100` does not mean that it will appear "100% of the time". It is recommended that you use `[100]` in the most common class and from this choose the other numbers for the less common ones.
+If you don't enter a value the mod will consider it as `100`.  
+
 **Important:**  
 * Only one category per node is supported.  
 * The mod process the nodes from top to bottom, so the class selection should stay on top.  
