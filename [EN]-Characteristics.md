@@ -11,9 +11,8 @@ You can see this complete example on [Recursive Extras](https://github.com/Junio
 
 ## How to use
 Just apply a function name in any node inside vehicle's .dff. There's no mystery, but, remember that **the game only supports nodes with up to only 23 characters**.  
-It's necessary to **use underline (`_`) to separate**, so avoiding 
-Mesmo que não seja necessário, é altamente recomendado que você **use underline (`_`) para separar**, assim evitando unexpected things.  
-For example `chassis_drv=50`, VehFuncs will search for `_drv=`, will find, and change the driver ID by the model ID `50`.  
+It's necessary to **use underline (`_`) to separate**, so avoiding unexpected things.  
+For example `chassis_drv=50`, VehFuncs will search for `_drv=`, will find, and change the driver ID by the model ID `50`. Note: Don't use `chassis` because the node is used by some game features.  
 You can put it in any place, **except inside bumpers, doors etc**. You can also create a new dummy to this if you prefer. In fact, the node doesn't even need to have a name remainder, it works anyway. Feel free.  
 
 ## Why in .dff? Why not separate file?
