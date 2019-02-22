@@ -4,8 +4,8 @@
 
 Você pode usar tanto em motores de carros quanto em hélices de drones; Tanto na ventilação do motor quanto em um ventilador interno de um caminhão.  
 Você pode ajustar a velocidade com um multiplicador, basta adicionar `mu=FLOAT` no nome do node, por exemplo `mu=0.5` para a metade da velocidade.  
-No momento as peças são ilimitadas.  
-
+Também é possível definir o eixo de rotação com `_x` ou `_z` (o padrão é y).  
+  
 ### gear
 **Descrição:** Uma peça que gira com o motor ligado. Aumenta a velocidade de rotação com o pedal do acelerador.  
 **Exemplos:** `f_gear`, `f_gear_mu=1.5`.  
