@@ -45,3 +45,7 @@ Using scripts or configuration files for vehicles is bad in many ways, both for 
 **Description:** Force the vehicle colors.  
 **Parameters:** You can use up to 4 comma-separated numbers, the first one being the primary color, and so on (you don't need to tell all). You can use some character like `-` in place of the number, or the number `-1` to not change that color. You have the color ID numbers in the `data\carcols.dat` file.  
 **Example:** `cl=1` (the primary color of the car will be white), `cl=1,0` (the first color will be white, secondary black), `cl=3,0,1,0` (it will change all possible colors), `cl=1,-,-,3` (it will change the primary color by the white and the quaternary by the red, it will not change the secondary and tertiary colors).  
+
+### _busrender
+**Description:** Forcing the bus driver to be visible.  
+**Additional infos:** It was possible to be visible by removing the bus flag from the handling line, but it was not a good practice because it makes the game and other mods don't identify the vehicle as a bus. VehFuncs solution is much better. It is not necessary in the Bus (ID `431`), but even so it is recommended to use as it will give the player the freedom to replace it by Coach or add the bus without replacing it, and they will still being able to see the driver.  
