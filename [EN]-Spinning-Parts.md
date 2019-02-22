@@ -11,5 +11,5 @@ It is also possible to set the rotation axis with `_x` or `_z` (default is y).
 **Examples:** `f_gear`, `f_gear_mu=1.5`.  
 
 ### fan
-**Description:** A part that rotates with the engine on a constant speed.  
+**Description:** A part that rotates with the engine on, in constant speed.  
 **Examples:** `f_fan`, `f_fan_mu=1.5`.  
