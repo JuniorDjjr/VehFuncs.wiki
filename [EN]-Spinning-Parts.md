@@ -2,7 +2,7 @@
 ## Utility
 **Before proceeding, be sure to read the [Introduction](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Introduction).**  
 
-You can use from car engines to drone propellers; In the ventilation of the engine and in an internal ventilator of a truck.  
+You can use from car engines to drone propellers; In the ventilation of the engine and in ventilator of a truck cockpit.  
 You can adjust the speed with a multiplier, just add `mu=FLOAT` on node name, for example `mu=0.5` for half speed.  
 It is also possible to set the rotation axis with `_x` or `_z` (default is y).  
 
