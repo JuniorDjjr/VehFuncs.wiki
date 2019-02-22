@@ -6,7 +6,7 @@ Você já deve ter baixado um carro da polícia e a posição da luz do giroflex
 
 A posição das luzes da polícia é definida dentro do executável em vez de um dummy.  
 Nesta solução, VehFuncs lhe possibilitará usar um dummy para informar onde a posição da luz será. Caso o dummy não exista, será usado a posição padrão.  
-![](http://1.bp.blogspot.com/-GC_B5BZODaE/XG_7l-CwLKI/AAAAAAAAU7Y/kq6SzFWRNEM7IZ3UimpDCKK5I0IsDuWiQCK4BGAYYCw/s1600/gta-sa-mod-light-giroflex.jpg)
+![](http://1.bp.blogspot.com/-GC_B5BZODaE/XG_7l-CwLKI/AAAAAAAAU7Y/kq6SzFWRNEM7IZ3UimpDCKK5I0IsDuWiQCK4BGAYYCw/s1600/gta-sa-mod-light-giroflex.jpg)   
 VehFuncs não alterará nenhum funcionamento da luz, só mudará a posição!!!  
 
 
