@@ -18,3 +18,5 @@ Isto é, o dummy será posicionado na parte lateral do giroflex:
 A luz andará até a mesma posição do outro lado do veículo, assim causando o efeito da luz andando até ou outro ponto.  Isto quer dizer que se você usar o dummy no centro do veículo, aparecerá simplesmente uma luz parada mudando de cor.  
 
 Caso você queira definir qual é a posição "final" da luz, use um dummy filho com nome `outpoint` que informa a posição final. Não é comum, mas pode ser útil para criar giroflex de luz única.  
+
+**Importante:** Por se tratar de um dummy que define um offset a partir da posição do veículo (e não do node pai), é altamente recomendado que você coloque o dummy no mesmo lugar onde é definido os dummies `exhaust`, `headlights`, `ped_frontseat` etc, senão a posição pode aparecer errada.  
