@@ -46,11 +46,6 @@ Utilizar scripts ou arquivos de configuração para veículos é ruim de várias
 **Parâmetros:** Você pode usar até 4 números separados em vírgula, sendo que o primeiro será a cor primária e assim sucessivamente (não é necessário informar todos). Você pode usar algum caractere como `-` no lugar do número, ou o número `-1` para não mudar tal cor. Você tem os números ID das cores no arquivo `data\carcols.dat`.  
 **Exemplo:** `cl=1` (a cor primária do carro será branca), `cl=1,0` (a cor primeira será branca, secundária preta), `cl=3,0,1,0` (trocará todas as possíveis cores do veículo), `cl=1,-,-,3` (trocará a cor primária pela branca e quaternária pela vermelha; não alterará as cores secundárias e terciárias).  
 
-### _cl=ID,ID,ID,ID
-**Descrição:** Forçar as cores do veículo.  
-**Parâmetros:** Você pode usar até 4 números separados em vírgula, sendo que o primeiro será a cor primária e assim sucessivamente (não é necessário informar todos). Você pode usar algum caractere como `-` no lugar do número, ou o número `-1` para não mudar tal cor. Você tem os números ID das cores no arquivo `data\carcols.dat`.  
-**Exemplo:** `cl=1` (a cor primária do carro será branca), `cl=1,0` (a cor primeira será branca, secundária preta), `cl=3,0,1,0` (trocará todas as possíveis cores do veículo), `cl=1,-,-,3` (trocará a cor primária pela branca e quaternária pela vermelha; não alterará as cores secundárias e terciárias).  
-
 ### _busrender
 **Descrição:** Forçar o motorista do ônibus ser visível.  
 **Informações adicionais:** Era possível ser visível removendo a flag de ônibus na linha de handling, mas não era uma boa prática pois faz o jogo e outros mods não identificarem que o veículo seja um ônibus. A solução do VehFuncs é muito melhor. Não é necessário no caso do Bus (ID `431`), mas mesmo assim é recomendado que use pois dará a liberdade do jogador substituir ele pelo Coach ou adicionar o ônibus sem substituir continuando ser possível ver o motorista.  
