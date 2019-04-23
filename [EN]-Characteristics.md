@@ -49,3 +49,10 @@ Using scripts or configuration files for vehicles is bad in many ways, both for 
 ### _busrender
 **Description:** Forcing the bus driver to be visible.  
 **Additional infos:** It was possible to be visible by removing the bus flag from the handling line, but it was not a good practice because it makes the game and other mods don't identify the vehicle as a bus. VehFuncs solution is much better. It is not necessary in the Bus (ID `431`), but even so it is recommended to use as it will give the player the freedom to replace it by Coach or add the bus without replacing it, and they will still being able to see the driver.  
+
+### _mdpmnpc
+**Description:** NPC vehicles configuration for the mod [MDPM](https://www.mixmods.com.br/2018/04/mdpmv5-mod-vibrar-alto-falantes.html).  
+**Additional infos:** These settings will override the settings in the `MDPM - NPCs.ini` file of the mod, but will only work if `AllowCustom = 1` is set. It's also important to remember that the effect is cumulative with global chances settings also present in `MDPM - NPCs.ini`.  
+**Parameters:** Chances, min volume - max volume.  
+**Examples:** `_mdpmnpc=70,0.5-0.9` (70% of chances, and will use a volume between 0.5 e 0.9), `_mdpmnpc=0,0.0-0.0` (0% of chances, will never appear playing music).  
+**Tips:** Make the speakers appear randomly using [recursive extras](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Recursive-Extras), and together put these settings to make the car have a high chance of appearing playing music. There is no problem for example putting `_mdpmnpc=0,0.0-0.0` to turn off, and when the speakers appears, use the command again. The mod will use the last read configuration.  
