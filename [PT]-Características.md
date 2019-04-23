@@ -49,3 +49,10 @@ Utilizar scripts ou arquivos de configuração para veículos é ruim de várias
 ### _busrender
 **Descrição:** Forçar o motorista do ônibus ser visível.  
 **Informações adicionais:** Era possível ser visível removendo a flag de ônibus na linha de handling, mas não era uma boa prática pois faz o jogo e outros mods não identificarem que o veículo seja um ônibus. A solução do VehFuncs é muito melhor. Não é necessário no caso do Bus (ID `431`), mas mesmo assim é recomendado que use pois dará a liberdade do jogador substituir ele pelo Coach ou adicionar o ônibus sem substituir continuando ser possível ver o motorista.  
+
+### _mdpmnpc
+**Descrição:** Configurações para os veículos NPC do mod [MDPM](https://www.mixmods.com.br/2018/04/mdpmv5-mod-vibrar-alto-falantes.html).  
+**Informações adicionais:** Estas configurações irão substituir as configurações no arquivo `MDPM - NPCs.ini` do mod, mas só funcionará caso estiver configurado `AllowCustom = 1`. Também é importante lembrar que o efeito é cumulativo com as configurações de chances globais presentes também no `MDPM - NPCs.ini`.  
+**Parâmetros:** Chance, volume mínimo - volume máximo.  
+**Exemplos:** `_mdpmnpc=70,0.5-0.9` (70% de chances, e usará um volume entre 0.5 e 0.9), `_mdpmnpc=0,0.0-0.0` (0% de chances, nunca aparecerá tocando música).  
+**Dicas:** Faça com que as caixas de som apareçam aleatoriamente utilizando extras recursivos, e juntamente coloque estas configurações para fazer o carro ter altas chances de aparecer tocando música. Não há problema por exemplo colocar `_mdpmnpc=0,0.0-0.0` para desativar, e quando aparecer o som, usar o comando novamente. O mod usará a última configuração lida.  
