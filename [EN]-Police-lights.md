@@ -11,6 +11,8 @@ VehFuncs will not change any light operation, it will only change the color and 
 
 If you install on a vehicle other than, by default, a law enforcement, VehFuncs will treat you as a law enforcement vehicle, so it's possible to turn on the siren and light bars. However, at the present time it isn't possible to consider it as a real police car, as it will not chase you. When this is done, there will be a separate option, so you can already use this as a car of any other law kind.  
 
+Emergency light settings from Improved Vehicle Features mod will work and be applied normally.  
+
 
 ## How to use
 
