@@ -12,6 +12,8 @@ VehFuncs não alterará nenhum funcionamento da luz, só mudará a cor e posiç�
 
 Caso você instale em um veículo que não seja, por padrão, de lei, VehFuncs irá tratá-lo como um veículo de lei, assim sendo possível ligar a sirene e giroflex. No entanto, no presente momento não é possível considerá-lo como um real carro da polícia, pois ele não irá te perseguir. Quando isto ser feito, haverá uma opção separada, portanto você já pode usar esta como um carro de lei qualquer.  
 
+Configurações das luzes de emergência do mod Improved Vehicle Features funcionarão e serão aplicadas normalmente.  
+
 
 ## Como usar
 
