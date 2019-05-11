@@ -20,31 +20,39 @@ VehFuncs funciona processando todos os nodes do veículo em busca de funções. 
 Utilizar scripts ou arquivos de configuração para veículos é ruim de várias formas, tanto para o desempenho do mod quanto para o trabalho do modelador. É muito mais interessante o modelador aplicar as características do veículo logo durante a criação dele e lançar o veículo sem nenhum arquivo adicional.
 
 ## Funções
-### _drv=ID
-**Descrição:** Mudar modelo do motorista.  
+
+### _oc=ID,ID...
+**Descrição:** Escolher ocupantes (motorista e passageiros).  
+**Parâmetros:** ID do modelo. Pode ser só um ou vários separados em vírgula, assim será selecionado aleatoriamente. Em seguida, você pode colocar um `.` seguido de um valor entre 0 e 9 para indicar as chances de um passageiro ser criado caso ele não exista. O padrão é 0 (não criar). 
+**Exemplo:** `_oc=50` — Só aparecerá com motorista e passageiros com o modelo de ID 50. Nenhum novo passageiro será criado, somente alterados.  
+`_oc=61,62` — Idem, com os modelos de IDs 61 e 62. 
+`_oc=190,50,100.3` — Idem, com os modelos 190, 50 e 100. Há 3/9 de chances de um passageiro ser criado caso ele não exista. Em casos de carros com mais de 1 passageiro (ou seja, 4 portas) há o dobro de chances de ser criado caso seja o banco da frente.  
+
+### _drv=ID,ID...
+**Descrição:** Mudar modelo do motorista. Ele tem prioridade superior ao `_oc`.  
 **Parâmetros:** ID do modelo. Pode ser só um ou vários separados em vírgula, assim será selecionado aleatoriamente.  
-**Exemplo:** `drv=50`, `drv=61,62`, `drv=190,50,100,101`.  
+**Exemplo:** `_drv=50`, `_drv=61,62`, `_drv=190,50,100,101`.  
 
 ### _pj=ID
 **Descrição:** Paintjob / Remap (pintura).  
 **Parâmetros:** ID da paintjob / remap (a partir de "1").  
-**Exemplo:** Usar `pj=1` num Elegy aplicará o remap do arquivo "elegy1.txd". Originalmente o jogo suporta até 5 paintjobs. Se no futuro existir mods que aumentem este limite, você pode aplicar até 9 (caso isso acontecer, eu posso aumentar para 99).  
+**Exemplo:** Usar `_pj=1` num Elegy aplicará o remap do arquivo "elegy1.txd". Originalmente o jogo suporta até 5 paintjobs. Se no futuro existir mods que aumentem este limite, você pode aplicar até 9 (caso isso acontecer, eu posso aumentar para 99).  
 **Nota:** Ao aplicar a paintjob, também será aplicado a cor primária branca (1).
 
 ### _drt=MIN-MAX
 **Descrição:** Dirt (nível de sujeira).  
 **Parâmetros:** Use números entre `0` e `9`, onde `0` é sem sujeira, e `9` é sujeira máxima. Geralmente é configurado separado com um traço, como `MÍNIMO-MÁXIMO` para assim aplicar de maneira aleatória, no entanto, você também pode usar `drt=NÚMERO`.  
-**Exemplo:** `drt=0-3` aplica algum valor entre 0 e 3 de sujeira, ou seja, o veículo será limpo ou com pouca sujeira; `drt=6-9` aplica entre 6 e 9, ou seja, bem sujo; `drt=5` aplicará a metade de sujeira.  
+**Exemplo:** `_drt=0-3` aplica algum valor entre 0 e 3 de sujeira, ou seja, o veículo será limpo ou com pouca sujeira; `_drt=6-9` aplica entre 6 e 9, ou seja, bem sujo; `_drt=5` aplicará metade de sujeira.  
 
 ### _dexh=0|1
 **Descrição:** Escapamento duplo (para fumaça dupla, é mesmo da flag do handling.cfg).  
 **Parâmetros:** Use `1` para ativar e `0` para desativar a fumaça dupla no escapamento. Se não configurado, será usado a flag padrão do handling.  
-**Exemplo:** `dexh=1` num [extra](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BPT%5D-Extras-Recursivos) de escapamento duplo.  
+**Exemplo:** `_dexh=1` num [extra](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BPT%5D-Extras-Recursivos) de escapamento duplo.  
 
 ### _cl=ID,ID,ID,ID
 **Descrição:** Forçar as cores do veículo.  
 **Parâmetros:** Você pode usar até 4 números separados em vírgula, sendo que o primeiro será a cor primária e assim sucessivamente (não é necessário informar todos). Você pode usar algum caractere como `-` no lugar do número, ou o número `-1` para não mudar tal cor. Você tem os números ID das cores no arquivo `data\carcols.dat`.  
-**Exemplo:** `cl=1` (a cor primária do carro será branca), `cl=1,0` (a cor primeira será branca, secundária preta), `cl=3,0,1,0` (trocará todas as possíveis cores do veículo), `cl=1,-,-,3` (trocará a cor primária pela branca e quaternária pela vermelha; não alterará as cores secundárias e terciárias).  
+**Exemplo:** `_cl=1` (a cor primária do carro será branca), `_cl=1,0` (a cor primeira será branca, secundária preta), `_cl=3,0,1,0` (trocará todas as possíveis cores do veículo), `_cl=1,-,-,3` (trocará a cor primária pela branca e quaternária pela vermelha; não alterará as cores secundárias e terciárias).  
 
 ### _busrender
 **Descrição:** Forçar o motorista do ônibus ser visível.  
