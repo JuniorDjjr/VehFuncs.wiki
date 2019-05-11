@@ -14,6 +14,7 @@
 * [Rotacionando com pedais](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BPT%5D-Rotacionando-com-pedais)
 * [Pedaleiras de moto/bicicleta](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BPT%5D-Pedaleiras)
 * [Giroflex](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BPT%5D-Giroflex)
+* [Paintjobs em veículos terminados com dígito](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BPT%5D-Paintjobs-em-veículos-terminados-com-dígito)
 
 **Correções e melhorias:**
 * [Fix: Cores de materiais](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BPT%5D-Fix:-Cores-de-materiais)
@@ -42,6 +43,7 @@
 * [Rotating with pedals](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Rotating-with-pedals)
 * [Bike footpegs](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Footpegs)
 * [Police lights](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Police-lights)
+* [Paintjobs on digit-terminated vehicles](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Paintjobs-on-digit-terminated-vehicles)
 
 **Fixes and improvements:**
 * [Fix: Material colors](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Fix:-Material-colors)  
