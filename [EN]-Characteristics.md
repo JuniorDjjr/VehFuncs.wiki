@@ -20,31 +20,39 @@ VehFuncs work processing all vehicle nodes searching for functions. Apply the ch
 Using scripts or configuration files for vehicles is bad in many ways, both for mod performance and for modeler work. It is much more interesting for the modeler to apply the characteristics of the vehicle soon during the creation of it and to launch the vehicle without any additional file.  
 
 ## Functions
+
+### _oc=ID,ID...
+**Description:** Choose occupants (driver and passengers).  
+**Parameters:** ID of the model. It can be only one or more separated by commas, so it will be randomly selected. Then you can put a `.` followed by a value between `0` and `9` to indicate the chances of a passenger being created if it doesn't exist. The default is 0 (don't create).  
+**Example:** `_oc=50` — It will only appear with driver and passengers with model ID 50. No new passengers will be created, only changed.  
+`_oc=61,62` — Idem, with IDs 61 and 62. 
+`_oc=190,50,100.3` — Idem, with models 190, 50 and 100. There are 3/9 chances of a passenger being created if it doesn't exist. In cases of cars with more than 1 passenger (ie 4 doors) there is twice the chances of being created if it is the front seat.  
+
 ### _drv=ID,ID...
 **Description:** Change driver model.  
 **Parameters:** Model ID. Can be just one or various separated with comma, so it will select randomly.  
-**Example:** `drv=50`, `drv=61,62`, `drv=190,50,100,101`.  
+**Example:** `_drv=50`, `_drv=61,62`, `_drv=190,50,100,101`.  
 
 ### _pj=ID
 **Description:** Paintjob / Remap.  
 **Parameters:** Paintjob /remap ID (from "1").  
-**Example:** Use `pj=1` in an Elegy will apply the remap of the file "elegy1.txd". Originally the game supports 5 paintjobs. If in the future there are mods that increase this limit, you can apply up to 9 (if this happens, I can increase it to 99).  
+**Example:** Use `_pj=1` in an Elegy will apply the remap of the file "elegy1.txd". Originally the game supports 5 paintjobs. If in the future there are mods that increase this limit, you can apply up to 9 (if this happens, I can increase it to 99).  
 **Note:** When applying a paintjob, it will also apply white (1) in primary color.
 
 ### _drt=MIN-MAX
 **Description:** Dirt (dirt level).  
-**Parameters:** Use numbers between  `0` and `9`, where`0` is without dirt, and `9` is maximum dirt. Generally is configurated with a hyphen, as `MINIMUM-MAXIMUM` to randomly apply, but, you can also use `drt=NUMBER`.  
-**Example:** `drt=0-3` apply some value between 0 and 3 of dirt, so, the vehicle will be clean or a bit dirty; `drt=6-9` applies between 6 and 9, so, very dirty; `drt=5` apply half of the dirt.  
+**Parameters:** Use numbers between  `0` and `9`, where`0` is without dirt, and `9` is maximum dirt. Generally is configurated with a hyphen, as `MINIMUM-MAXIMUM` to randomly apply, but, you can also use `_drt=NUMBER`.  
+**Example:** `_drt=0-3` apply some value between 0 and 3 of dirt, so, the vehicle will be clean or a bit dirty; `_drt=6-9` applies between 6 and 9, so, very dirty; `_drt=5` apply half of the dirt.  
 
 ### _dexh=0|1
 **Description:** Double exhaust (for double smoke, same as handling.cfg flag).  
 **Parameters:** Use `1` to enable and `0` to disable the double exhaust smoke. If not set, will be used the default handling flag.  
-**Example:** `dexh=1` on double exhaust [extra](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Recursive-Extras).  
+**Example:** `_dexh=1` on double exhaust [extra](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Recursive-Extras).  
 
 ### _cl=ID,ID,ID,ID
 **Description:** Force the vehicle colors.  
 **Parameters:** You can use up to 4 comma-separated numbers, the first one being the primary color, and so on (you don't need to tell all). You can use some character like `-` in place of the number, or the number `-1` to not change that color. You have the color ID numbers in the `data\carcols.dat` file.  
-**Example:** `cl=1` (the primary color of the car will be white), `cl=1,0` (the first color will be white, secondary black), `cl=3,0,1,0` (it will change all possible colors), `cl=1,-,-,3` (it will change the primary color by the white and the quaternary by the red, it will not change the secondary and tertiary colors).  
+**Example:** `_cl=1` (the primary color of the car will be white), `_cl=1,0` (the first color will be white, secondary black), `_cl=3,0,1,0` (it will change all possible colors), `_cl=1,-,-,3` (it will change the primary color by the white and the quaternary by the red, it will not change the secondary and tertiary colors).  
 
 ### _busrender
 **Description:** Forcing the bus driver to be visible.  
