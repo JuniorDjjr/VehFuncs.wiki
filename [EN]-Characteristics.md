@@ -13,7 +13,10 @@ You can see this complete example on [Recursive Extras](https://github.com/Junio
 Just apply a function name in any node inside vehicle's .dff. There's no mystery, but, remember that **the game only supports nodes with up to only 23 characters**.  
 It's necessary to **use underline (`_`) to separate**, so avoiding unexpected things.  
 For example `chassis_drv=50`, VehFuncs will search for `_drv=`, will find, and change the driver ID by the model ID `50`. Note: Don't use `chassis` because the node is used by some game features.  
-You can put it in any place, **except inside bumpers, doors etc**. You can also create a new dummy to this if you prefer. In fact, the node doesn't even need to have a name remainder, it works anyway. Feel free.  
+You can put it in any place, **but avoid putting inside bumpers, doors etc**.  
+Usually this is done by creating a new dummy to put the name of the characteristics, but it isn't a rule. In fact, the node doesn't even need to have a name remainder, it works anyway. Feel free.  
+
+If you also use `f_class` from the [recursive extras](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Recursive-Extras), read that page for the hint of using the name `!` to define characteristics, you may prefer to use it in that way.   
 
 ## Why in .dff? Why not separate file?
 VehFuncs work processing all vehicle nodes searching for functions. Apply the characteristics direct on the part name is great for mod performance, plus the power to use this along with the extras system, as stated above, making the mod much more dynamic.  
