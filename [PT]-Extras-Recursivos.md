@@ -39,7 +39,7 @@ Mas provavelmente o que você mais usará é o `:0+` ou `:1+`. Para entender, o 
 
 ### Danos (damage)
 É possível usar os extras dentro de peças danificáveis, como `bump_front_dummy`, basta adicionar normalmente dentro dele e incluir `_ok` ou `_dam` no fim do nome da peça extra conforme necessário.  
-É importante lembrar que ainda é necessário haver as peças de damage originais. Ou seja, neste exemplo, ainda é necessário que o seu carro tenha algum `bump_front_ok` e `bump_front_dam` senão o damage será completamente desativado, mas não coloque-os dentro do `f_extras` pois não funcionará corretamente. [Veja aqui um exemplo correto de uso](http://2.bp.blogspot.com/-kTJSb54e2jU/Wwa3zbiwGoI/AAAAAAAASC0/j5KgaxCQ66YC6NFAVUFtCV6ZuR71jIATQCK4BGAYYCw/s1600/crossfox-fox-zmodeler-extras.jpg).  
+Anteriormente era ainda necessário ter algum `bump_front_ok/dam` fora do `f_extras` para os danos funcionarem, não é mais! Você pode colocar as peças `_ok` e `_dam` normalmente dentro do `f_extras`.  
 Perceba que o VehFuncs trata os nodes `_ok` e `_dam` como peças extras normais, não faz nenhuma ligação entre os dois, portanto normalmente você organizará eles como _irmãos_ tendo um _pai_ `:2`, conforme a imagem acima, e abaixo:  
 [![](http://4.bp.blogspot.com/-T3WROKsZsU0/XC0z4MhI5OI/AAAAAAAAUaI/CsP69aELmk0dfkN1ZT0KqJYH7AgUk2H7QCK4BGAYYCw/s1600/0.png)](http://4.bp.blogspot.com/-T3WROKsZsU0/XC0z4MhI5OI/AAAAAAAAUaI/CsP69aELmk0dfkN1ZT0KqJYH7AgUk2H7QCK4BGAYYCw/s1600/0.png)
 
