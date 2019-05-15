@@ -73,8 +73,6 @@ Ao processar os extras da porta, poderá ser aplicado o `adesivofirma[unofirma]`
 É possível criar diferentes versões/modelos do carro dentro do mesmo .dff, como no exemplo:  
 ![](http://2.bp.blogspot.com/-kTJSb54e2jU/Wwa3zbiwGoI/AAAAAAAASC0/j5KgaxCQ66YC6NFAVUFtCV6ZuR71jIATQCK4BGAYYCw/s1600/crossfox-fox-zmodeler-extras.jpg)
 
-Você também pode colocar características logo no nome da categoria/class, assim as características serão aplicadas logo caso a tal class ser escolhida.  
-
 É também possível fazer seleção de várias categorias em vez de somente uma.  
 ![](http://2.bp.blogspot.com/-UXF6ms1Bh2Y/WyMO_HFkpfI/AAAAAAAASQI/DcGe5G3Jsvgpych4aZ8aUq3zk1gZeailQCK4BGAYYCw/s1600/vehfuncs-multiclass.png)  
 Perceba que você pode usar `:` e `+` no `f_class`.  
@@ -85,6 +83,15 @@ Gostaria de controlar as chances de cada categoria aparecer? Você também pode,
 Neste exemplo, a classe com nome `normal` será a mais comum, enquanto a `construct` terá a metade das chances de aparecer (`[50]`) comparada à `normal` (`[100]`).  
 Perceba que o número vai de 1 à 100, mas utilizar `100` não quer dizer que aparecerá "100% das vezes". É recomendado que você utilize `[100]` na classe mais comum e a partir disto escolha os outros números para as outras menos comuns.  
 Se você não informar um valor o mod considerará como `100`.  
+
+E em casos ainda maiores, que tal **subcategorias**?  
+O sistema de seleção de class é semelhante ao dos extras, ou seja, recursivo, se seleciona um, irá processar os filhos, assim selecionando várias em sequência, como grupos.  
+![](https://3.bp.blogspot.com/-y-P_7zlnJ6M/XNG861Aw72I/AAAAAAAAVcQ/hw7l3mmLZ1Ix7b_Zxts638Ruuo9c1CLGwCK4BGAYYCw/s1600/00.png)  
+
+Você também pode colocar características logo no nome da categoria/class, assim as características serão aplicadas logo caso a tal class ser escolhida.  
+No entanto, devido ao limite de 23 caracteres, utilizar o nome das características logo na frente nem sempre é eficiente. Portanto, você pode criar um node com nome iniciado com `!` (pode ser só um `!` ou qualquer nome, o que importa é o `!` no início) para informar que, abaixo, não é uma class, e sim nodes com características. Todas elas serão lidas e processadas.  
+![](http://2.bp.blogspot.com/-wZ1qouLIdLA/XNu2d4xVOGI/AAAAAAAAVfU/nbUBt6Mb-9o6pmkwNt4k4Q-OO9wcqLXzQCK4BGAYYCw/s1600/00.png)  
+No exemplo acima, caso o `f_class` selecionar `class1` e assim `class1a`, todas aquelas características filhas do `!characteristics` serão lidas.  
 
 **Importante:**  
 * Só é suportado uma categoria por node: `peca[class1][class2]` está **errado**.  
