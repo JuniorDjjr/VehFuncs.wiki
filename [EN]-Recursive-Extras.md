@@ -71,9 +71,7 @@ In the example above we have `f_class` that will select `unocompany` ou `unoold`
 When you process door extras, you can apply the `companydecal[unocompany]`. Note that in the example there is a 50% chance that the decal will be applied or not. If you want to force the decal to always appear if the `[unocompany]` has been selected, in `f_extras_ok` and `f_extras_dam`, let `f_extras:1_ok` and `f_extras:1_dam`, so will always select, as explained [above](#suffix-).  
 
 It's possible to create different versions/models of the car inside the same .dff, like this example:  
-![](http://2.bp.blogspot.com/-kTJSb54e2jU/Wwa3zbiwGoI/AAAAAAAASC0/j5KgaxCQ66YC6NFAVUFtCV6ZuR71jIATQCK4BGAYYCw/s1600/crossfox-fox-zmodeler-extras.jpg)
-
-You can also place characteristics in the class name, so the characteristics will be applied soon if this class is chosen.  
+![](http://2.bp.blogspot.com/-kTJSb54e2jU/Wwa3zbiwGoI/AAAAAAAASC0/j5KgaxCQ66YC6NFAVUFtCV6ZuR71jIATQCK4BGAYYCw/s1600/crossfox-fox-zmodeler-extras.jpg) 
 
 It's also possible to make a selection of several classes instead of just one.  
 ![](http://2.bp.blogspot.com/-UXF6ms1Bh2Y/WyMO_HFkpfI/AAAAAAAASQI/DcGe5G3Jsvgpych4aZ8aUq3zk1gZeailQCK4BGAYYCw/s1600/vehfuncs-multiclass.png)  
@@ -85,6 +83,15 @@ Would you like to control the chances of each class appearing? You can also use 
 In this example, the class with `normal` name will be the most common, while `construct` will have half the chances of appearing (`[50]`) compared to `normal` (`[100]`).  
 Note that the number goes from 1 to 100, but using `100` does not mean that it will appear "100% of the time". It is recommended that you use `[100]` in the most common class and from this choose the other numbers for the less common ones.
 If you don't enter a value the mod will consider it as `100`.  
+
+And in bigger cases, how about **subclasses**?  
+The class selection system is similar to the extras, that is, recursive, if one is selected, will process the children, thus selecting several in sequence, as groups.  
+![](https://3.bp.blogspot.com/-y-P_7zlnJ6M/XNG861Aw72I/AAAAAAAAVcQ/hw7l3mmLZ1Ix7b_Zxts638Ruuo9c1CLGwCK4BGAYYCw/s1600/00.png)  
+
+You can also place characteristics in the name of the class, so the characteristics will be applied soon if this class is chosen.  
+However, because of the 23-character limit, using the name in front is not always efficient. So you can create a node with a name that starts with `!` (It can be just a `!` Or any name, what matters is `!` at the beginning) to inform that below is not a class, but nodes with characteristics. All of them will be read and processed.  
+![](http://2.bp.blogspot.com/-wZ1qouLIdLA/XNu2d4xVOGI/AAAAAAAAVfU/nbUBt6Mb-9o6pmkwNt4k4Q-OO9wcqLXzQCK4BGAYYCw/s1600/00.png)  
+In the example above, if `f_class` selects `class1` and thus `class1a`, all those childs characteristics of `!characteristics` will be read.  
 
 **Important:**  
 * Only one category per node is supported.  
