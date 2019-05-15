@@ -12,8 +12,11 @@ Você pode ver este exemplo completo na página de [Extras Recursivos](https://g
 ## Como usar
 Basta aplicar o nome da função em qualquer node dentro do .dff do veículo. Não há mistério, no entanto, lembre-se que **o jogo suporta nodes com até somente 23 caracteres**.  
 É necessário que você **use underline (`_`) para separar**.  
-Por exemplo `chassis_drv=50`, o VehFuncs procurará por `_drv=`, encontrará, e trocará o ID do motorista pelo modelo de ID `50`. Nota: Não é recomendado usar `chassis` pois é um node usado por algumas funções do jogo.  
-Você pode colocar em qualquer lugar, **exceto dentro de para-choques, portas etc**. Pode também criar um dummy novo para isso se preferir. De fato, o node nem precisa ter um resto de nome, funciona em qualquer caso. Sinta-se livre.  
+Por exemplo `chassis_drv=50`, o VehFuncs procurará por `_drv=`, encontrará, e trocará o ID do motorista pelo modelo de ID `50`. Nota: Não é recomendado usar `chassis` pois é um node usado por algumas funções do jogo, foi só um exemplo.  
+Você pode colocar em qualquer lugar, **mas evite colocar dentro de para-choques, portas etc**.  
+Normalmente isto é feito criando um dummy novo para colocar o nome das características, mas não é uma regra. De fato, o node nem precisa ter um resto de nome, funciona em qualquer caso. Sinta-se livre.  
+
+Caso você também use `f_class` dos [extras recursivos](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BPT%5D-Extras-Recursivos), leia aquela página para a dica de usar o nome `!` para definir características, você pode preferir usar características daquele modo.  
 
 ## Por que dentro do .dff? Por que não arquivo separado?  
 VehFuncs funciona processando todos os nodes do veículo em busca de funções. Aplicar as características direto no nome da peça é ótimo para o desempenho do mod, além do poder de usar isso junto com o sistema de extras, como dito acima, deixando o mod muito mais dinâmico.  
