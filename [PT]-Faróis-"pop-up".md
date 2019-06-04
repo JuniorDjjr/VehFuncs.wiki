@@ -16,7 +16,7 @@ Isto é o bastante, **já irá funcionar** utilizando as configurações padrão
 Mas se você quiser configurar ao seu gosto, ele utiliza o novo padrão de configuração de animações do VehFuncs, ainda não escritas aqui, mas basta ver os exemplos:  
 
 ### Exemplos:  
-`f_popl=ax25y2z3s4` — rotacionará um ângulo de 25° no eixo X, ao mesmo tempo, moverá 2cm no eixo Y e 3cm no eixo Z. Tudo acontecerá na velocidade "4".
+`f_popl=ax30y2z3s4` — rotacionará um ângulo de 30° no eixo X, ao mesmo tempo, moverá 2cm no eixo Y e 3cm no eixo Z. Tudo acontecerá na velocidade "4".
 
 ### Dica:  
-Se você configurar o lado esquerdo, mas não o direito, os valores do lado esquerdo serão usados no direito, assim não precisando reescrever as mesmas configurações dos dois lados. Isto é, por exemplo: `f_popl=ax25s4` e `f_popr`.  
+Se você configurar o lado esquerdo, mas não o direito, os valores do lado esquerdo serão usados no direito, assim não precisando reescrever as mesmas configurações dos dois lados. Isto é, por exemplo: `f_popl=ax35s4` e `f_popr`.  
