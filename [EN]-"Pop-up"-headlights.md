@@ -16,7 +16,7 @@ This is enough, **will already work** using the default settings, which is: spee
 But if you want to configure it to your liking, it uses the new configuration pattern of VehFuncs animations, not yet written here, but just see the examples:  
 
 ### Examples:
-`f_popl=ax25y2z3s4` — will rotate an angle of 25° on the X axis, at the same time, it will move 2cm on the Y axis and 3cm on the Z axis. Everything will happen at speed "4".  
+`f_popl=ax30y2z3s4` — will rotate an angle of 30° on the X axis, at the same time, it will move 2cm on the Y axis and 3cm on the Z axis. Everything will happen at speed "4".  
 
 ### Tip:
-If you set the left side but not the right, the left side values ​​will be used in the right, so you don't need to rewrite the same settings on both sides. This is, for example: `f_popl=ax25s4` and `f_popr`.  
+If you set the left side but not the right, the left side values ​​will be used in the right, so you don't need to rewrite the same settings on both sides. This is, for example: `f_popl=ax35s4` and `f_popr`.  
