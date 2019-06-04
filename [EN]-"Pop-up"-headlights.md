@@ -2,9 +2,9 @@
 ## utility
 **_Before proceeding, be sure to read the [Introduction](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Introduction)._**  
 
-Before VehFuncs, installing cars with this type of headlight was only possible by replacing the zr350 or configuring .ini files in mods such as Vehicle Special Abilities and fastman92 limit adjuster.
-VehFuncs enables any vehicle to run this function without configuring any .ini file.
-  
+Before VehFuncs, installing cars with this type of headlight was only possible by replacing the zr350 or configuring .ini files in mods such as Vehicle Special Abilities and fastman92 limit adjuster.  
+VehFuncs enables any vehicle to run this function without configuring any .ini file.  
+
 The system is completely new, that is, you can configure the rotation and position in all 3 axis, and also speed, separately the left and right, so influencing the damage. In this way, it's possible to accurately recreate any type of headlights.  
 ![](http://4.bp.blogspot.com/-uc0dF384Svo/XPYkkGN3M5I/AAAAAAAAVl0/kmt_RS2z4wMSBoiI4rkyUMXKrBYgJ1GLACK4BGAYYCw/s1600/gta-sa-mod-vehfuncs-poplights.jpg)  
 ![](http://4.bp.blogspot.com/-kRMOe__3VAc/XPY_SuqBJQI/AAAAAAAAVmA/aHcI-q_o5GYEW5RLfn1UiXFbKbDDMnTagCK4BGAYYCw/s1600/gta-sa-mod-vehfuncs-poplights.jpg)  
