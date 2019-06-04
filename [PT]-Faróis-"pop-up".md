@@ -11,7 +11,7 @@ O sistema é completamente novo, isto é, você pode configurar a rotação e po
 
 ## Como usar
 Use `f_popl` para o farol esquerdo, e `f_popr` para o farol direito.  
-Isto é o bastante, já irá funcionar utilizando as configurações padrão, que é: velocidade 4 e rotacionar 30° no eixo X.  
+Isto é o bastante, **já irá funcionar** utilizando as configurações padrão, que é: velocidade 4 e rotacionar 30° no eixo X.  
   
 Mas se você quiser configurar ao seu gosto, ele utiliza o novo padrão de configuração de animações do VehFuncs, ainda não escritas aqui, mas basta ver os exemplos:  
 
