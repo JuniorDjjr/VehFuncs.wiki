@@ -14,11 +14,12 @@
 * [Rotacionando com pedais](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BPT%5D-Rotacionando-com-pedais)
 * [Pedaleiras de moto/bicicleta](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BPT%5D-Pedaleiras)
 * [Giroflex](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BPT%5D-Giroflex)
-* [Paintjobs em veículos terminados com dígito](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BPT%5D-Paintjobs-em-veículos-terminados-com-dígito)
+* [Faróis (pop-up)](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BPT%5D-Faróis-"pop-up")
 
 **Correções e melhorias:**
 * [Fix: Cores de materiais](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BPT%5D-Fix:-Cores-de-materiais)
 * [Fix: Veículos adaptados ao IVF](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BPT%5D-Fix:-Ve%C3%ADculos-adaptados-ao-IVF)
+* [Fix: Paintjobs em veículos terminados com dígito](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BPT%5D-Paintjobs-em-veículos-terminados-com-dígito)
 
 **Painel digital:**
 * [Velocímetro](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BPT%5D-Painel-Digital:-Veloc%C3%ADmetro)
@@ -43,11 +44,12 @@
 * [Rotating with pedals](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Rotating-with-pedals)
 * [Bike footpegs](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Footpegs)
 * [Police lights](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Police-lights)
-* [Paintjobs on digit-terminated vehicles](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Paintjobs-on-digit-terminated-vehicles)
+* [Pop-up headlights](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-"Pop-up"-headlights)
 
 **Fixes and improvements:**
 * [Fix: Material colors](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Fix:-Material-colors)  
 * [Fix: Vehicles adapted to IVF](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Fix:-Vehicles-adapted-to-IVF)  
+* [Paintjobs on digit-terminated vehicles](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Paintjobs-on-digit-terminated-vehicles)
 
 **Digital dashboard:**
 * [Speedometer](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Digital-Dashboard:-Speedometer)  
