@@ -1,4 +1,4 @@
-# Footpegs opening on motorcycles and bicycles
+# Pedaleiras abrindo nas motos e bicicletas
 ## Utilidade
 **Antes de prosseguir não deixe de ler a [Introdução](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BPT%5D-Introdu%C3%A7%C3%A3o).**  
 
