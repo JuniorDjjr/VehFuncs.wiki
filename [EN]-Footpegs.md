@@ -20,4 +20,4 @@ Previously the configuration was different, but in the new versions still work, 
 Remember that [the game has a limit of 23 characters in the part name](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Introduction), careful not to exceed the limit.  
 
 ### Tip:
-If you set the left side but not the right, the left side values ​​will be used in the right, so you don't need to rewrite the same settings on both sides. This is, for example: `f_popl=ax35s4` and `f_popr`.  
+If you set the left side but not the right, the left side values ​​will be used in the right, so you don't need to rewrite the same settings on both sides. This is, for example: `f_fpeg1=ax-90ay-90s4` and `f_fpeg1`.  
