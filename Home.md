@@ -20,6 +20,7 @@
 * [Fix: Cores de materiais](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BPT%5D-Fix:-Cores-de-materiais)
 * [Fix: Veículos adaptados ao IVF](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BPT%5D-Fix:-Ve%C3%ADculos-adaptados-ao-IVF)
 * [Fix: Paintjobs em veículos terminados com dígito](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BPT%5D-Paintjobs-em-veículos-terminados-com-dígito)
+* [Fix: Aerofólio tuning](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BPT%5D-Corrigir-aerofólio-tuning)
 
 **Painel digital:**
 * [Velocímetro](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BPT%5D-Painel-Digital:-Veloc%C3%ADmetro)
@@ -49,7 +50,8 @@
 **Fixes and improvements:**
 * [Fix: Material colors](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Fix:-Material-colors)  
 * [Fix: Vehicles adapted to IVF](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Fix:-Vehicles-adapted-to-IVF)  
-* [Paintjobs on digit-terminated vehicles](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Paintjobs-on-digit-terminated-vehicles)
+* [Fix: Paintjobs on digit-terminated vehicles](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Paintjobs-on-digit-terminated-vehicles)
+* [Fix: Tuning spoiler](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Tuning-spoiler-fix)
 
 **Digital dashboard:**
 * [Speedometer](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Digital-Dashboard:-Speedometer)  
