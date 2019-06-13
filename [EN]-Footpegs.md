@@ -2,20 +2,22 @@
 ## Utility
 **Before proceeding, be sure to read the [Introduction](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Introduction).**  
 
-A small detail for your motorcycles or bicycles: The front pedal opens if you have a rider, as well as the rear if you have a rump. Usually you will use 4 of these parts on your motorbikes.
+A small detail for your motorcycles, bicycles or quadbikes: The front pedal opens if you have a rider, as well as the rear if you have a rump. Usually you will use 4 of these parts on your motorbikes.
 
-Watch a video: https://youtu.be/ISWwoGEgJ7o
+Watch a video (old version without animation): https://youtu.be/ISWwoGEgJ7o
 
 ## How to use
 Use `f_fpeg1` for the rider and` f_fpeg2` for the rump.
-You need to inform some angle of rotation, and may have several angles at the same time.
+This is enough, **will already work** using the default settings, which is: speed 4 and rotating 90° on the X axis.  
+
+But if you want to configure it to your liking, it uses the new configuration pattern of VehFuncs animations, not yet written here, but just see the examples:  
 
 ### Examples:  
-`f_fpeg1_ax=90` — will rotate 90° on X axis for rider.  
-`f_fpeg2_ay=-90` — will rotate -90° on Y axis for rump.  
-`f_fpeg2_ax=45_az=10` — will rotate 45° on X axis and 10° on Z axis for rump.  
+`f_fpeg1=ax-80ay-80x1s4` — will rotate an angle of -80° on the X and Y axis, at the same time, it will move 1cm on the X axis. Everything will happen at speed "4".  
 
-Remember that [the game has a limit of 23 characters in the part name](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Introduction), careful not to exceed the limit.  
-Remember that Y in game is Z in ZModeler.  
+Previously the configuration was different, but in the new versions still work, don't worry.  
 
-It's also interesting to note that it isn't necessary to use dummy.  
+Remember that [the game has a limit of 23 characters in the part name(https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Introduction), careful not to exceed the limit.  
+
+### Tip:
+If you set the left side but not the right, the left side values ​​will be used in the right, so you don't need to rewrite the same settings on both sides. This is, for example: `f_popl=ax35s4` and `f_popr`.  
