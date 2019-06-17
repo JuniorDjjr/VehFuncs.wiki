@@ -15,6 +15,7 @@
 * [Pedaleiras de moto/bicicleta](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BPT%5D-Pedaleiras)
 * [Giroflex](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BPT%5D-Giroflex)
 * [Faróis (pop-up)](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BPT%5D-Faróis-"pop-up")
+* [Animação por condição](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BPT%5D-Animação-por-condição)
 
 **Correções e melhorias:**
 * [Fix: Cores de materiais](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BPT%5D-Fix:-Cores-de-materiais)
@@ -46,6 +47,7 @@
 * [Bike footpegs](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Footpegs)
 * [Police lights](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Police-lights)
 * [Pop-up headlights](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-"Pop-up"-headlights)
+* [Animation by condition](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Animation-by-condition)
 
 **Fixes and improvements:**
 * [Fix: Material colors](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Fix:-Material-colors)  
