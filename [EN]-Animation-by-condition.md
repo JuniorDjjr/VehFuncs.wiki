@@ -17,7 +17,7 @@ Then set the mode number, and sub-mode letter, according to the list:
 * 1: **Engine off.** The animation will play when the engine turns off (see, turn off, not turn on!).
 * * a: **Default.**
 * * b: **Engine off / alarm on.** This sub-mode is thought of folding rear-view mirrors. Use this mode so that in the future the player can choose between engine off and alarm on, because alarm would be more realistic but harder to see, then we will leave this decision to the player.
-* 2: **Occupant.** There is an occupant sitting on the seat. Similar to [https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Footpegs](f_fpeg).
+* 2: **Occupant.** There is an occupant sitting on the seat. Similar to [f_fpeg](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Footpegs).
 * * a: **Driver.**
 * * b: **Front passenger.**
 * * c: **Back passenger 1.** _(I don't remember the side)_
