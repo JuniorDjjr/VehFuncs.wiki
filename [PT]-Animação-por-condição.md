@@ -17,7 +17,7 @@ Em seguida, defina o número do modo, e letra do sub-modo, conforme a lista:
 * 1: **Motor desligado.** A animação será reproduzida quando o motor desligar (perceba, desligar, não ligar!).
 * * a: **Padrão.**
 * * b: **Motor desligado / alarme ligado.** Este sub-modo é pensado em retrovisores dobráveis. Use este modo para que, no futuro, o jogador possa escolher entre motor desligado e alarme ligado, pois alarme seria mais realista, mas mais difícil de ver, então vamos deixar esta decisão para o jogador.
-* 2: **Ocupante.** Há um ocupante sentado num banco. Semelhante ao [https://github.com/JuniorDjjr/VehFuncs/wiki/%5BPT%5D-Pedaleiras](f_fpeg).
+* 2: **Ocupante.** Há um ocupante sentado num banco. Semelhante ao [f_fpeg](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BPT%5D-Pedaleiras).
 * * a: **Motorista.**
 * * b: **Passageiro da frente.**
 * * c: **Passageiro atrás 1.** _(não lembro o lado)_
