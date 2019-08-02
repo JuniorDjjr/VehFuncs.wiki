@@ -7,7 +7,7 @@ A diferença deste para os outros mods atuais, **é que este não precisa de dum
 
 ## Como usar
 Use `f_steer`, o modelo irá rotacionar no eixo Y (Z no ZModeler).  
-Por padrão rotacionará no máximo 100°, que é o quanto o CJ rotaciona na animação original do GTA SA. Você também pode definir o ângulo digitando por exemplo `f_steer180` para 180 graus.
+Por padrão rotacionará 100°, que é o quanto o CJ rotaciona na animação original do GTA SA. Você também pode definir o ângulo digitando por exemplo `f_steer180` para 180 graus.
 
 ### Exemplos:  
 `f_steer` — rotacionará 100°. Padrão da animação original do jogo.  
