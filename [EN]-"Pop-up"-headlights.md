@@ -1,5 +1,5 @@
 # Headlamps opening, like ZR-350 (RX-7)
-## utility
+## Utility
 **_Before proceeding, be sure to read the [Introduction](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Introduction)._**  
 
 Before VehFuncs, installing cars with this type of headlight was only possible by replacing the zr350 or configuring .ini files in mods such as Vehicle Special Abilities and fastman92 limit adjuster.  
