@@ -13,5 +13,8 @@ Por padrão rotacionará no máximo 100°, que é o quanto o CJ rotaciona na ani
 `f_steer` — rotacionará 100°. Padrão da animação original do jogo.  
 `f_steer180` — rotacionará 180°.  
 
+### Aviso:  
+Cada carro suporta somente 1 volante. Será usado sempre o último encontrado, tenha isto em mente caso você esteja colocando um volante pelo Tuning Mod.  
+
 ### Dica:  
 Em breve VehFuncs terá um arquivo .ini para o jogador forçar o ângulo, assim se adaptando para a animação que ele atualmente usa.  
