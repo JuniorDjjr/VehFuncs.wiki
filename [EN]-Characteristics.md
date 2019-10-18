@@ -38,9 +38,8 @@ Using scripts or configuration files for vehicles is bad in many ways, both for 
 
 ### _pj=ID
 **Description:** Paintjob / Remap.  
-**Parameters:** Paintjob /remap ID (from "1").  
-**Example:** Use `_pj=1` in an Elegy will apply the remap of the file "elegy1.txd". Originally the game supports 5 paintjobs. If in the future there are mods that increase this limit, you can apply up to 9 (if this happens, I can increase it to 99).  
-**Note:** When applying a paintjob, it will also apply white (1) in primary color.
+**Parameters:** Paintjob /remap ID (from "1"). Use a `c` after the ID to make it not change the vehicle color to white.  
+**Example:** Use `_pj=1` in an Elegy will apply the remap of the file "elegy1.txd". Originally the game supports 5 paintjobs. If in the future there are mods that increase this limit, you can apply up to 9 (if this happens, I can increase it to 99). `_pj=0-2c` will apply paintjob 0, 1 or 2, and will preserve vehicle color.  
 
 ### _drt=MIN-MAX
 **Description:** Dirt (dirt level).  
