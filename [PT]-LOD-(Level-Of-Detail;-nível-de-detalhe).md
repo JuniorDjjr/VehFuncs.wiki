@@ -8,4 +8,6 @@ Por exemplo, `interior<1` fará o node do interior só ser renderizado quando es
 `interior<5` ele será renderizado até uma boa distância.  
 Assim você pode usar `>5` no modelo de baixa definição, por exemplo `interiorLOD>5`, para assim, quando o carro estiver um pouco longe, o interior normal sumir e o modelo de baixa definição ser renderizado no lugar dele.  
 
+A configuração de distância de visão do menu muda os resultados.  
+
 _(isto é um rascunho)_
