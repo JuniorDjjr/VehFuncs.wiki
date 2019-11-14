@@ -15,7 +15,7 @@ It is not possible yet to use < and > at same time in same node.
 To give you a sense of the distance of each value (based on the maximum draw distance set in the graphics menu):  
 ![](http://1.bp.blogspot.com/-2mICVtLxrys/Xc0bjIoJcZI/AAAAAAAAW5k/WoHAzeae_ZAZk46t6CWbtzNn2KPrbqeCwCK4BGAYYCw/s1600/gta-sa-vehfuncs-lod-system.jpg)
 
-**Good practices examples for hiding details (if you are lazy to create new models for different levels of detail):**  
+**Good practices tips for hiding details (if you are lazy to create new models for different levels of detail):**  
 1. Minor details: dashboard icons and buttons; very small interior props as cigarette or a pen; hidden engine wires etc.  
 2. Minor details: speedometer needle; other minor engine details; small interior props and details such as car key etc.  
 3. Small details: pedals; gearshift; some small interior props such as soda can; other small engine details etc.  
