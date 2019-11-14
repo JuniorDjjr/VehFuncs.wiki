@@ -12,4 +12,7 @@ The menu draw distance changes the result.
 
 It is not possible yet to use < and > at same time in same node.  
 
+To give you a sense of the distance of each value (based on the maximum draw distance set in the graphics menu):  
+![](http://1.bp.blogspot.com/-2mICVtLxrys/Xc0bjIoJcZI/AAAAAAAAW5k/WoHAzeae_ZAZk46t6CWbtzNn2KPrbqeCwCK4BGAYYCw/s1600/gta-sa-vehfuncs-lod-system.jpg)
+
 _(this is a draft)_
