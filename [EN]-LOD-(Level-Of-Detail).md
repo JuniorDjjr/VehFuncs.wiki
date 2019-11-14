@@ -10,4 +10,6 @@ So you can use `>5` on the low definition model, for example `interiorLOD>5`, so
 
 The menu draw distance changes the result.  
 
+It is not possible yet to use < and > at same time in same node.  
+
 _(this is a draft)_
