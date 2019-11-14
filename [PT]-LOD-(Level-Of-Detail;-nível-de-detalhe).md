@@ -10,4 +10,6 @@ Assim você pode usar `>5` no modelo de baixa definição, por exemplo `interior
 
 A configuração de distância de visão do menu muda os resultados.  
 
+Ainda não é possível usar < e > ao mesmo tempo no mesmo node.  
+
 _(isto é um rascunho)_
