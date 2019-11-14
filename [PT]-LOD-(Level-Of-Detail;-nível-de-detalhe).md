@@ -27,5 +27,6 @@ Pra você ter uma noção da distância de cada valor (baseado em distância de 
 9. Detalhes altos: é quase apenas a silhueta do modelo do carro aqui. Essa distância é boa para os modelos `_vlo` vanilla (originais do jogo).
 
 **Mas lembre-se:** não faz sentido separar demais coisas muito pequenas e leves, às vezes ela ser renderizada é mais leve do que separá-la para calcular se ela será renderizada ou não. É bom separar bem, mas não exagere.  
+Os exemplos acima são didáticos, você pode querer usar somente 1, 2 ou 3 níveis, não use isto como uma regra, sinta-se livre.  
 
 _(isto é um rascunho)_
