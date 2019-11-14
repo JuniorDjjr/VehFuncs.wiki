@@ -26,6 +26,7 @@ To give you a sense of the distance of each value (based on the maximum draw dis
 8. High details: You only need the car body with wheels, lights and glasses. No details.  
 9. High details: It's almost only the car model silhouette here. This distance is good for vanilla `_vlo` models.  
 
-**But keep in mind:** It makes no sense to separate too many lightweight and very small things, sometimes rendering it is lighter than separating it to calculate whether it will render or not. It's good to separate well, but don't overdo it. The above examples are didactic, you may only want to use 1, 2 or 3 levels, don't use it like a rule, feel free.  
+**But keep in mind:** It makes no sense to separate too many lightweight and very small things, sometimes rendering it is lighter than separating it to calculate whether it will render or not. It's good to separate well, but don't overdo it.  
+The above examples are didactic, you may only want to use 1, 2 or 3 levels, don't use it like a rule, feel free.  
 
 _(this is a draft)_
