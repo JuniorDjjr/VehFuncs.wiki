@@ -12,4 +12,7 @@ A configuração de distância de visão do menu muda os resultados.
 
 Ainda não é possível usar < e > ao mesmo tempo no mesmo node.  
 
+Pra você ter uma noção da distância de cada valor (baseado em distância de visão máxima configurada no menu de gráficos):  
+![](http://1.bp.blogspot.com/-2mICVtLxrys/Xc0bjIoJcZI/AAAAAAAAW5k/WoHAzeae_ZAZk46t6CWbtzNn2KPrbqeCwCK4BGAYYCw/s1600/gta-sa-vehfuncs-lod-system.jpg)
+
 _(isto é um rascunho)_
