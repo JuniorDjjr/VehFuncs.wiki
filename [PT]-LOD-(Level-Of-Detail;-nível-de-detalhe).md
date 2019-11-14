@@ -15,7 +15,7 @@ Ainda não é possível usar < e > ao mesmo tempo no mesmo node.
 Pra você ter uma noção da distância de cada valor (baseado em distância de visão máxima configurada no menu de gráficos):  
 ![](http://1.bp.blogspot.com/-2mICVtLxrys/Xc0bjIoJcZI/AAAAAAAAW5k/WoHAzeae_ZAZk46t6CWbtzNn2KPrbqeCwCK4BGAYYCw/s1600/gta-sa-vehfuncs-lod-system.jpg)
 
-**Exemplos de boas práticas para esconder detalhes (se você tiver preguiça de criar novos modelos para diferentes níveis de detalhe):**
+**Dicas para boas práticas para esconder detalhes (se você tiver preguiça de criar novos modelos para diferentes níveis de detalhe):**
 1. Detalhes mínimos: ícones e botões do painel; props de interiores muito pequenos como cigarro ou caneta; fios escondidos no motor etc.
 2. Detalhes mínimos: ponteiro do velocímetro; outros detalhes menores do motor; pequenos props e detalhes internos, como chave do carro etc.
 3. Pequenos detalhes: pedais; câmbio de marchas; alguns pequenos props internos, como uma lata de refrigerante; outros detalhes pequenos do motor etc.
