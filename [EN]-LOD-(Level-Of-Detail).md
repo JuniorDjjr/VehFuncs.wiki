@@ -20,7 +20,7 @@ To give you a sense of the distance of each value (based on the maximum draw dis
 2. Minor details: speedometer needle; other minor engine details; small interior props and details such as car key etc.  
 3. Small details: pedals; gearshift; some small interior props such as soda can; other small engine details etc.  
 4. Small details: other interior details, such as props as magazines, fast food boxes; some minor external details, such as car logo and name, suspension etc.  
-5. Medium details: all interior details; some other external details such as exhaust, antennas, headlight deep details etc.  
+5. Medium details: all interior details such as steering wheel; some other external details such as exhaust, antennas, headlight deep details etc.  
 6. Medium details: almost all interior and engine details can be hidden, and other medium external details such as small spoilers.  
 7. High details: Maybe you can fully hide all car interior and engine (but don't keep a hole there).  
 8. High details: You only need the car body with wheels, lights and glasses. No details.  
