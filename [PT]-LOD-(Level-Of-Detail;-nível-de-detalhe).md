@@ -15,4 +15,17 @@ Ainda não é possível usar < e > ao mesmo tempo no mesmo node.
 Pra você ter uma noção da distância de cada valor (baseado em distância de visão máxima configurada no menu de gráficos):  
 ![](http://1.bp.blogspot.com/-2mICVtLxrys/Xc0bjIoJcZI/AAAAAAAAW5k/WoHAzeae_ZAZk46t6CWbtzNn2KPrbqeCwCK4BGAYYCw/s1600/gta-sa-vehfuncs-lod-system.jpg)
 
+**Exemplos de boas práticas para esconder detalhes (se você tiver preguiça de criar novos modelos para diferentes níveis de detalhe):**
+1. Detalhes mínimos: ícones e botões do painel; props de interiores muito pequenos como charuto ou caneta; fios escondidos no motor etc.
+2. Detalhes mínimos: ponteiro do velocímetro; outros detalhes menores do motor; pequenos props e detalhes internos, como chave do carro etc.
+3. Pequenos detalhes: pedais; câmbio de marchas; alguns pequenos props internos, como uma lata de refrigerante; outros detalhes pequenos do motor etc.
+4. Pequenos detalhes: outros detalhes do interior, por exemplo props como revistas e caixas de fast food; alguns detalhes externos menores, como logotipo e nome do carro, suspensão etc.
+5. Detalhes médios: todos os detalhes do interior, como volante; alguns outros detalhes externos, como escapamento, antenas, detalhes de profundidade do farol etc.
+6. Detalhes médios: quase todos os detalhes internos e do motor podem ser escondidos, e outros detalhes externos médios, como pequenos spoilers.
+7. Detalhes altos: talvez você possa ocultar completamente todo o interior e o motor do carro (mas não deixe um buraco lá).
+8. Detalhes altos: você só precisa da carroçaria com rodas, luzes e vidros. Sem detalhes.
+9. Detalhes altos: é quase apenas a silhueta do modelo do carro aqui. Essa distância é boa para os modelos `_vlo` vanilla (originais do jogo).
+
+**Mas lembre-se:** não faz sentido separar demais coisas muito pequenas e leves, às vezes ela ser renderizada é mais leve do que separá-la para calcular se ela será renderizada ou não. É bom separar bem, mas não exagere.  
+
 _(isto é um rascunho)_
