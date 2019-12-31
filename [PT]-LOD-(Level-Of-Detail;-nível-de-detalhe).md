@@ -10,7 +10,7 @@ Assim você pode usar `>5` no modelo de baixa definição, por exemplo `interior
 
 Mas o que você provavelmente mais usará é o `>9`. Usar 9 não é uma distância, é um bônus que fará seguir o `_vlo` original do jogo.  
 Isto é, `>9` fará a peça aparecer somente caso o `_vlo` apareça, e `<9` fará a peça aparecer só caso o `_vlo` não esteja aparecendo.  
-Com isto, nós podemos fazer o extra da Picador aparecer corretamente no LOD (`_vlo`).  
+Com isto, nós podemos fazer o extra da Picador aparecer corretamente no LOD (`_vlo`). Basta adicioná-lo com o extra, e você finalmente terá extras variando no GTA SA.  
 ![](https://3.bp.blogspot.com/-cU75l5_dUtk/XgqexsqETxI/AAAAAAAAXPo/ozC7PzwcJA0eUASUa7Zai2bp49NwOqz4ACK4BGAYYCw/s1600/gta-sa-mod-picador-fix.jpg)  
 
 A configuração de distância de visão do menu muda os resultados.  
@@ -21,6 +21,7 @@ Pra você ter uma noção da distância de cada valor (baseado em distância de 
 ![](http://1.bp.blogspot.com/-2mICVtLxrys/Xc0bjIoJcZI/AAAAAAAAW5k/WoHAzeae_ZAZk46t6CWbtzNn2KPrbqeCwCK4BGAYYCw/s1600/gta-sa-vehfuncs-lod-system.jpg)
 
 **Dicas para boas práticas para esconder detalhes (se você tiver preguiça de criar novos modelos para diferentes níveis de detalhe):**
+0. Caso você usar `>0`, a peça simplesmente será sempre visível, desde que o veículo esteja visível.
 1. Detalhes mínimos: ícones e botões do painel; props de interiores muito pequenos como cigarro ou caneta; fios escondidos no motor etc.
 2. Detalhes mínimos: ponteiro do velocímetro; outros detalhes menores do motor; pequenos props e detalhes internos, como chave do carro etc.
 3. Pequenos detalhes: pedais; câmbio de marchas; alguns pequenos props internos, como uma lata de refrigerante; outros detalhes pequenos do motor etc.
@@ -28,8 +29,8 @@ Pra você ter uma noção da distância de cada valor (baseado em distância de 
 5. Detalhes médios: todos os detalhes do interior, como volante; alguns outros detalhes externos, como escapamento, antenas, detalhes de profundidade do farol etc.
 6. Detalhes médios: quase todos os detalhes internos e do motor podem ser escondidos, e outros detalhes externos médios, como pequenos spoilers.
 7. Detalhes altos: talvez você possa ocultar completamente todo o interior e o motor do carro (mas não deixe um buraco lá).
-8. Detalhes altos: você só precisa da carroçaria com rodas, luzes e vidros. Sem detalhes.
-9. Detalhes altos: é quase apenas a silhueta do modelo do carro aqui. Essa distância é boa para os modelos `_vlo` vanilla (originais do jogo).
+8. Detalhes altos: você só precisa da carroçaria com rodas, luzes e vidros. 
+9. **Bônus: usar 9 não é uma distância, mas sim uma indicação para seguir o `_vlo` original do jogo.** Isto é, `>9` fará a peça aparecer somente caso o `_vlo` apareça, e `<9` fará a peça aparecer só caso o `_vlo` não esteja aparecendo.  
 
 **Mas lembre-se:** não faz sentido separar demais coisas muito pequenas e leves, às vezes ela ser renderizada é mais leve do que separá-la para calcular se ela será renderizada ou não. É bom separar bem, mas não exagere.  
 Os exemplos acima são didáticos, você pode querer usar somente 1, 2 ou 3 níveis, não use isto como uma regra, sinta-se livre.  
