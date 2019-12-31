@@ -8,6 +8,11 @@ Por exemplo, `interior<1` fará o node do interior só ser renderizado quando es
 `interior<5` ele será renderizado até uma boa distância.  
 Assim você pode usar `>5` no modelo de baixa definição, por exemplo `interiorLOD>5`, para assim, quando o carro estiver um pouco longe, o interior normal (`interior<5`) vai sumir e o modelo de baixa definição `(interiorLOD>5)` será renderizado no lugar dele.  
 
+Mas o que você provavelmente mais usará é o `>9`. Usar 9 não é uma distância, é um bônus que fará seguir o `_vlo` original do jogo.  
+Isto é, `>9` fará a peça aparecer somente caso o `_vlo` apareça, e `<9` fará a peça aparecer só caso o `_vlo` não esteja aparecendo.  
+Com isto, nós podemos fazer o extra da Picador aparecer corretamente no LOD (`_vlo`).  
+![](https://3.bp.blogspot.com/-cU75l5_dUtk/XgqexsqETxI/AAAAAAAAXPo/ozC7PzwcJA0eUASUa7Zai2bp49NwOqz4ACK4BGAYYCw/s1600/gta-sa-mod-picador-fix.jpg)  
+
 A configuração de distância de visão do menu muda os resultados.  
 
 Ainda não é possível usar < e > ao mesmo tempo no mesmo node.  
