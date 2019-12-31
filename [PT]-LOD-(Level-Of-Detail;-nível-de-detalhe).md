@@ -18,7 +18,7 @@ A configuração de distância de visão do menu muda os resultados.
 Ainda não é possível usar < e > ao mesmo tempo no mesmo node.  
 
 Pra você ter uma noção da distância de cada valor (baseado em distância de visão máxima configurada no menu de gráficos):  
-![](http://1.bp.blogspot.com/-2mICVtLxrys/Xc0bjIoJcZI/AAAAAAAAW5k/WoHAzeae_ZAZk46t6CWbtzNn2KPrbqeCwCK4BGAYYCw/s1600/gta-sa-vehfuncs-lod-system.jpg)
+![](https://4.bp.blogspot.com/-v1W6XU6I3T4/XgqfxFdTkHI/AAAAAAAAXP4/p44TzlI3nYQLFSSQb31KLp4ZtAyXp1RvACK4BGAYYCw/s1600/gta-sa-vehfuncs-lod-system.jpg)
 
 **Dicas para boas práticas para esconder detalhes (se você tiver preguiça de criar novos modelos para diferentes níveis de detalhe):**
 0. Caso você usar `>0`, a peça simplesmente será sempre visível, desde que o veículo esteja visível.
