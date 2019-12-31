@@ -11,7 +11,7 @@ So you can use `>5` on the low definition model, for example `interiorLOD>5`, so
 But what you'll probably use most is `>9`. Using 9 is not a distance, it is a bonus that will make it follow the original `_vlo` of the game.  
 That is, `>9` will make the part appear only if `_vlo` appears, and `<9` will make the part appear only if `_vlo` is not appearing.  
 With this we can make the Picador extra appear correctly in LOD (`_vlo`). Just add it with the extras, and you will finally have varying LODs in GTA SA.  
-![](https://3.bp.blogspot.com/-cU75l5_dUtk/XgqexsqETxI/AAAAAAAAXPo/ozC7PzwcJA0eUASUa7Zai2bp49NwOqz4ACK4BGAYYCw/s1600/gta-sa-mod-picador-fix.jpg)  
+![](https://4.bp.blogspot.com/-xbxtfRXW3mg/XgqlgVGGoFI/AAAAAAAAXQE/xQyyl_oxvD0iekXvTdmzm7_bYZo9rfzoACK4BGAYYCw/s1600/gta-sa-mod-picador-fix.jpg)  
 
 The menu draw distance changes the result.  
 
