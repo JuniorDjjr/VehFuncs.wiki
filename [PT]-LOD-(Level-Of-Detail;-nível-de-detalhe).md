@@ -10,8 +10,8 @@ Assim você pode usar `>5` no modelo de baixa definição, por exemplo `interior
 
 Mas o que você provavelmente mais usará é o `>9`. Usar 9 não é uma distância, é um bônus que fará seguir o `_vlo` original do jogo.  
 Isto é, `>9` fará a peça aparecer somente caso o `_vlo` apareça, e `<9` fará a peça aparecer só caso o `_vlo` não esteja aparecendo.  
-Com isto, nós podemos fazer o extra da Picador aparecer corretamente no LOD (`_vlo`). Basta adicioná-lo com o extra, e você finalmente terá extras variando no GTA SA.  
-![](https://3.bp.blogspot.com/-cU75l5_dUtk/XgqexsqETxI/AAAAAAAAXPo/ozC7PzwcJA0eUASUa7Zai2bp49NwOqz4ACK4BGAYYCw/s1600/gta-sa-mod-picador-fix.jpg)  
+Com isto, nós podemos fazer o extra da Picador aparecer corretamente no LOD (`_vlo`). Basta adicioná-lo com o extra, e você finalmente terá LODs variando no GTA SA.  
+![](https://4.bp.blogspot.com/-xbxtfRXW3mg/XgqlgVGGoFI/AAAAAAAAXQE/xQyyl_oxvD0iekXvTdmzm7_bYZo9rfzoACK4BGAYYCw/s1600/gta-sa-mod-picador-fix.jpg)  
 
 A configuração de distância de visão do menu muda os resultados.  
 
@@ -34,5 +34,3 @@ Pra você ter uma noção da distância de cada valor (baseado em distância de 
 
 **Mas lembre-se:** não faz sentido separar demais coisas muito pequenas e leves, às vezes ela ser renderizada é mais leve do que separá-la para calcular se ela será renderizada ou não. É bom separar bem, mas não exagere.  
 Os exemplos acima são didáticos, você pode querer usar somente 1, 2 ou 3 níveis, não use isto como uma regra, sinta-se livre.  
-
-_(isto é um rascunho)_
