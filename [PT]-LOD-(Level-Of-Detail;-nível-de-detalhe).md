@@ -21,7 +21,7 @@ Pra você ter uma noção da distância de cada valor (baseado em distância de 
 ![](https://4.bp.blogspot.com/-v1W6XU6I3T4/XgqfxFdTkHI/AAAAAAAAXP4/p44TzlI3nYQLFSSQb31KLp4ZtAyXp1RvACK4BGAYYCw/s1600/gta-sa-vehfuncs-lod-system.jpg)
 
 **Dicas para boas práticas para esconder detalhes (se você tiver preguiça de criar novos modelos para diferentes níveis de detalhe):**
-0. Caso você usar `>0`, a peça simplesmente será sempre visível, desde que o veículo esteja visível.
+0 = Caso você usar `>0`, a peça simplesmente será sempre visível, desde que o veículo esteja visível.
 1. Detalhes mínimos: ícones e botões do painel; props de interiores muito pequenos como cigarro ou caneta; fios escondidos no motor etc.
 2. Detalhes mínimos: ponteiro do velocímetro; outros detalhes menores do motor; pequenos props e detalhes internos, como chave do carro etc.
 3. Pequenos detalhes: pedais; câmbio de marchas; alguns pequenos props internos, como uma lata de refrigerante; outros detalhes pequenos do motor etc.
