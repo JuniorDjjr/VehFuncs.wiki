@@ -21,6 +21,7 @@ To give you a sense of the distance of each value (based on the maximum draw dis
 ![](https://4.bp.blogspot.com/-v1W6XU6I3T4/XgqfxFdTkHI/AAAAAAAAXP4/p44TzlI3nYQLFSSQb31KLp4ZtAyXp1RvACK4BGAYYCw/s1600/gta-sa-vehfuncs-lod-system.jpg)
 
 **Good practices tips for hiding details (if you are lazy to create new models for different levels of detail):**  
+0 = If you use `>0`, the part will simply always be visible as long as the vehicle is visible.  
 1. Minor details: dashboard icons and buttons; very small interior props as cigarette or a pen; hidden engine wires etc.  
 2. Minor details: speedometer needle; other minor engine details; small interior props and details such as car key etc.  
 3. Small details: pedals; gearshift; some small interior props such as soda can; other small engine details etc.  
