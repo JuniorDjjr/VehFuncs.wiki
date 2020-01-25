@@ -120,13 +120,13 @@ Use `?` como trigger. Em seguida, use alguma destas condições:
 **Exemplos:** `?c0?c4` retorna verdadeiro caso esteja na zona rural ou deserto.  
 
 **Condição:** `z` (zona). Checa se é tal zona do mapa.  
-**Valores:** Após o `z`, coloque o nome do GXT da zona. Você encontra pesquisando por sites, ou no arquivo `info.zon`. O nome curto no final da linha é o nome que você precisa.  
+**Valores:** Após o `z`, coloque o nome do GXT da zona. Você encontra pesquisando por sites, ou no arquivo `data/info.zon`. O nome curto no final da linha é o nome que você precisa.  
 **Exemplos:** `?zGAN` retorna verdadeiro caso esteja em Ganton (proximidades da Grove Street).  
 **Nota:** Sempre que puder, prefira usar `c` ou `p` pois são um pouco mais leves.  
 
 **Condição:** `p` (população/popcycle). Checa se é tal tipo de população.  
 **Valores:** Número do ID do tipo de população. Você pode abrir o arquivo `data/popcycle.dat` e contar os tipos de população a partir do zero, ou seja, `BUSINESS` (negócios) é o `0`, `DESERT` (deserto) é o `1`, `BEACH` (praia) é o 8 etc.  
-**Exemplos:** `?p=1?p=3` retorna verdadeiro caso seja deserto (`1`) ou zona rural (`3`). `?p=8` retorna verdadeiro caso seja praia. `?p=7` retorna verdadeiro caso seja região de gangue`.  
+**Exemplos:** `?p=1?p=3` retorna verdadeiro caso seja deserto (`1`) ou zona rural (`3`). `?p=8` retorna verdadeiro caso seja praia. `?p=7` retorna verdadeiro caso seja região de gangue.  
 
 **Condição:** `rain`. Checa se está chovendo, ou prestes a chover (clima de ID 8 ou 16).  
 **Exemplos:** `?rain`, simplesmente.  
@@ -137,7 +137,7 @@ Use `?` como trigger. Em seguida, use alguma destas condições:
 
 ![](https://1.bp.blogspot.com/-I6p6gkNAG4Q/XivdM9CYYsI/AAAAAAAAXeA/PJmBPnaO56Q15nTg62jQ8AJipqIWK3O6QCK4BGAYYCw/s1600/0.png)  
 **No exemplo acima:**  
-Caso ser Los Santos (`?c1`, de "city 1"), irá adicionar a classe `ls` e sempre selecionar o filho (`:1`), que irá checar se a zona é Ganton (`?zGAN`) ou Idlewood (`?zIWD`).  
+Caso ser Los Santos (`?c1`, de "city 1"), irá adicionar a classe `ls` e sempre selecionar o filho (`:1`), que irá checar se a zona é Ganton (`?zGAN`) ou Idlewood (`?zIWD`), assim adicionará também a classe `grovest`.  
 Também irá adicionar a classe `sflv` caso seja San Fierro (`?c2`) ou Las Venturas (`?c3`).  
 E também a classe `country` caso seja zona rural (`?c0`) ou deserto (`?c4`). Juntamente, irá aplicar a característica "dirty" (`_drt=`) numa intensidade entre `7` e `9` (ou seja, deixará o veículo bem sujo).  
 Há um segundo `f_class`, agora para checar se está ou não chovendo: Será selecionado a classe `roof` caso esteja chovendo ou prestes a chover (`?rain`). Caso não, selecionará `norain`, que sempre selecionará 1 filho (`:1`) que somente irá checar se a hora do jogo é entre 7 e 19 (`?h7-19)`. Caso verdadeiro, selecionará 1 filho (`:1`), e lá, finalmente, adicionará a classe `beach` caso esteja na população (popcycle) de número 8 (`?p8`), que se trata da população de praia.  
