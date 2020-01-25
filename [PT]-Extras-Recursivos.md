@@ -61,49 +61,61 @@ Se você achou confuso, tudo bem, no fim da página há um exemplo mais fácil, 
 
 Leia mais sobre [Características](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BPT%5D-Características).  
 
-### Seleção de categoria
+### Seleção de classe (categoria)
 Certo, aprendemos a colocar extras em algum lugar do carro, mas como se comunicar entre diferentes partes do carro?  
 Afinal, por exemplo, queremos que caso uma escada aparecer no teto (`chassis`) apareça adesivo nas portas.  
 [![](http://1.bp.blogspot.com/-wePYNKLD4Wo/WkI8W2Xhh5I/AAAAAAAAQks/mA7bpKxvObMeifwf_hJF_af2quL-iHv8QCK4BGAYYCw/s600/uno-de-firma-escada.jpg)](http://1.bp.blogspot.com/-wePYNKLD4Wo/WkI8W2Xhh5I/AAAAAAAAQks/mA7bpKxvObMeifwf_hJF_af2quL-iHv8QCK4BGAYYCw/s1600/uno-de-firma-escada.jpg)  
 
 [![](http://2.bp.blogspot.com/-zMjwcu8YDD8/WkO2ZymtwsI/AAAAAAAAQk8/KDgdLsgsjNALVmTstZRZybbvJ8xFTZZIgCK4BGAYYCw/s1600/gta-sa-mod-vehfuncs-extras-hierarquia-uno.png)](http://2.bp.blogspot.com/-zMjwcu8YDD8/WkO2ZymtwsI/AAAAAAAAQk8/KDgdLsgsjNALVmTstZRZybbvJ8xFTZZIgCK4BGAYYCw/s1600/gta-sa-mod-vehfuncs-extras-hierarquia-uno.png)  
-No exemplo acima temos `f_class` que selecionará `unofirma` ou `unovelho`. Caso `unofirma` ser selecionado, será definido a categoria `[unofirma]`.  
-Ao processar os extras da porta, poderá ser aplicado o `adesivofirma[unofirma]`. Tenha a nota de que no exemplo há uma chance de 50% do adesivo ser aplicado ou não. Se você quer forçar que o adesivo sempre apareça caso a categoria `[unofirma]` tenha sido selecionada, no `f_extras_ok` e `f_extras_dam`, deixe `f_extras:1_ok` e `f_extras:1_dam`, assim sempre selecionará, como explicado [acima](#sufixo-).  
+No exemplo acima temos `f_class` que selecionará `unofirma` ou `unovelho`. Caso `unofirma` ser selecionado, será definido a classe `[unofirma]`.  
+Ao processar os extras da porta, poderá ser aplicado o `adesivofirma[unofirma]`. Tenha a nota de que no exemplo há uma chance de 50% do adesivo ser aplicado ou não. Se você quer forçar que o adesivo sempre apareça caso a classe `[unofirma]` tenha sido selecionada, no `f_extras_ok` e `f_extras_dam`, deixe `f_extras:1_ok` e `f_extras:1_dam`, assim sempre selecionará, como explicado [acima](#sufixo-).  
 
 É possível criar diferentes versões/modelos do carro dentro do mesmo .dff, como no exemplo:  
 ![](http://2.bp.blogspot.com/-kTJSb54e2jU/Wwa3zbiwGoI/AAAAAAAASC0/j5KgaxCQ66YC6NFAVUFtCV6ZuR71jIATQCK4BGAYYCw/s1600/crossfox-fox-zmodeler-extras.jpg)
 
-É também possível fazer seleção de várias categorias em vez de somente uma.  
+É também possível fazer seleção de várias classes em vez de somente uma.  
 ![](http://2.bp.blogspot.com/-UXF6ms1Bh2Y/WyMO_HFkpfI/AAAAAAAASQI/DcGe5G3Jsvgpych4aZ8aUq3zk1gZeailQCK4BGAYYCw/s1600/vehfuncs-multiclass.png)  
 Perceba que você pode usar `:` e `+` no `f_class`.  
-O `_reset` faz o que o nome diz: limpa todas as categorias antigas para selecionar somente as novas.  
+O `_reset` faz o que o nome diz: limpa todas as classes antigas para selecionar somente as novas.  
 
-Gostaria de controlar as chances de cada categoria aparecer? Você também pode, basta usar `[#]` no nome da categoria dentro do `f_class`.  
+Gostaria de controlar as chances de cada classe aparecer? Você também pode, basta usar `[#]` no nome da classe dentro do `f_class`.  
 ![](http://4.bp.blogspot.com/-R0IcrkkDYhA/XDRYMhKrKXI/AAAAAAAAUd0/zLRPf95K6OEurj7afj3vKxviPGJX5rgEwCK4BGAYYCw/s1600/vehfuncs_class_percent.png)  
 Neste exemplo, a classe com nome `normal` será a mais comum, enquanto a `construct` terá a metade das chances de aparecer (`[50]`) comparada à `normal` (`[100]`).  
 Perceba que o número vai de 1 à 100, mas utilizar `100` não quer dizer que aparecerá "100% das vezes". É recomendado que você utilize `[100]` na classe mais comum e a partir disto escolha os outros números para as outras menos comuns.  
 Se você não informar um valor o mod considerará como `100`.  
 
-E em casos ainda maiores, que tal **subcategorias**?  
+E em casos ainda maiores, que tal **subclasses**?  
 O sistema de seleção de class é semelhante ao dos extras, ou seja, recursivo, se seleciona um, irá processar os filhos, assim selecionando várias em sequência, como grupos.  
 ![](https://3.bp.blogspot.com/-y-P_7zlnJ6M/XNG861Aw72I/AAAAAAAAVcQ/hw7l3mmLZ1Ix7b_Zxts638Ruuo9c1CLGwCK4BGAYYCw/s1600/00.png)  
 
-Você também pode colocar características logo no nome da categoria/class, assim as características serão aplicadas logo caso a tal class ser escolhida.  
+Você também pode colocar características logo no nome da classe, assim as características serão aplicadas logo caso a tal class ser escolhida.  
 No entanto, devido ao limite de 23 caracteres, utilizar o nome das características logo na frente nem sempre é eficiente. Portanto, você pode criar um node com nome iniciado com `!` (pode ser só um `!` ou qualquer nome, o que importa é o `!` no início) para informar que, abaixo, não é uma class, e sim nodes com características. Todas elas serão lidas e processadas.  
 ![](http://2.bp.blogspot.com/-wZ1qouLIdLA/XNu2d4xVOGI/AAAAAAAAVfU/nbUBt6Mb-9o6pmkwNt4k4Q-OO9wcqLXzQCK4BGAYYCw/s1600/00.png)  
 No exemplo acima, caso o `f_class` selecionar `class1` e assim `class1a`, todas aquelas características filhas do `!characteristics` serão lidas.  
 
 **Importante:**  
-* Só é suportado uma categoria por node: `peca[class1][class2]` está **errado**.  
-* Os nodes são processados de cima para baixo, portanto a seleção de categoria deve ficar em cima, de preferência no topo da hierarquia do modelo.  
-* O mod considerará `_` como o final do nome da categoria, ou seja, não use `_` para o nome da categoria, use somente uma palavra. Após o `_` normalmente você usará características.  
-* É necessário que o node tenha algum nome em vez de somente o nome da categoria (aparentemente isto é um bug do ZModeler e não é necessário no 3DS Max). Por exemplo `[exemplo]` é errado; `peca[exemplo]` é certo, até mesmo `_[exemplo]` e `1[exemplo]` estão certos.  
+* Só é suportado uma classe por node: `peca[class1][class2]` está **errado**.  
+* Os nodes são processados de cima para baixo, portanto a seleção de classe deve ficar em cima, de preferência no topo da hierarquia do modelo.  
+* O mod considerará `_` como o final do nome da classe, ou seja, não use `_` para o nome da classe, use somente uma palavra. Após o `_` normalmente você usará características.  
+* É necessário que o node tenha algum nome em vez de somente o nome da classe (aparentemente isto é um bug do ZModeler e não é necessário no 3DS Max). Por exemplo `[exemplo]` é errado; `peca[exemplo]` é certo, até mesmo `_[exemplo]` e `1[exemplo]` estão certos.  
 
-**E o que acontece se termos _irmãos_ de mesma categoria?**  
-Caso exista 2 nodes _irmãos_ marcados com a mesma categoria, o funcionamento de escolha dos extras será exatamente o mesmo entre eles. No entanto, caso você definiu o [sufixo ":"](#sufixo-) como um número maior do que o total de _irmãos_, primeiramente será selecionado entre os _irmãos_ da mesma categoria, e em seguida selecionará normalmente os nodes que sobrou que não tenham categoria (bem conveniente, não?).
+**E o que acontece se termos _irmãos_ de mesma classe?**  
+Caso exista 2 nodes _irmãos_ marcados com a mesma classe, o funcionamento de escolha dos extras será exatamente o mesmo entre eles. No entanto, caso você definiu o [sufixo ":"](#sufixo-) como um número maior do que o total de _irmãos_, primeiramente será selecionado entre os _irmãos_ da mesma classe, e em seguida selecionará normalmente os nodes que sobrou que não tenham classe (bem conveniente, não?).
 
 **Veja um último exemplo semelhante ao que vimos antes. Dentro do ZModeler:**  
 [![](http://2.bp.blogspot.com/-xjz78PHXWek/Wk0lPCKS-kI/AAAAAAAAQrY/GpEpKv5Pot8ProefgBmQsMnNC5pRNQ1kQCK4BGAYYCw/s1600/vehfuncs-zmodeler-extras.png)](http://2.bp.blogspot.com/-xjz78PHXWek/Wk0lPCKS-kI/AAAAAAAAQrY/GpEpKv5Pot8ProefgBmQsMnNC5pRNQ1kQCK4BGAYYCw/s1600/vehfuncs-zmodeler-extras.png)  
+
+### Condições
+Possibilita que tal classe seja selecionada sob diferentes condições, por exemplo, a região (se é LS, SF, LV, zona rural ou deserto), zona específica (algum local específico do mapa, por exemplo Grove Street, Idlewood), clima (por exemplo se está chovendo), tipo de população (por exemplo se é praia), hora (se é noite ou dia) etc.  
+
+![](https://1.bp.blogspot.com/-I6p6gkNAG4Q/XivdM9CYYsI/AAAAAAAAXeA/PJmBPnaO56Q15nTg62jQ8AJipqIWK3O6QCK4BGAYYCw/s1600/0.png)  
+**No exemplo acima:**  
+Caso ser Los Santos (`?c1`, de "city 1"), irá adicionar a classe `ls` e sempre selecionar o filho (`:1`), que irá checar se a zona é Ganton (`?zGAN`) ou Idlewood (`?zIWD`).  
+Também irá adicionar a classe `sflv` caso seja San Fierro (`?c2`) ou Las Venturas (`?c3`).  
+E também a classe `country` caso seja zona rural (`?c0`) ou deserto (`?c4). Juntamente, irá aplicar a característica "dirty" (`_drt=`) numa intensidade entre `7` e `9` (ou seja, deixará o veículo bem sujo).  
+Há um segundo `f_class`, agora para checar se está ou não chovendo: Será selecionado a classe `roof` caso esteja chovendo ou prestes a chover (`?rain`). Caso não, selecionará `norain`, que sempre selecionará 1 filho (`:1`) que somente irá checar se a hora do jogo é entre 7 e 19 (`?h7-19)`. Caso verdadeiro, selecionará 1 filho (`:1`), e lá, finalmente, adicionará a classe `beach` caso esteja na população (popcycle) de número 8 (`?p8`), que se trata da população de praia.  
+Se você já entendeu como as seleções de variações extras funcionam (explicados aqui nesta página), você já vai entender o resto.  
+
 
 ## Exemplos
 ### Trator + Carreta
