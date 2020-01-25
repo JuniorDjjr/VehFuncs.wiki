@@ -108,16 +108,42 @@ Caso exista 2 nodes _irmãos_ marcados com a mesma classe, o funcionamento de es
 ### Condições
 Possibilita que tal classe seja selecionada sob diferentes condições, por exemplo, a região (se é LS, SF, LV, zona rural ou deserto), zona específica (algum local específico do mapa, por exemplo Grove Street, Idlewood), clima (por exemplo se está chovendo), tipo de população (por exemplo se é praia), hora (se é noite ou dia) etc.  
 
+Só funciona durante a seleção de classe (`f_class`).  
+Você pode usar várias condições ao mesmo tempo.  
+Retornará verdadeiro caso ALGUMA das condições sejam verdadeiras. Se você quer que retorne caso todas sejam verdadeiras ao mesmo tempo, prefira fazer uma condição "pai" para checar alguma coisa, e um filho para checar outra, assim, use o nome da classe somente no filho (assim o mod irá selecionar o nome da classe somente caso o filho ser selecionado, e para ele ser selecionado, antes precisa selecionar o pai, deu pra entender, né?).  
+
+Use `?` como trigger. Em seguida, use alguma destas condições:  
+  
+**Condição:** `c` (city). Checa se é tal cidade ou região.  
+**Valores:** `0` = Zona rural (e fora do mapa); `1` = Los Santos; `2` = San Fierro; `3` = Las Venturas; `4` = Deserto.  
+**Exemplos:** `?c0?c4` retorna verdadeiro caso esteja na zona rural ou deserto.  
+
+**Condição:** `z` (zona). Checa se é tal zona do mapa.  
+**Valores:** Após o `z`, coloque o nome do GXT da zona. Você encontra pesquisando por sites, ou no arquivo `info.zon`. O nome curto no final da linha é o nome que você precisa.  
+**Exemplos:** `?zGAN` retorna verdadeiro caso esteja em Ganton (proximidades da Grove Street).  
+**Nota:** Sempre que puder, prefira usar `c` ou `p` pois são um pouco mais leves.  
+
+**Condição:** `p` (população/popcycle). Checa se é tal tipo de população.  
+**Valores:** Número do ID do tipo de população. Você pode abrir o arquivo `data/popcycle.dat` e contar os tipos de população a partir do zero, ou seja, `BUSINESS` (negócios) é o `0`, `DESERT` (deserto) é o `1`, `BEACH` (praia) é o 8 etc.  
+**Exemplos:** `?p=1?p=3` retorna verdadeiro caso seja deserto (`1`) ou zona rural (`3`). `?p=8` retorna verdadeiro caso seja praia. `?p=7` retorna verdadeiro caso seja região de gangue`.  
+
+**Condição:** `rain`. Checa se está chovendo, ou prestes a chover (clima de ID 8 ou 16).  
+**Exemplos:** `?rain`, simplesmente.  
+
+**Condição:** `h`. Checa se está dentro de um intervalo de horas.  
+**Valores:** Use um número para a hora mínima, um traço, e em seguida o número da hora máxima.  
+**Exemplos:** `?h6-18` retorna verdadeiro caso seja entre 6 e 18 horas.  
+
 ![](https://1.bp.blogspot.com/-I6p6gkNAG4Q/XivdM9CYYsI/AAAAAAAAXeA/PJmBPnaO56Q15nTg62jQ8AJipqIWK3O6QCK4BGAYYCw/s1600/0.png)  
 **No exemplo acima:**  
 Caso ser Los Santos (`?c1`, de "city 1"), irá adicionar a classe `ls` e sempre selecionar o filho (`:1`), que irá checar se a zona é Ganton (`?zGAN`) ou Idlewood (`?zIWD`).  
 Também irá adicionar a classe `sflv` caso seja San Fierro (`?c2`) ou Las Venturas (`?c3`).  
-E também a classe `country` caso seja zona rural (`?c0`) ou deserto (`?c4). Juntamente, irá aplicar a característica "dirty" (`_drt=`) numa intensidade entre `7` e `9` (ou seja, deixará o veículo bem sujo).  
+E também a classe `country` caso seja zona rural (`?c0`) ou deserto (`?c4`). Juntamente, irá aplicar a característica "dirty" (`_drt=`) numa intensidade entre `7` e `9` (ou seja, deixará o veículo bem sujo).  
 Há um segundo `f_class`, agora para checar se está ou não chovendo: Será selecionado a classe `roof` caso esteja chovendo ou prestes a chover (`?rain`). Caso não, selecionará `norain`, que sempre selecionará 1 filho (`:1`) que somente irá checar se a hora do jogo é entre 7 e 19 (`?h7-19)`. Caso verdadeiro, selecionará 1 filho (`:1`), e lá, finalmente, adicionará a classe `beach` caso esteja na população (popcycle) de número 8 (`?p8`), que se trata da população de praia.  
 Se você já entendeu como as seleções de variações extras funcionam (explicados aqui nesta página), você já vai entender o resto.  
 
 
-## Exemplos
+## Exemplos de veículos
 ### Trator + Carreta
 Utiliza o sistema de extras. Na carreta é um ótimo exemplo de `:1+`.  
 [Download](http://www.mixmods.com.br/2018/01/trator-valtra-685-carreta-sa-style.html)  
