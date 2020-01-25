@@ -105,6 +105,45 @@ If there are 2 nodes _brothers_ marked with the same class, the operation of cho
 **See a last example similar to what we saw before. Inside ZModeler:**  
 [![](http://2.bp.blogspot.com/-4hAmx5WChiQ/Wk0nMUEZ3yI/AAAAAAAAQrk/khiixHzmCTI_6_zobYpX7MLM7fuE6H6IwCK4BGAYYCw/s1600/vehfuncs-zmodeler-extras-en.png)](http://2.bp.blogspot.com/-4hAmx5WChiQ/Wk0nMUEZ3yI/AAAAAAAAQrk/khiixHzmCTI_6_zobYpX7MLM7fuE6H6IwCK4BGAYYCw/s1600/vehfuncs-zmodeler-extras-en.png)  
 
+
+### Conditions
+It allows such a class to be selected under different conditions, for example, the region (whether it is LS, SF, LV, countryside or desert), specific zone (some specific location on the map, for example Grove Street, Idlewood), weather (for example if it is raining), type of population (for example if it is a beach), time (if it is night or day) etc.  
+
+Only works during class selection (`f_class`).  
+You can use multiple conditions at the same time.  
+It will return true if ANY of the conditions are true. If you want it to return if all are true at the same time, prefer to make a "parent" condition to check something, and a child to check another, so use the class name only on the child (so the mod will select the name of the class only if the child is selected, and for it to be selected, before it needs to select the parent, you understand, right?).  
+
+Use `?` as trigger. so, use some of these conditions:  
+  
+**Condition:** `c` (city). Check whether it is such a city or region.  
+**Values:** `0` = Rural area (and off the map); `1` = Los Santos; `2` = San Fierro; `3` = Las Venturas; `4` = Desert. 
+**Examples:** `?c0?c4` returns true if you are in the countryside or desert.  
+
+**Condition:** `z` (zona). Check if it is such a zone on the map.  
+**Values:** After `z`, enter the name of the zone's GXT. You can find it by searching for websites, or in the `data/info.zon` file. The short name at the end of the line is the name you need.  
+**Examples:** `?zGAN` returns true if in Ganton (near Grove Street).  
+**Note:** Whenever you can, prefer to use `c` or `p` as they are a bit faster.  
+
+**Condition:** `p` (population/popcycle). Check if it is such a population.  
+**Values:** Population type ID number. You can open the file `data/popcycle.dat` and count the population types from zero, that is, `BUSINESS` is `0`, `DESERT` is `1`, BEACH is 8 etc.  
+**Examples:** `?p=1?p=3` returns true if it is desert (`1`) or countryside (`3`). `?p=8` returns true if it is a beach. `?p=7` returns true if it is a gangland.  
+
+**Condition:** `rain`. Check if it is raining, or about to rain (weather ID 8 or 16).  
+**Examples:** `?rain`, simply.  
+
+**Condition:** `h`. Check if it is within an hour range.  
+**Values:** Use a number for the minimum hour, a dash, and then the maximum hour number.  
+**Examples:** `?h6-18` returns true if it is between 6 and 18 hours.  
+
+![](https://1.bp.blogspot.com/-I6p6gkNAG4Q/XivdM9CYYsI/AAAAAAAAXeA/PJmBPnaO56Q15nTg62jQ8AJipqIWK3O6QCK4BGAYYCw/s1600/0.png)  
+**In the example above:**  
+If it is Los Santos (`?c1`, from "city 1"), it will add the class `ls` and always select the child (`:1`), which will check if the zone is Ganton (`?zGAN`) or Idlewood (`?zIWD`), so it will also add the class `grovest`.  
+It will also add the `sflv` class if it is San Fierro (`?c2`) or Las Venturas (`?c3`).  
+And also the class `country` if it is countryside (`?c0`) or desert (`?c4`). So, it will apply the "dirty" feature (`_drt=`) with intensity between `7` and` 9` (that is, it will make the vehicle very dirty).  
+There is a second `f_class`, now to check whether or not it is raining: The `roof` class will be selected if it is raining or about to rain (`?rain`). If not, select `norain`, which will always select 1 child (`:1`) who will only check if the game time is between 7 and 19 (`?h7-19)`. If true, it will select 1 child (`:1`), and there, finally, will add the class `beach` if you are in the population (popcycle) number 8 (`?p8`), which is the beach population.  
+If you already understood how the selections of extra variations work (explained here on this page), you will already understand the rest.  
+
+
 ## Examples
 ### Tractor + Cart
 Uses the extras system. In the cart is a great example of `:1+`.  
