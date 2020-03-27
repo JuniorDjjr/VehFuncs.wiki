@@ -1,4 +1,4 @@
-## Nível de detalhe
+## Como usar
 
 Use `<` e em seguida algum valor para fazer a peça só ser renderizada caso a câmera esteja MENOS do que aquela distância.  
 Use `>` para o inverso.  
