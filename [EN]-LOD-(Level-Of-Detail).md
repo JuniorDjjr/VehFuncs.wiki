@@ -1,4 +1,4 @@
-## (this is a draft)
+## How to use
 
 Use `<` and then some value to make the part render only if the camera is LESS than that distance.
 Use `>` for the inverse.  
