@@ -137,7 +137,7 @@ Use `?` como trigger. Em seguida, use alguma destas condições:
 
 ![](https://1.bp.blogspot.com/-I6p6gkNAG4Q/XivdM9CYYsI/AAAAAAAAXeA/PJmBPnaO56Q15nTg62jQ8AJipqIWK3O6QCK4BGAYYCw/s1600/0.png)  
 **No exemplo acima:**  
-Caso ser Los Santos (`?c1`, de "city 1"), irá adicionar a classe `ls` e sempre selecionar o filho (`:1`), que irá checar se a zona é Ganton (`?zGAN`) ou Idlewood (`?zIWD`), assim adicionará também a classe `grovest`.  
+Caso ser Los Santos (`?c1`, de "city 1"), irá adicionar a classe `ls` e sempre selecionar o filho (`:1`), que irá checar se a zona é Ganton (`?zGAN`) ou Idlewood (`?zIWD`), assim adicionará também a classe `grovest`. Lembre-se de evitar usar, `?z` é um pouco pesado para o desempenho.  
 Também irá adicionar a classe `sflv` caso seja San Fierro (`?c2`) ou Las Venturas (`?c3`).  
 E também a classe `country` caso seja zona rural (`?c0`) ou deserto (`?c4`). Juntamente, irá aplicar a característica "dirty" (`_drt=`) numa intensidade entre `7` e `9` (ou seja, deixará o veículo bem sujo).  
 Há um segundo `f_class`, agora para checar se está ou não chovendo: Será selecionado a classe `roof` caso esteja chovendo ou prestes a chover (`?rain`). Caso não, selecionará `norain`, que sempre selecionará 1 filho (`:1`) que somente irá checar se a hora do jogo é entre 7 e 19 (`?h7-19)`. Caso verdadeiro, selecionará 1 filho (`:1`), e lá, finalmente, adicionará a classe `beach` caso esteja na população (popcycle) de número 8 (`?p8`), que se trata da população de praia.  
