@@ -122,7 +122,7 @@ Use `?` as trigger. so, use some of these conditions:
 **Condition:** `z` (zona). Check if it is such a zone on the map.  
 **Values:** After `z`, enter the name of the zone's GXT. You can find it by searching for websites, or in the `data/info.zon` file. The short name at the end of the line is the name you need.  
 **Examples:** `?zGAN` returns true if in Ganton (near Grove Street).  
-**Note:** Whenever you can, prefer to use `c` or `p` as they are a bit faster.  
+**Note:** Whenever you can, prefer to use `c` or `p` as they are a faster for performance.  
 
 **Condition:** `p` (population/popcycle). Check if it is such a population.  
 **Values:** Population type ID number. You can open the file `data/popcycle.dat` and count the population types from zero, that is, `BUSINESS` is `0`, `DESERT` is `1`, BEACH is 8 etc.  
@@ -137,7 +137,7 @@ Use `?` as trigger. so, use some of these conditions:
 
 ![](https://1.bp.blogspot.com/-I6p6gkNAG4Q/XivdM9CYYsI/AAAAAAAAXeA/PJmBPnaO56Q15nTg62jQ8AJipqIWK3O6QCK4BGAYYCw/s1600/0.png)  
 **In the example above:**  
-If it is Los Santos (`?c1`, from "city 1"), it will add the class `ls` and always select the child (`:1`), which will check if the zone is Ganton (`?zGAN`) or Idlewood (`?zIWD`), so it will also add the class `grovest`.  
+If it is Los Santos (`?c1`, from "city 1"), it will add the class `ls` and always select the child (`:1`), which will check if the zone is Ganton (`?zGAN`) or Idlewood (`?zIWD`), so it will also add the class `grovest`. Remembering to avoid using it, `?z` is a bit slow for performance.  
 It will also add the `sflv` class if it is San Fierro (`?c2`) or Las Venturas (`?c3`).  
 And also the class `country` if it is countryside (`?c0`) or desert (`?c4`). So, it will apply the "dirty" feature (`_drt=`) with intensity between `7` and` 9` (that is, it will make the vehicle very dirty).  
 There is a second `f_class`, now to check whether or not it is raining: The `roof` class will be selected if it is raining or about to rain (`?rain`). If not, select `norain`, which will always select 1 child (`:1`) who will only check if the game time is between 7 and 19 (`?h7-19)`. If true, it will select 1 child (`:1`), and there, finally, will add the class `beach` if you are in the population (popcycle) number 8 (`?p8`), which is the beach population.  
