@@ -126,7 +126,8 @@ Use `?` as trigger. so, use some of these conditions:
 
 **Condition:** `p` (population/popcycle). Check if it is such a population.  
 **Values:** Population type ID number. You can open the file `data/popcycle.dat` and count the population types from zero, that is, `BUSINESS` is `0`, `DESERT` is `1`, BEACH is 8 etc.  
-**Examples:** `?p=1?p=3` returns true if it is desert (`1`) or countryside (`3`). `?p=8` returns true if it is a beach. `?p=7` returns true if it is a gangland.  
+**Examples:** `?p1?p3` returns true if it is desert (`1`) or countryside (`3`). `?p8` returns true if it is a beach. `?p7` returns true if it is a gangland.  
+**Note:** Previously it was wrongly documented, there is no "=".  
 
 **Condition:** `rain`. Check if it is raining, or about to rain (weather ID 8 or 16).  
 **Examples:** `?rain`, simply.  
