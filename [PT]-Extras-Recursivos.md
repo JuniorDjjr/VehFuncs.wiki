@@ -126,7 +126,8 @@ Use `?` como trigger. Em seguida, use alguma destas condições:
 
 **Condição:** `p` (população/popcycle). Checa se é tal tipo de população.  
 **Valores:** Número do ID do tipo de população. Você pode abrir o arquivo `data/popcycle.dat` e contar os tipos de população a partir do zero, ou seja, `BUSINESS` (negócios) é o `0`, `DESERT` (deserto) é o `1`, `BEACH` (praia) é o 8 etc.  
-**Exemplos:** `?p=1?p=3` retorna verdadeiro caso seja deserto (`1`) ou zona rural (`3`). `?p=8` retorna verdadeiro caso seja praia. `?p=7` retorna verdadeiro caso seja região de gangue.  
+**Exemplos:** `?p1?p3` retorna verdadeiro caso seja deserto (`1`) ou zona rural (`3`). `?p8` retorna verdadeiro caso seja praia. `?p7` retorna verdadeiro caso seja região de gangue.  
+**Nota:** Anteriormente estava documentado errado, não há "=".  
 
 **Condição:** `rain`. Checa se está chovendo, ou prestes a chover (clima de ID 8 ou 16).  
 **Exemplos:** `?rain`, simplesmente.  
