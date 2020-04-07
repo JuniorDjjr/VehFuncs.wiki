@@ -30,5 +30,5 @@ Caso você queira definir qual é a posição "final" da luz, use um dummy filho
 Você também pode definir a cor da luz colocando um [hexadecimal de RGB](https://www.rgbtohex.net/rgb/) logo após o nome. **Por exemplo:**  
 `f_coplightFF0000` — Somente vermelha.  
 `f_coplightFF00FF` — Vermelha e azul.  
-A cor ainda não é suportada no FBI Rancher e táxi. No caso do FBI Rancher, você pode colocar um `f` no final do nome para que a luz apareça mesmo olhando pelo lado detrás.  
+A cor ainda não é suportada no FBI Rancher e táxi. No caso do FBI Rancher, você pode colocar um `f` (minúsculo) no final do nome para que a luz apareça mesmo olhando pelo lado detrás.  
 Infelizmente no momento não é possível utilizar cores como laranja e amarela, pois o jogo ignora completamente a existência do G (verde). Mas você já pode configurar pensando no futuro, pois no futuro este problema poderá ser corrigido.  
