@@ -29,5 +29,5 @@ If you want to define the "final" position of the light, use a child dummy with 
 You can also set the light color by placing an [RGB hexadecimal](https://www.rgbtohex.net/rgb/) just after the name. **For example:**  
 `f_coplightFF0000` — Only red.  
 `f_coplightFF00FF` — Red and blue.  
-Color is not yet supported on the FBI Rancher and taxi. In the case of FBI Rancher, you can put an `f` at the end of the name so that the light appears even when looking from the back side.  
+Color is not yet supported on the FBI Rancher and taxi. In the case of FBI Rancher, you can put an `f` (lowercase) at the end of the name so that the light appears even when looking from the back side.  
 Unfortunately at the moment it isn't possible to use colors like orange and yellow, because the game completely ignores the existence of G (green). But you can configure with the future in mind, because in the future this problem can be fixed.  
