@@ -32,4 +32,4 @@ You can also set the light color by placing an [RGB hexadecimal](https://www.rgb
 Color is not yet supported on the FBI Rancher and taxi. In the case of FBI Rancher, you can put an `f` (lowercase) at the end of the name so that the light appears even when looking from the back side.  
 Unfortunately at the moment it isn't possible to use colors like orange and yellow, because the game completely ignores the existence of G (green). But you can configure with the future in mind, because in the future this problem can be fixed.  
 
-**Bônus:** Use uma textura de nome `92sign64` ou `taxisign` para fazer o material brilhar junto com a luz de táxi.  
+**Bonus:** Use a texture named `92sign64` or `taxisign` to make the material light up with the taxi light.  
