@@ -32,3 +32,5 @@ Você também pode definir a cor da luz colocando um [hexadecimal de RGB](https:
 `f_coplightFF00FF` — Vermelha e azul.  
 A cor ainda não é suportada no FBI Rancher e táxi. No caso do FBI Rancher, você pode colocar um `f` (minúsculo) no final do nome para que a luz apareça mesmo olhando pelo lado detrás.  
 Infelizmente no momento não é possível utilizar cores como laranja e amarela, pois o jogo ignora completamente a existência do G (verde). Mas você já pode configurar pensando no futuro, pois no futuro este problema poderá ser corrigido.  
+
+**Bônus:** Use uma textura de nome `92sign64` ou `taxisign` para fazer o material brilhar junto com a luz de táxi.  
