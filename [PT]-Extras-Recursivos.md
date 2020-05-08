@@ -94,7 +94,7 @@ No entanto, devido ao limite de 23 caracteres, utilizar o nome das característi
 No exemplo acima, caso o `f_class` selecionar `class1` e assim `class1a`, todas aquelas características filhas do `!characteristics` serão lidas.  
 
 **Importante:**  
-* Só é suportado uma classe por node: `peca[class1][class2]` está **errado**.  
+* A partir da v1.9 é suportado mais de 1 classe por node, por exemplo `peca[class1][class2]`.  
 * Os nodes são processados de cima para baixo, portanto a seleção de classe deve ficar em cima, de preferência no topo da hierarquia do modelo.  
 * O mod considerará `_` como o final do nome da classe, ou seja, não use `_` para o nome da classe, use somente uma palavra. Após o `_` normalmente você usará características.  
 * É necessário que o node tenha algum nome em vez de somente o nome da classe (aparentemente isto é um bug do ZModeler e não é necessário no 3DS Max). Por exemplo `[exemplo]` é errado; `peca[exemplo]` é certo, até mesmo `_[exemplo]` e `1[exemplo]` estão certos.  
