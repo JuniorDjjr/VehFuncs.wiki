@@ -136,6 +136,13 @@ Use `?` as trigger. so, use some of these conditions:
 **Values:** Use a number for the minimum hour, a dash, and then the maximum hour number.  
 **Examples:** `?h6-18` returns true if it is between 6 and 18 hours.  
 
+**Condition:** `d`. Check driver pedstat (if it's a cop, old, young, gang etc). `nd` for negative.  
+**Values:** Use the pedstat ID number (starting from 0) defined in `data/pedstats.dat`.  
+**Examples:** `?d5` returns true if the driver is Families gang (pedstat `GANG2`). `?nd1` returns true if is NOT a cop.   
+
+**Condition:** `m`. Check if it is script controlled vehicle, while you're in some mission. `nm` for negative.  
+**Examples:** `?m`, simply. `?nm` returns if is NOT script controlled or you are not in a mission.  
+
 ![](https://1.bp.blogspot.com/-I6p6gkNAG4Q/XivdM9CYYsI/AAAAAAAAXeA/PJmBPnaO56Q15nTg62jQ8AJipqIWK3O6QCK4BGAYYCw/s1600/0.png)  
 **In the example above:**  
 If it is Los Santos (`?c1`, from "city 1"), it will add the class `ls` and always select the child (`:1`), which will check if the zone is Ganton (`?zGAN`) or Idlewood (`?zIWD`), so it will also add the class `grovest`. Remembering to avoid using it, `?z` is a bit slow for performance.  
