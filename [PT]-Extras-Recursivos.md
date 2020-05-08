@@ -136,6 +136,13 @@ Use `?` como trigger. Em seguida, use alguma destas condições:
 **Valores:** Use um número para a hora mínima, um traço, e em seguida o número da hora máxima.  
 **Exemplos:** `?h6-18` retorna verdadeiro caso seja entre 6 e 18 horas.  
 
+**Condição:** `d`. Checa o pedstat do motorista (se é policial, velho, jovem, gangue etc). `nd` para negativo.  
+**Valores:** Use o número ID do pedstat (começando do 0) definido em `data/pedstats.dat`.  
+**Exemplos:** `?d5` retorna verdadeiro se é da gangue Families (pedstat `GANG2`). `?nd1` retorna verdadeiro se NÃO é um policial.   
+
+**Condição:** `m`. Checa se o veículo é controlado por script, enquanto você está numa missão. `nm` para negativo.  
+**Exemplos:** `?m`, simplesmente. `?nm` retorna se NÃO é de controlado por script ou não está em uma missão.  
+
 ![](https://1.bp.blogspot.com/-I6p6gkNAG4Q/XivdM9CYYsI/AAAAAAAAXeA/PJmBPnaO56Q15nTg62jQ8AJipqIWK3O6QCK4BGAYYCw/s1600/0.png)  
 **No exemplo acima:**  
 Caso ser Los Santos (`?c1`, de "city 1"), irá adicionar a classe `ls` e sempre selecionar o filho (`:1`), que irá checar se a zona é Ganton (`?zGAN`) ou Idlewood (`?zIWD`), assim adicionará também a classe `grovest`. Lembre-se de evitar usar, `?z` é um pouco pesado para o desempenho.  
