@@ -94,7 +94,7 @@ However, because of the 23-character limit, using the name in front is not alway
 In the example above, if `f_class` selects `class1` and thus `class1a`, all those childs characteristics of `!characteristics` will be read.  
 
 **Important:**  
-* Only one category per node is supported.  
+* From v1.9 it's supported more than 1 class per node. For example `part[class1][class2]`.   
 * The mod process the nodes from top to bottom, so the class selection should stay on top, preferably at the top of the model hierarchy.  
 * The mod will consider `_` as the end of the class name, ie don't use `_` for the class name, use only one word. After `_` normally you will use characteristics.  
 * It's necessary that the node has some name instead of only class name (apparently this is a ZModeler bug and it isn't required in 3DS Max). For example `[example]` is wrong; `part[example]` is correct, even so `_[example]` and `1[example]` are correct.  
