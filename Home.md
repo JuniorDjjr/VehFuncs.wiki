@@ -28,6 +28,7 @@
 
 **Painel digital:**
 * [Velocímetro](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BPT%5D-Painel-Digital:-Veloc%C3%ADmetro)
+* [Odômetro](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BPT%5D-Painel-Digital:-Odômetro)
 
 **Para programadores:**
 * [Seed](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BPT%5D-Seed)
@@ -63,6 +64,7 @@
 
 **Digital dashboard:**
 * [Speedometer](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Digital-Dashboard:-Speedometer)  
+* [Odometer](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Digital-Dashboard:-Odometer)  
 
 **For programmers:**
 * [Seed](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Seed)
