@@ -8,7 +8,7 @@ Também é possível definir o eixo de rotação com `_x` ou `_z` (o padrão é 
   
 ### f_gear
 **Descrição:** Uma peça que gira com o motor ligado. Aumenta a velocidade de rotação com o pedal do acelerador.  
-**Exemplos:** `f_gear`, `f_gear_mu=1.5`. Use `f_spin` para aviões.  
+**Exemplos:** `f_gear`, `f_gear_mu=1.5`. Use `f_spin` para aviões e helicópteros.  
 
 ### fan
 **Descrição:** Uma peça que gira com o motor ligado em velocidade constante.  
