@@ -8,7 +8,7 @@ It is also possible to set the rotation axis with `_x` or `_z` (default is y).
 
 ### gear
 **Description:** A part that rotates with the engine on. Increases the rotation speed with gas pedal.  
-**Examples:** `f_gear`, `f_gear_mu=1.5`.  
+**Examples:** `f_gear`, `f_gear_mu=1.5`. Use `f_spin` for planes and helicopters.  
 
 ### fan
 **Description:** A part that rotates with the engine on, in constant speed.  
