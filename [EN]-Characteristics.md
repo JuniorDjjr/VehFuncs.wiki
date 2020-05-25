@@ -66,3 +66,63 @@ Using scripts or configuration files for vehicles is bad in many ways, both for 
 **Parameters:** Chances, min volume - max volume.  
 **Examples:** `_mdpmnpc=70,0.5-0.9` (70% of chances, and will use a volume between 0.5 e 0.9), `_mdpmnpc=0,0.0-0.0` (0% of chances, will never appear playing music).  
 **Tips:** Make the speakers appear randomly using [recursive extras](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Recursive-Extras), and together put these settings to make the car have a high chance of appearing playing music. There is no problem for example putting `_mdpmnpc=0,0.0-0.0` to turn off, and when the speakers appears, use the command again. The mod will use the last read configuration.  
+
+### _se=ID,ID...
+**Description:** Change engine sounds.  
+**Parameters:** ID of acceleration, and deceleration sound. Usually (but not always) the second number has a value of 1 less than the first. Follow the list below (thanks to `_F_`) or another source, such as fastman92 limit adjuster audio configuration file.  
+**Example:** `_se=81,80` (Trashmaster, Enforcer etc sound), `_se=37,37` (Infernus, Buffalo etc sound).  
+<details><summary>Click to view list</summary>
+
+	ID1	ID2	List of cars
+	-1	-1	artict1	artict2	shamal	hydra	at400	petrotr	artict3	androm	rccam	utiltr1
+	8	7	bravura	previon	solair	zr350	mesa	nebula	cadrona	primo	merit	uranus	elegy	euros
+	11	10	baggage	tug
+	12	-1	leviathn	hunter	cargobob	raindanc
+	17	16	glendale	oceanic	bullet	tornado	glensh*t
+	19	18	bmx	bike	mtbike
+	22	21	predator	squalo	speeder	reefer	tropic	coastg	dinghy	marquis	jetmax	launch
+	26	25	cabbie	fortune	willard	vincent	intruder	sunrise	yosemite	picador
+	33	32	bus	coach	dft30
+	35	34	hermes	remingtn	broadway
+	36	118	rcbandit
+	38	37	buffalo	infernus	hotring	hotrina	alpha
+	41	40	copbike	wayfarer
+	46	45	voodoo	stallion	sabre	buccanee	blade	clover	savanna
+	48	47	sanchez	quad
+	53	54	rustler	stunt
+	58	57	forklift
+	62	61	kart	mower
+	64	63	caddy
+	69	68	combine
+	71	70	monster	bloodra	monstera	monsterb
+	76	75	bfinject	hotknife	slamvan	hustler
+	78	77	vortex
+	79	141	mrwhoop
+	81	80	trash	enforcer	barracks	flatbed	fbitruck	duneride	swatvan
+	84	83	linerun	dumper	firetruk	rhino	packer	benson	petro	rdtrain	cement	firela
+	85	-1	maverick	vcnmav	polmav
+	87	86	sentinel	stretch	taxi	premier	admiral	elegant	sultan	stratum	stafford	emperor	copcarla	copcarsf	copcarvg
+	89	88	walton	dozer	tractor
+	93	92	esperant	blistac	majestic	feltzer	jester	flash	tahoma	club
+	95	94	peren	manana	moonbeam	washing	bobcat	romero	regina	virgo	greenwoo	sadler	tampa	sadlsh*t
+	99	98	landstal	patriot	rancher	fbiranch	sandking	rnchlure	huntley	copcarru
+	101	100	hotrinb	windsor	phoenix
+	103	102	cheetah	banshee	turismo	comet	supergt
+	104	-1	seaspar	sparrow
+	107	106	rcbaron
+	109	108	rcraider	rcgoblin
+	113	112	rctiger
+	115	114	fcr900	bandito
+	119	118	pizzaboy	faggio
+	120	54	skimmer	cropdust	dodo
+	125	124	pcj600	nrg500	bf400
+	127	126	sweeper
+	130	129	bagboxa	bagboxb	tugstair	farmtr1
+	132	131	freight	streak	freiflat	streakc	freibox
+	132	133	tram
+	134	135	beagle	nevada
+	137	136	pony	mule	ambulan	securica	topfun	burrito	journey	towtruck	utility	newsvan	boxburg
+	140	139	freeway
+	142	141	rumpo	yankee	camper	boxville	hotdog
+
+</details>
