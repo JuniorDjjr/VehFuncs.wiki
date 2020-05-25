@@ -12,7 +12,7 @@ Você define 10 peças, uma para cada número. O mod trabalhará para que os nú
 É muito simples, não há mistério.  
 [![](http://2.bp.blogspot.com/-424fOlE7Ua0/Wkzd9XN6PgI/AAAAAAAAQqk/rjqyNfP7gnEvwC1Zm1iseYlFE9f5PNo6ACK4BGAYYCw/s1600/gta-sa-vehfuncs-digital-speedo-f_dspeedo.png)](http://2.bp.blogspot.com/-424fOlE7Ua0/Wkzd9XN6PgI/AAAAAAAAQqk/rjqyNfP7gnEvwC1Zm1iseYlFE9f5PNo6ACK4BGAYYCw/s1600/gta-sa-vehfuncs-digital-speedo-f_dspeedo.png)  
 * Tenha um node com nome `f_dspeedo` como _gatilho_ para indicar que ali temos um velocímetro digital.
-* Dentro de `digits` deve haver os modelos dos dígitos de 0 à 9. **O nome dos nodes não importa, o que importa é a ordem, senão aparecerá números errados.**  
+* Dentro de `digits` deve haver os modelos dos dígitos de 0 à 9.  
 * `digit1`, `digit2` e `digit3` são dummies que definem a posição de cada dígito, onde `digit1` é "1", `digit2` é "10" e `digit3` é "100".  
 * A posição do `digits` não importa, ele será deletado durante o jogo.  
 
