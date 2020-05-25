@@ -33,6 +33,3 @@ Por padrão o mod conta a velocidade de forma precisa (e a partir da rotação d
 ## Detalhes
 Os dígitos são peças comuns. Normalmente são criadas utilizando material de luz personalizada com Improved Vehicle Features (de preferência o material `light_allday_material` (cor 0011FF)), no entanto, caso realmente necessário, você também pode modelar os números e utilizar o material do farol do carro para acender junto com o farol.  
 A velocidade do veículo é calculada de modo realista pela velocidade de rotação das rodas.  
-Ainda não funciona em aviões, helicópteros, barcos e trens(?).
-
-(WIP)
