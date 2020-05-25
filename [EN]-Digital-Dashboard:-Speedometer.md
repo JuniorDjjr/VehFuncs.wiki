@@ -12,7 +12,7 @@ You define 10 parts, one for each number. The mod will work to make the numbers 
 It is very simple, there is no mystery.   
 [![](http://2.bp.blogspot.com/-424fOlE7Ua0/Wkzd9XN6PgI/AAAAAAAAQqk/rjqyNfP7gnEvwC1Zm1iseYlFE9f5PNo6ACK4BGAYYCw/s1600/gta-sa-vehfuncs-digital-speedo-f_dspeedo.png)](http://2.bp.blogspot.com/-424fOlE7Ua0/Wkzd9XN6PgI/AAAAAAAAQqk/rjqyNfP7gnEvwC1Zm1iseYlFE9f5PNo6ACK4BGAYYCw/s1600/gta-sa-vehfuncs-digital-speedo-f_dspeedo.png)  
 * Have a node named `f_dspeedo` as a _trigger_ to indicate that there has a digital speedometer.
-* Inside `digits` must be the digits models from 0 to 9. **The name of the nodes doesn't matter, what matters is the order, otherwise erroneous numbers will appear.**  
+* Inside `digits` must be the digits models from 0 to 9. The name of the nodes doesn't matter, what matters is the order, otherwise erroneous numbers will appear.  
 * `digit1`, `digit2` and `digit3` are dummies that define the position of each digit, where `digit1` is "1", `digit2` is "10" and `digit3` is "100".  
 * The position of `digits` doesn't matter, it will be deleted during the game.  
 
@@ -33,6 +33,3 @@ By default the mod counts the speed accurately (and from wheels rotation). If yo
 ## Notes
 The digits are common parts. Usually created using custom light material with Improved Vehicle Features (preferably the material `light_allday_material` (color 0011FF)), but, if really necessary, you can also model the numbers and use the material from the headlight of the car for light up with the headlight.  
 The speed of the vehicle is calculated realistically by the speed of rotation of the wheels.  
-Still doesn't work on airplanes, helicopters, boats and trains (?).  
-
-(WIP)
