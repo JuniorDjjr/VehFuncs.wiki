@@ -51,6 +51,11 @@ Utilizar scripts ou arquivos de configuração para veículos é ruim de várias
 **Parâmetros:** Use `1` para ativar e `0` para desativar a fumaça dupla no escapamento. Se não configurado, será usado a flag padrão do handling.  
 **Exemplo:** `_dexh=1` num [extra](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BPT%5D-Extras-Recursivos) de escapamento duplo.  
 
+### _swc=0|1
+**Descrição:** Carroceria balançando (visto originalmente no Greenwood, Premier etc). Lembrando que isto pode ser desativado no handling, esta função é útil para ativar só em determinados extras/classes e para o SAMP (que não aceita handling personalizado). Você pode desativar completamente em "NoSwingingChassis" no "VehFuncs.ini".  
+**Parâmetros:** Use `1` para ativar e `0` para desativar a carroceria balançando. Se não configurado, será usado a flag padrão do handling.  
+**Exemplo:** `_swc=0` para desativar.  
+
 ### _cl=ID,ID,ID,ID
 **Descrição:** Forçar as cores do veículo.  
 **Parâmetros:** Você pode usar até 4 números separados em vírgula, sendo que o primeiro será a cor primária e assim sucessivamente (não é necessário informar todos). Você pode usar algum caractere como `-` no lugar do número, ou o número `-1` para não mudar tal cor. Você tem os números ID das cores no arquivo `data\carcols.dat`.  
