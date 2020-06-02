@@ -51,6 +51,11 @@ Using scripts or configuration files for vehicles is bad in many ways, both for 
 **Parameters:** Use `1` to enable and `0` to disable the double exhaust smoke. If not set, will be used the default handling flag.  
 **Example:** `_dexh=1` on double exhaust [extra](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Recursive-Extras).  
 
+### _swc=0|1
+**Description:** Swinging body (originally seen in Greenwood, Premier etc). Bearing in mind that this can be disabled in handling, this function is useful to activate only in certain extras/classes or SAMP (which does not accept custom handling). You can disable it completely in "NoSwingingChassis" in "VehFuncs.ini".  
+**Parameters:** Use `1` to enable or `0` to disable the swinging chassis. If not configured, the default handling flag will be used.  
+**Example:** `_swc=0` to disable.  
+
 ### _cl=ID,ID,ID,ID
 **Description:** Force the vehicle colors.  
 **Parameters:** You can use up to 4 comma-separated numbers, the first one being the primary color, and so on (you don't need to tell all). You can use some character like `-` in place of the number, or the number `-1` to not change that color. You have the color ID numbers in the `data\carcols.dat` file.  
