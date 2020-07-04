@@ -17,6 +17,7 @@
 * [Faróis (pop-up)](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BPT%5D-Faróis-"pop-up")
 * [Animação por condição](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BPT%5D-Animação-por-condição)
 * [Volante funcional](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BPT%5D-Volante-funcional)
+* [Limpadores de para-brisa](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BPT%5D-Limpadores-de-para-brisa)
 * [LOD; nível de detalhe](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BPT%5D-LOD-(Level-Of-Detail;-nível-de-detalhe))
 
 **Correções e melhorias:**
@@ -54,6 +55,7 @@
 * [Pop-up headlights](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-"Pop-up"-headlights)
 * [Animation by condition](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Animation-by-condition)
 * [Steering wheel](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Steering-wheel)
+* [Windshield Wipers](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Windshield-wipers)
 * [LOD; Level Of Detail](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-LOD-(Level-Of-Detail))
 
 **Fixes and improvements:**
