@@ -116,7 +116,7 @@ It will return true if ANY of the conditions are true. If you want it to return 
 Use `?` as trigger. so, use some of these conditions:  
   
 **Condition:** `c` (city). Check whether it is such a city or region.  
-**Values:** `0` = Rural area (and off the map); `1` = Los Santos; `2` = San Fierro; `3` = Las Venturas; `4` = Desert. 
+**Values:** `0` = Rural area (and off the map); `1` = Los Santos; `2` = San Fierro; `3` = Las Venturas; `4` = Desert.  
 **Examples:** `?c0?c4` returns true if you are in the countryside or desert.  
 
 **Condition:** `z` (zona). Check if it is such a zone on the map.  
