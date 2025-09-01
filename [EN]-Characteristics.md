@@ -131,3 +131,15 @@ Using scripts or configuration files for vehicles is bad in many ways, both for 
 	142	141	rumpo	yankee	camper	boxville	hotdog
 
 </details>
+
+### _sz
+**Description:** Changes the [Soundize](https://www.mixmods.com.br/2025/08/soundize/) sound definition, thus enabling triple-A quality engine sound variations through the use of FMOD banks.  
+**Additional information:** If the player doesn't have Soundize or a sound definition installed, or the bank, there's no problem; it just won't have effect.  
+**Parameters:** Subdefinition/definition name.  
+**Examples:** `_sz=tuned` will use the current vehicle's "tuned" subdefinition. For example, an elegy defined in a .soundize file will use the `elegy-tuned` subdefinition. If it doesn't exist, it will also look for the `tuned` definition. [More information here](https://github.com/JuniorDjjr/soundize/wiki/How-to-adapt-vehicles).  
+
+### _backfire
+**Description:** Sets the backfire / ALS / Anti-Lag System mode. Currently requires [Soundize](https://www.mixmods.com.br/2025/08/soundize/) with a definition that supports backfire to take effect. The flame visual effect will attempt to use `backfire` and `backfire_high` if you use an effects mod that includes them; otherwise, it will use vanilla `gunflash` by default.  
+**Additional Information:** It's important to keep in mind that the definition in the .soundize file defines backfire support. If the car's definition doesn't support it (for example, it sets the backfire time to 0 or there is no backfire event in the bank), it will have no effect.  
+**Parameters:** Backfire mode (1 or 2).  
+**Examples:** `_backfire=1` to activate backfire without using flames in the exhaust (i.e. it will only use the sounds), and `_backfire=2` to include the use of flames.  
