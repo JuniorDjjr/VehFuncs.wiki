@@ -73,7 +73,7 @@ Utilizar scripts ou arquivos de configuração para veículos é ruim de várias
 **Dicas:** Faça com que as caixas de som apareçam aleatoriamente utilizando [extras recursivos](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BPT%5D-Extras-Recursivos), e juntamente coloque estas configurações para fazer o carro ter altas chances de aparecer tocando música. Não há problema por exemplo colocar `_mdpmnpc=0,0.0-0.0` para desativar, e quando aparecer o som, usar o comando novamente. O mod usará a última configuração lida.  
 
 ### _se=ID,ID...
-**Descrição:** Mudar sons do motor.  
+**Descrição:** Mudar sons do motor (usando IDs vanilla, para Soundize, use `_sz` explicado também nesta página).  
 **Parâmetros:** ID do som de aceleração, e desaceleração. Normalmente (mas não sempre) o segundo número tem o valor 1 menor que o primeiro. Siga a lista abaixo ou outra fonte (agradecimentos ao `_F_`), como o arquivo de configuração de sons do fastman92 limit adjuster.  
 **Exemplo:** `_se=81,80` (ronco do caminhão de lixo, enforcer etc), `_se=37,37` (ronco do Infernus, Buffalo etc).  
 <details><summary>Clique para ver a lista</summary>
@@ -131,3 +131,15 @@ Utilizar scripts ou arquivos de configuração para veículos é ruim de várias
 	142	141	rumpo	yankee	camper	boxville	hotdog
 
 </details>
+
+### _sz
+**Descrição:** Mudar definição de som do [Soundize](https://www.mixmods.com.br/2025/08/soundize/), assim possibilitando variações de sons de motores com qualidade triple-A através do uso de banks para FMOD.  
+**Informações adicionais:** Se o jogador não tiver Soundize ou definição de sons instalada, ou o bank, não há nenhum problema, só não dará efeito.
+**Parâmetros:** Nome da subdefinição/definição.  
+**Exemplos:** `_sz=tuned` usará a subdefinição "tuned" do veículo atual, por exemplo, um elegy definido num arquivo .soundize, usará a subdefinição `elegy-tuned`. Caso não exista, também procurará pela definição `tuned`. [Mais informações aqui](https://github.com/JuniorDjjr/soundize/wiki/How-to-adapt-vehicles).  
+  
+### _backfire
+**Descrição:** Definir modo de backfire / ALS / Anti-Lag System. No momento requer [Soundize](https://www.mixmods.com.br/2025/08/soundize/) com uma definição que suporta backfire para ter efeito. O efeito visual de chamas procurará usar `backfire` e `backfire_high`, caso você use um mod de efeitos que inclua, caso contrário, usará `gunflash` vanilla por padrão.  
+**Informações adicionais:** É importante ter em mente que quem define o suporte para o backfire é a definição no arquivo .soundize, se a definição do carro não dá suporte (por exemplo definiu o tempo de backfire como 0 ou não há evento de backfire no bank), não terá efeito.  
+**Parâmetros:** Modo de backfire (1 ou 2).  
+**Exemplos:** `_backfire=1` para ativar o backfire sem uso de chamas no escapamento (ou seja, usará somente os sons), e `_backfire=2` para incluir o uso de chamas.  
