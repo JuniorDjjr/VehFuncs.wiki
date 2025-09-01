@@ -73,7 +73,7 @@ Using scripts or configuration files for vehicles is bad in many ways, both for 
 **Tips:** Make the speakers appear randomly using [recursive extras](https://github.com/JuniorDjjr/VehFuncs/wiki/%5BEN%5D-Recursive-Extras), and together put these settings to make the car have a high chance of appearing playing music. There is no problem for example putting `_mdpmnpc=0,0.0-0.0` to turn off, and when the speakers appears, use the command again. The mod will use the last read configuration.  
 
 ### _se=ID,ID...
-**Description:** Change engine sounds.  
+**Description:** Change engine sounds (vanilla game IDs, for [Soundize](https://www.mixmods.com.br/2025/08/soundize/) sounds check `_sz` on this same page).  
 **Parameters:** ID of acceleration, and deceleration sound. Usually (but not always) the second number has a value of 1 less than the first. Follow the list below (thanks to `_F_`) or another source, such as fastman92 limit adjuster audio configuration file.  
 **Example:** `_se=81,80` (Trashmaster, Enforcer etc sound), `_se=37,37` (Infernus, Buffalo etc sound).  
 <details><summary>Click to view list</summary>
