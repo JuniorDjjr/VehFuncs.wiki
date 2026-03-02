@@ -143,3 +143,8 @@ Using scripts or configuration files for vehicles is bad in many ways, both for 
 **Additional Information:** It's important to keep in mind that the definition in the .soundize file defines backfire support. If the car's definition doesn't support it (for example, it sets the backfire time to 0 or there is no backfire event in the bank), it will have no effect.  
 **Parameters:** Backfire mode (1 or 2).  
 **Examples:** `_backfire=1` to activate backfire without using flames in the exhaust (i.e. it will only use the sounds), and `_backfire=2` to include the use of flames.  
+
+### _turbo
+**Description:** Sets whether the car has a turbo. [Soundize](https://www.mixmods.com.br/2025/08/soundize/) will apply the sounds if the car has a bank with adapted turbo sounds.
+**Parameters:** Use "1" to enable it. Probably in the future it will be possible to use different numbers for turbo variations.
+**Examples:** `_turbo=1`.
