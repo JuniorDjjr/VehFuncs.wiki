@@ -143,3 +143,8 @@ Utilizar scripts ou arquivos de configuração para veículos é ruim de várias
 **Informações adicionais:** É importante ter em mente que quem define o suporte para o backfire é a definição no arquivo .soundize, se a definição do carro não dá suporte (por exemplo definiu o tempo de backfire como 0 ou não há evento de backfire no bank), não terá efeito.  
 **Parâmetros:** Modo de backfire (1 ou 2).  
 **Exemplos:** `_backfire=1` para ativar o backfire sem uso de chamas no escapamento (ou seja, usará somente os sons), e `_backfire=2` para incluir o uso de chamas.  
+
+### _turbo
+**Descrição:** Definir se o carro tem turbo. [Soundize](https://www.mixmods.com.br/2025/08/soundize/) aplicará os sons caso o carro tenha um bank com sons de turbo adaptados.
+**Parâmetros:** Use "1" para ativar. Provavelmente no futuro terá como usar diferentes números para variações de turbo. 
+**Exemplos:** `_turbo=1`.
